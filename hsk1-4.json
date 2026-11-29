@@ -137,30 +137,6 @@
 ]
 },
 {
-"hanzi": "出租车",
-"pinyin": "chūzūchē",
-"deutsch": "Taxi",
-"beispiele": [
-{
-"zh": "我们坐出租车去吧。",
-"pinyin": "Wǒ men zuò chū zū chē qù ba.",
-"de": "Lass uns mit dem Taxi fahren."
-}
-]
-},
-{
-"hanzi": "打电话",
-"pinyin": "dǎ diànhuà",
-"deutsch": "telefonieren, anrufen",
-"beispiele": [
-{
-"zh": "我明天给你打电话。",
-"pinyin": "Wǒ míng tiān gěi nǐ dǎ diàn huà.",
-"de": "Ich rufe dich morgen an."
-}
-]
-},
-{
 "hanzi": "大",
 "pinyin": "dà",
 "deutsch": "groß; alt (Alter)",
@@ -181,18 +157,6 @@
 "zh": "这是我的书。",
 "pinyin": "Zhè shì wǒ de shū.",
 "de": "Das ist mein Buch."
-}
-]
-},
-{
-"hanzi": "点",
-"pinyin": "diǎn",
-"deutsch": "Uhr (Uhrzeit); ein bisschen",
-"beispiele": [
-{
-"zh": "现在几点？",
-"pinyin": "Xiàn zài jǐ diǎn?",
-"de": "Wie spät ist es jetzt?"
 }
 ]
 },
@@ -329,42 +293,6 @@
 ]
 },
 {
-"hanzi": "饭馆",
-"pinyin": "fànguǎn",
-"deutsch": "Restaurant",
-"beispiele": [
-{
-"zh": "这个饭馆的菜很好吃。",
-"pinyin": "Zhè ge fàn guǎn de cài hěn hǎo chī.",
-"de": "Das Essen in diesem Restaurant ist sehr lecker."
-}
-]
-},
-{
-"hanzi": "飞机",
-"pinyin": "fēijī",
-"deutsch": "Flugzeug",
-"beispiele": [
-{
-"zh": "我坐飞机去北京。",
-"pinyin": "Wǒ zuò fēi jī qù Běi jīng.",
-"de": "Ich fliege nach Peking."
-}
-]
-},
-{
-"hanzi": "分钟",
-"pinyin": "fēnzhōng",
-"deutsch": "Minute",
-"beispiele": [
-{
-"zh": "请等我五分钟。",
-"pinyin": "Qǐng děng wǒ wǔ fēn zhōng.",
-"de": "Bitte warte fünf Minuten auf mich."
-}
-]
-},
-{
 "hanzi": "高兴",
 "pinyin": "gāoxìng",
 "deutsch": "froh, erfreut",
@@ -497,18 +425,6 @@
 ]
 },
 {
-"hanzi": "会",
-"pinyin": "huì",
-"deutsch": "können (gelernt); werden",
-"beispiele": [
-{
-"zh": "你会说汉语吗？",
-"pinyin": "Nǐ huì shuō Hàn yǔ ma?",
-"de": "Kannst du Chinesisch sprechen?"
-}
-]
-},
-{
 "hanzi": "火车站",
 "pinyin": "huǒchēzhàn",
 "deutsch": "Bahnhof",
@@ -605,30 +521,6 @@
 ]
 },
 {
-"hanzi": "看见",
-"pinyin": "kànjiàn",
-"deutsch": "sehen, erblicken",
-"beispiele": [
-{
-"zh": "你看见我的猫了吗？",
-"pinyin": "Nǐ kàn jiàn wǒ de māo le ma?",
-"de": "Hast du meine Katze gesehen?"
-}
-]
-},
-{
-"hanzi": "块",
-"pinyin": "kuài",
-"deutsch": "Yuan (umgangssprachlich); Stück",
-"beispiele": [
-{
-"zh": "苹果三块钱一斤。",
-"pinyin": "Píng guǒ sān kuài qián yī jīn.",
-"de": "Äpfel kosten drei Yuan pro Pfund."
-}
-]
-},
-{
 "hanzi": "来",
 "pinyin": "lái",
 "deutsch": "kommen",
@@ -677,30 +569,6 @@
 ]
 },
 {
-"hanzi": "里",
-"pinyin": "lǐ",
-"deutsch": "in, innen",
-"beispiele": [
-{
-"zh": "杯子里有水。",
-"pinyin": "Bēi zi lǐ yǒu shuǐ.",
-"de": "Im Becher ist Wasser."
-}
-]
-},
-{
-"hanzi": "零",
-"pinyin": "líng",
-"deutsch": "null",
-"beispiele": [
-{
-"zh": "我的电话号码里有三个零。",
-"pinyin": "Wǒ de diàn huà hào mǎ lǐ yǒu sān gè líng.",
-"de": "In meiner Telefonnummer sind drei Nullen."
-}
-]
-},
-{
 "hanzi": "六",
 "pinyin": "liù",
 "deutsch": "sechs",
@@ -733,18 +601,6 @@
 "zh": "你是老师吗？",
 "pinyin": "Nǐ shì lǎo shī ma?",
 "de": "Bist du Lehrer?"
-}
-]
-},
-{
-"hanzi": "买",
-"pinyin": "mǎi",
-"deutsch": "kaufen",
-"beispiele": [
-{
-"zh": "我想买一个杯子。",
-"pinyin": "Wǒ xiǎng mǎi yí gè bēi zi.",
-"de": "Ich möchte einen Becher kaufen."
 }
 ]
 },
@@ -857,18 +713,6 @@
 ]
 },
 {
-"hanzi": "能",
-"pinyin": "néng",
-"deutsch": "können (Möglichkeit, Erlaubnis)",
-"beispiele": [
-{
-"zh": "你明天能来吗？",
-"pinyin": "Nǐ míng tiān néng lái ma?",
-"de": "Kannst du morgen kommen?"
-}
-]
-},
-{
 "hanzi": "你",
 "pinyin": "nǐ",
 "deutsch": "du",
@@ -913,18 +757,6 @@
 "zh": "他是我的好朋友。",
 "pinyin": "Tā shì wǒ de hǎo péng you.",
 "de": "Er ist mein guter Freund."
-}
-]
-},
-{
-"hanzi": "漂亮",
-"pinyin": "piàoliang",
-"deutsch": "hübsch, schön",
-"beispiele": [
-{
-"zh": "这件衣服很漂亮。",
-"pinyin": "Zhè jiàn yī fu hěn piào liang.",
-"de": "Dieses Kleidungsstück ist sehr schön."
 }
 ]
 },
@@ -977,18 +809,6 @@
 ]
 },
 {
-"hanzi": "请",
-"pinyin": "qǐng",
-"deutsch": "bitte; einladen",
-"beispiele": [
-{
-"zh": "请坐！",
-"pinyin": "Qǐng zuò!",
-"de": "Bitte setz dich!"
-}
-]
-},
-{
 "hanzi": "去",
 "pinyin": "qù",
 "deutsch": "gehen, fahren (hin)",
@@ -1025,18 +845,6 @@
 ]
 },
 {
-"hanzi": "认识",
-"pinyin": "rènshi",
-"deutsch": "kennen, kennenlernen",
-"beispiele": [
-{
-"zh": "我认识他。",
-"pinyin": "Wǒ rèn shi tā.",
-"de": "Ich kenne ihn."
-}
-]
-},
-{
 "hanzi": "日",
 "pinyin": "rì",
 "deutsch": "Tag (Datum); Sonne",
@@ -1057,18 +865,6 @@
 "zh": "我有三个朋友。",
 "pinyin": "Wǒ yǒu sān gè péng you.",
 "de": "Ich habe drei Freunde."
-}
-]
-},
-{
-"hanzi": "商店",
-"pinyin": "shāngdiàn",
-"deutsch": "Geschäft, Laden",
-"beispiele": [
-{
-"zh": "商店里有很多东西。",
-"pinyin": "Shāng diàn lǐ yǒu hěn duō dōng xi.",
-"de": "Im Laden gibt es viele Sachen."
 }
 ]
 },
@@ -1193,42 +989,6 @@
 ]
 },
 {
-"hanzi": "水果",
-"pinyin": "shuǐguǒ",
-"deutsch": "Obst",
-"beispiele": [
-{
-"zh": "你喜欢吃什么水果？",
-"pinyin": "Nǐ xǐ huan chī shén me shuǐ guǒ?",
-"de": "Welches Obst isst du gern?"
-}
-]
-},
-{
-"hanzi": "睡觉",
-"pinyin": "shuìjiào",
-"deutsch": "schlafen",
-"beispiele": [
-{
-"zh": "我十一点睡觉。",
-"pinyin": "Wǒ shí yì diǎn shuì jiào.",
-"de": "Ich gehe um elf Uhr schlafen."
-}
-]
-},
-{
-"hanzi": "说话",
-"pinyin": "shuōhuà",
-"deutsch": "sprechen, reden",
-"beispiele": [
-{
-"zh": "请不要说话。",
-"pinyin": "Qǐng bú yào shuō huà.",
-"de": "Bitte nicht reden."
-}
-]
-},
-{
 "hanzi": "四",
 "pinyin": "sì",
 "deutsch": "vier",
@@ -1289,18 +1049,6 @@
 ]
 },
 {
-"hanzi": "天气",
-"pinyin": "tiānqì",
-"deutsch": "Wetter",
-"beispiele": [
-{
-"zh": "明天天气怎么样？",
-"pinyin": "Míng tiān tiān qì zěn me yàng?",
-"de": "Wie wird das Wetter morgen?"
-}
-]
-},
-{
 "hanzi": "听",
 "pinyin": "tīng",
 "deutsch": "hören, zuhören",
@@ -1309,18 +1057,6 @@
 "zh": "我喜欢听音乐。",
 "pinyin": "Wǒ xǐ huan tīng yīn yuè.",
 "de": "Ich höre gern Musik."
-}
-]
-},
-{
-"hanzi": "同学",
-"pinyin": "tóngxué",
-"deutsch": "Mitschüler, Kommilitone",
-"beispiele": [
-{
-"zh": "他是我的同学。",
-"pinyin": "Tā shì wǒ de tóng xué.",
-"de": "Er ist mein Mitschüler."
 }
 ]
 },
@@ -1445,18 +1181,6 @@
 ]
 },
 {
-"hanzi": "想",
-"pinyin": "xiǎng",
-"deutsch": "möchten; denken; vermissen",
-"beispiele": [
-{
-"zh": "我想去中国。",
-"pinyin": "Wǒ xiǎng qù Zhōng guó.",
-"de": "Ich möchte nach China."
-}
-]
-},
-{
 "hanzi": "小",
 "pinyin": "xiǎo",
 "deutsch": "klein",
@@ -1577,18 +1301,6 @@
 ]
 },
 {
-"hanzi": "衣服",
-"pinyin": "yīfu",
-"deutsch": "Kleidung",
-"beispiele": [
-{
-"zh": "这件衣服多少钱？",
-"pinyin": "Zhè jiàn yī fu duō shao qián?",
-"de": "Wie viel kostet dieses Kleidungsstück?"
-}
-]
-},
-{
 "hanzi": "医生",
 "pinyin": "yīshēng",
 "deutsch": "Arzt, Ärztin",
@@ -1597,18 +1309,6 @@
 "zh": "我想当医生。",
 "pinyin": "Wǒ xiǎng dāng yī shēng.",
 "de": "Ich möchte Arzt werden."
-}
-]
-},
-{
-"hanzi": "医院",
-"pinyin": "yīyuàn",
-"deutsch": "Krankenhaus",
-"beispiele": [
-{
-"zh": "医院在学校前面。",
-"pinyin": "Yī yuàn zài xué xiào qián miàn.",
-"de": "Das Krankenhaus ist vor der Schule."
 }
 ]
 },
@@ -1733,18 +1433,6 @@
 ]
 },
 {
-"hanzi": "住",
-"pinyin": "zhù",
-"deutsch": "wohnen",
-"beispiele": [
-{
-"zh": "你住在哪儿？",
-"pinyin": "Nǐ zhù zài nǎr?",
-"de": "Wo wohnst du?"
-}
-]
-},
-{
 "hanzi": "桌子",
 "pinyin": "zhuōzi",
 "deutsch": "Tisch",
@@ -1781,18 +1469,6 @@
 ]
 },
 {
-"hanzi": "坐",
-"pinyin": "zuò",
-"deutsch": "sitzen; fahren mit",
-"beispiele": [
-{
-"zh": "请坐这儿。",
-"pinyin": "Qǐng zuò zhèr.",
-"de": "Bitte setz dich hierher."
-}
-]
-},
-{
 "hanzi": "做",
 "pinyin": "zuò",
 "deutsch": "machen, tun",
@@ -1810,18 +1486,6 @@
 "rubrik": "Chinesisch",
 "name": "HSK 2",
 "cards": [
-{
-"hanzi": "吧",
-"pinyin": "ba",
-"deutsch": "Partikel: Vorschlag, Vermutung",
-"beispiele": [
-{
-"zh": "我们走吧！",
-"pinyin": "Wǒ men zǒu ba!",
-"de": "Lass uns gehen!"
-}
-]
-},
 {
 "hanzi": "白",
 "pinyin": "bái",
@@ -1843,18 +1507,6 @@
 "zh": "这本书一百块钱。",
 "pinyin": "Zhè běn shū yì bǎi kuài qián.",
 "de": "Dieses Buch kostet hundert Yuan."
-}
-]
-},
-{
-"hanzi": "帮助",
-"pinyin": "bāngzhù",
-"deutsch": "helfen; Hilfe",
-"beispiele": [
-{
-"zh": "谢谢你的帮助。",
-"pinyin": "Xiè xie nǐ de bāng zhù.",
-"de": "Danke für deine Hilfe."
 }
 ]
 },
@@ -1883,18 +1535,6 @@
 ]
 },
 {
-"hanzi": "便宜",
-"pinyin": "piányi",
-"deutsch": "billig",
-"beispiele": [
-{
-"zh": "这件衣服很便宜。",
-"pinyin": "Zhè jiàn yī fu hěn pián yi.",
-"de": "Dieses Kleidungsstück ist sehr billig."
-}
-]
-},
-{
 "hanzi": "别",
 "pinyin": "bié",
 "deutsch": "nicht (Verbot); andere",
@@ -1903,18 +1543,6 @@
 "zh": "别说话！",
 "pinyin": "Bié shuō huà!",
 "de": "Sprich nicht!"
-}
-]
-},
-{
-"hanzi": "唱歌",
-"pinyin": "chànggē",
-"deutsch": "singen",
-"beispiele": [
-{
-"zh": "她很喜欢唱歌。",
-"pinyin": "Tā hěn xǐ huan chàng gē.",
-"de": "Sie singt sehr gern."
 }
 ]
 },
@@ -1931,18 +1559,6 @@
 ]
 },
 {
-"hanzi": "穿",
-"pinyin": "chuān",
-"deutsch": "anziehen, tragen",
-"beispiele": [
-{
-"zh": "今天很冷，多穿点衣服。",
-"pinyin": "Jīn tiān hěn lěng, duō chuān diǎn yī fu.",
-"de": "Heute ist es kalt, zieh dich warm an."
-}
-]
-},
-{
 "hanzi": "船",
 "pinyin": "chuán",
 "deutsch": "Schiff, Boot",
@@ -1951,18 +1567,6 @@
 "zh": "我们坐船去吧。",
 "pinyin": "Wǒ men zuò chuán qù ba.",
 "de": "Lass uns mit dem Schiff fahren."
-}
-]
-},
-{
-"hanzi": "次",
-"pinyin": "cì",
-"deutsch": "Mal (Zählwort)",
-"beispiele": [
-{
-"zh": "我去过两次北京。",
-"pinyin": "Wǒ qù guò liǎng cì Běi jīng.",
-"de": "Ich war zweimal in Peking."
 }
 ]
 },
@@ -2015,42 +1619,6 @@
 ]
 },
 {
-"hanzi": "但是",
-"pinyin": "dànshì",
-"deutsch": "aber",
-"beispiele": [
-{
-"zh": "我想去，但是我没有时间。",
-"pinyin": "Wǒ xiǎng qù, dàn shì wǒ méi yǒu shí jiān.",
-"de": "Ich möchte hin, aber ich habe keine Zeit."
-}
-]
-},
-{
-"hanzi": "到",
-"pinyin": "dào",
-"deutsch": "ankommen; bis",
-"beispiele": [
-{
-"zh": "我们到北京了。",
-"pinyin": "Wǒ men dào Běi jīng le.",
-"de": "Wir sind in Peking angekommen."
-}
-]
-},
-{
-"hanzi": "得",
-"pinyin": "de",
-"deutsch": "Strukturpartikel (Ergänzung des Grades)",
-"beispiele": [
-{
-"zh": "他跑得很快。",
-"pinyin": "Tā pǎo de hěn kuài.",
-"de": "Er läuft sehr schnell."
-}
-]
-},
-{
 "hanzi": "弟弟",
 "pinyin": "dìdi",
 "deutsch": "jüngerer Bruder",
@@ -2087,18 +1655,6 @@
 ]
 },
 {
-"hanzi": "房间",
-"pinyin": "fángjiān",
-"deutsch": "Zimmer",
-"beispiele": [
-{
-"zh": "我的房间很小。",
-"pinyin": "Wǒ de fáng jiān hěn xiǎo.",
-"de": "Mein Zimmer ist sehr klein."
-}
-]
-},
-{
 "hanzi": "非常",
 "pinyin": "fēicháng",
 "deutsch": "äußerst, sehr",
@@ -2107,42 +1663,6 @@
 "zh": "这个电影非常好看。",
 "pinyin": "Zhè ge diàn yǐng fēi cháng hǎo kàn.",
 "de": "Dieser Film ist äußerst sehenswert."
-}
-]
-},
-{
-"hanzi": "服务员",
-"pinyin": "fúwùyuán",
-"deutsch": "Kellner, Bedienung",
-"beispiele": [
-{
-"zh": "服务员，请给我一杯茶。",
-"pinyin": "Fú wù yuán, qǐng gěi wǒ yī bēi chá.",
-"de": "Bedienung, bitte eine Tasse Tee."
-}
-]
-},
-{
-"hanzi": "高",
-"pinyin": "gāo",
-"deutsch": "hoch, groß (Körper)",
-"beispiele": [
-{
-"zh": "他很高。",
-"pinyin": "Tā hěn gāo.",
-"de": "Er ist sehr groß."
-}
-]
-},
-{
-"hanzi": "告诉",
-"pinyin": "gàosu",
-"deutsch": "mitteilen, sagen",
-"beispiele": [
-{
-"zh": "请告诉我你的名字。",
-"pinyin": "Qǐng gào su wǒ nǐ de míng zi.",
-"de": "Bitte sag mir deinen Namen."
 }
 ]
 },
@@ -2183,18 +1703,6 @@
 ]
 },
 {
-"hanzi": "公斤",
-"pinyin": "gōngjīn",
-"deutsch": "Kilogramm",
-"beispiele": [
-{
-"zh": "我买了两公斤苹果。",
-"pinyin": "Wǒ mǎi le liǎng gōng jīn píng guǒ.",
-"de": "Ich habe zwei Kilo Äpfel gekauft."
-}
-]
-},
-{
 "hanzi": "公司",
 "pinyin": "gōngsī",
 "deutsch": "Firma",
@@ -2203,30 +1711,6 @@
 "zh": "他在一家大公司工作。",
 "pinyin": "Tā zài yī jiā dà gōng sī gōng zuò.",
 "de": "Er arbeitet in einer großen Firma."
-}
-]
-},
-{
-"hanzi": "贵",
-"pinyin": "guì",
-"deutsch": "teuer",
-"beispiele": [
-{
-"zh": "这个手表太贵了。",
-"pinyin": "Zhè ge shǒu biǎo tài guì le.",
-"de": "Diese Armbanduhr ist zu teuer."
-}
-]
-},
-{
-"hanzi": "还",
-"pinyin": "hái",
-"deutsch": "noch; außerdem",
-"beispiele": [
-{
-"zh": "他还没来。",
-"pinyin": "Tā hái méi lái.",
-"de": "Er ist noch nicht gekommen."
 }
 ]
 },
@@ -2315,18 +1799,6 @@
 ]
 },
 {
-"hanzi": "机场",
-"pinyin": "jīchǎng",
-"deutsch": "Flughafen",
-"beispiele": [
-{
-"zh": "我去机场接朋友。",
-"pinyin": "Wǒ qù jī chǎng jiē péng you.",
-"de": "Ich hole einen Freund vom Flughafen ab."
-}
-]
-},
-{
 "hanzi": "鸡蛋",
 "pinyin": "jīdàn",
 "deutsch": "(Hühner-)Ei",
@@ -2359,18 +1831,6 @@
 "zh": "老师在教室里。",
 "pinyin": "Lǎo shī zài jiào shì lǐ.",
 "de": "Der Lehrer ist im Klassenzimmer."
-}
-]
-},
-{
-"hanzi": "介绍",
-"pinyin": "jièshào",
-"deutsch": "vorstellen",
-"beispiele": [
-{
-"zh": "我来介绍一下，这是我朋友。",
-"pinyin": "Wǒ lái jiè shào yī xià, zhè shì wǒ péng you.",
-"de": "Darf ich vorstellen, das ist mein Freund."
 }
 ]
 },
@@ -2423,18 +1883,6 @@
 ]
 },
 {
-"hanzi": "觉得",
-"pinyin": "juéde",
-"deutsch": "finden, meinen; sich fühlen",
-"beispiele": [
-{
-"zh": "我觉得汉语很有意思。",
-"pinyin": "Wǒ jué de Hàn yǔ hěn yǒu yì si.",
-"de": "Ich finde Chinesisch sehr interessant."
-}
-]
-},
-{
 "hanzi": "咖啡",
 "pinyin": "kāfēi",
 "deutsch": "Kaffee",
@@ -2447,18 +1895,6 @@
 ]
 },
 {
-"hanzi": "开始",
-"pinyin": "kāishǐ",
-"deutsch": "anfangen",
-"beispiele": [
-{
-"zh": "考试九点开始。",
-"pinyin": "Kǎo shì jiǔ diǎn kāi shǐ.",
-"de": "Die Prüfung beginnt um neun Uhr."
-}
-]
-},
-{
 "hanzi": "考试",
 "pinyin": "kǎoshì",
 "deutsch": "Prüfung; eine Prüfung ablegen",
@@ -2467,18 +1903,6 @@
 "zh": "明天我有考试。",
 "pinyin": "Míng tiān wǒ yǒu kǎo shì.",
 "de": "Morgen habe ich eine Prüfung."
-}
-]
-},
-{
-"hanzi": "可能",
-"pinyin": "kěnéng",
-"deutsch": "möglich; vielleicht",
-"beispiele": [
-{
-"zh": "明天可能会下雨。",
-"pinyin": "Míng tiān kě néng huì xià yǔ.",
-"de": "Morgen regnet es vielleicht."
 }
 ]
 },
@@ -2515,18 +1939,6 @@
 "zh": "快点儿！",
 "pinyin": "Kuài diǎnr!",
 "de": "Schneller!"
-}
-]
-},
-{
-"hanzi": "快乐",
-"pinyin": "kuàilè",
-"deutsch": "fröhlich, glücklich",
-"beispiele": [
-{
-"zh": "生日快乐！",
-"pinyin": "Shēng rì kuài lè!",
-"de": "Alles Gute zum Geburtstag!"
 }
 ]
 },
@@ -2575,30 +1987,6 @@
 "zh": "这条路很长。",
 "pinyin": "Zhè tiáo lù hěn cháng.",
 "de": "Diese Straße ist sehr lang."
-}
-]
-},
-{
-"hanzi": "旅游",
-"pinyin": "lǚyóu",
-"deutsch": "reisen; Tourismus",
-"beispiele": [
-{
-"zh": "我喜欢旅游。",
-"pinyin": "Wǒ xǐ huan lǚ yóu.",
-"de": "Ich reise gern."
-}
-]
-},
-{
-"hanzi": "卖",
-"pinyin": "mài",
-"deutsch": "verkaufen",
-"beispiele": [
-{
-"zh": "这个商店卖水果。",
-"pinyin": "Zhè ge shāng diàn mài shuǐ guǒ.",
-"de": "Dieser Laden verkauft Obst."
 }
 ]
 },
@@ -2711,18 +2099,6 @@
 ]
 },
 {
-"hanzi": "旁边",
-"pinyin": "pángbiān",
-"deutsch": "neben, Seite",
-"beispiele": [
-{
-"zh": "医院旁边有一个商店。",
-"pinyin": "Yī yuàn páng biān yǒu yí gè shāng diàn.",
-"de": "Neben dem Krankenhaus ist ein Laden."
-}
-]
-},
-{
 "hanzi": "跑步",
 "pinyin": "pǎobù",
 "deutsch": "joggen, laufen",
@@ -2759,30 +2135,6 @@
 ]
 },
 {
-"hanzi": "起床",
-"pinyin": "qǐchuáng",
-"deutsch": "aufstehen",
-"beispiele": [
-{
-"zh": "我每天六点起床。",
-"pinyin": "Wǒ měi tiān liù diǎn qǐ chuáng.",
-"de": "Ich stehe jeden Tag um sechs Uhr auf."
-}
-]
-},
-{
-"hanzi": "千",
-"pinyin": "qiān",
-"deutsch": "tausend",
-"beispiele": [
-{
-"zh": "这个手机三千块。",
-"pinyin": "Zhè ge shǒu jī sān qiān kuài.",
-"de": "Dieses Handy kostet dreitausend Yuan."
-}
-]
-},
-{
 "hanzi": "晴",
 "pinyin": "qíng",
 "deutsch": "sonnig, klar",
@@ -2807,30 +2159,6 @@
 ]
 },
 {
-"hanzi": "让",
-"pinyin": "ràng",
-"deutsch": "lassen; veranlassen",
-"beispiele": [
-{
-"zh": "妈妈不让我看电视。",
-"pinyin": "Mā ma bù ràng wǒ kàn diàn shì.",
-"de": "Mama lässt mich nicht fernsehen."
-}
-]
-},
-{
-"hanzi": "上班",
-"pinyin": "shàngbān",
-"deutsch": "zur Arbeit gehen",
-"beispiele": [
-{
-"zh": "你几点上班？",
-"pinyin": "Nǐ jǐ diǎn shàng bān?",
-"de": "Um wie viel Uhr fängst du mit der Arbeit an?"
-}
-]
-},
-{
 "hanzi": "身体",
 "pinyin": "shēntǐ",
 "deutsch": "Körper; Gesundheit",
@@ -2839,18 +2167,6 @@
 "zh": "你身体好吗？",
 "pinyin": "Nǐ shēn tǐ hǎo ma?",
 "de": "Wie geht es dir gesundheitlich?"
-}
-]
-},
-{
-"hanzi": "生病",
-"pinyin": "shēngbìng",
-"deutsch": "krank werden",
-"beispiele": [
-{
-"zh": "他生病了，今天没来。",
-"pinyin": "Tā shēng bìng le, jīn tiān méi lái.",
-"de": "Er ist krank und heute nicht gekommen."
 }
 ]
 },
@@ -2879,30 +2195,6 @@
 ]
 },
 {
-"hanzi": "事情",
-"pinyin": "shìqing",
-"deutsch": "Angelegenheit, Sache",
-"beispiele": [
-{
-"zh": "我有一件事情要告诉你。",
-"pinyin": "Wǒ yǒu yī jiàn shì qing yào gào su nǐ.",
-"de": "Ich muss dir etwas erzählen."
-}
-]
-},
-{
-"hanzi": "手表",
-"pinyin": "shǒubiǎo",
-"deutsch": "Armbanduhr",
-"beispiele": [
-{
-"zh": "这是我爸爸的手表。",
-"pinyin": "Zhè shì wǒ bà ba de shǒu biǎo.",
-"de": "Das ist die Armbanduhr meines Vaters."
-}
-]
-},
-{
 "hanzi": "手机",
 "pinyin": "shǒujī",
 "deutsch": "Handy",
@@ -2923,18 +2215,6 @@
 "zh": "我送你一本书。",
 "pinyin": "Wǒ sòng nǐ yī běn shū.",
 "de": "Ich schenke dir ein Buch."
-}
-]
-},
-{
-"hanzi": "所以",
-"pinyin": "suǒyǐ",
-"deutsch": "deshalb, also",
-"beispiele": [
-{
-"zh": "下雨了，所以我没去。",
-"pinyin": "Xià yǔ le, suǒ yǐ wǒ méi qù.",
-"de": "Es hat geregnet, deshalb bin ich nicht hingegangen."
 }
 ]
 },
@@ -2971,18 +2251,6 @@
 "zh": "这道题很难。",
 "pinyin": "Zhè dào tí hěn nán.",
 "de": "Diese Aufgabe ist sehr schwer."
-}
-]
-},
-{
-"hanzi": "跳舞",
-"pinyin": "tiàowǔ",
-"deutsch": "tanzen",
-"beispiele": [
-{
-"zh": "她跳舞跳得很好。",
-"pinyin": "Tā tiào wǔ tiào de hěn hǎo.",
-"de": "Sie tanzt sehr gut."
 }
 ]
 },
@@ -3059,30 +2327,6 @@
 ]
 },
 {
-"hanzi": "问题",
-"pinyin": "wèntí",
-"deutsch": "Frage; Problem",
-"beispiele": [
-{
-"zh": "没问题！",
-"pinyin": "Méi wèn tí!",
-"de": "Kein Problem!"
-}
-]
-},
-{
-"hanzi": "希望",
-"pinyin": "xīwàng",
-"deutsch": "hoffen; Hoffnung",
-"beispiele": [
-{
-"zh": "我希望明天是晴天。",
-"pinyin": "Wǒ xī wàng míng tiān shì qíng tiān.",
-"de": "Ich hoffe, morgen ist es sonnig."
-}
-]
-},
-{
 "hanzi": "洗",
 "pinyin": "xǐ",
 "deutsch": "waschen",
@@ -3095,18 +2339,6 @@
 ]
 },
 {
-"hanzi": "西瓜",
-"pinyin": "xīguā",
-"deutsch": "Wassermelone",
-"beispiele": [
-{
-"zh": "夏天我喜欢吃西瓜。",
-"pinyin": "Xià tiān wǒ xǐ huan chī xī guā.",
-"de": "Im Sommer esse ich gern Wassermelone."
-}
-]
-},
-{
 "hanzi": "向",
 "pinyin": "xiàng",
 "deutsch": "nach, in Richtung",
@@ -3115,30 +2347,6 @@
 "zh": "向前走，就到了。",
 "pinyin": "Xiàng qián zǒu, jiù dào le.",
 "de": "Geh geradeaus, dann bist du da."
-}
-]
-},
-{
-"hanzi": "小时",
-"pinyin": "xiǎoshí",
-"deutsch": "Stunde",
-"beispiele": [
-{
-"zh": "我每天工作八个小时。",
-"pinyin": "Wǒ měi tiān gōng zuò bā gè xiǎo shí.",
-"de": "Ich arbeite jeden Tag acht Stunden."
-}
-]
-},
-{
-"hanzi": "笑",
-"pinyin": "xiào",
-"deutsch": "lachen, lächeln",
-"beispiele": [
-{
-"zh": "她笑得很漂亮。",
-"pinyin": "Tā xiào de hěn piào liang.",
-"de": "Sie lächelt sehr schön."
 }
 ]
 },
@@ -3167,18 +2375,6 @@
 ]
 },
 {
-"hanzi": "休息",
-"pinyin": "xiūxi",
-"deutsch": "sich ausruhen",
-"beispiele": [
-{
-"zh": "你累了，休息一下吧。",
-"pinyin": "Nǐ lèi le, xiū xi yī xià ba.",
-"de": "Du bist müde, ruh dich etwas aus."
-}
-]
-},
-{
 "hanzi": "雪",
 "pinyin": "xuě",
 "deutsch": "Schnee",
@@ -3191,30 +2387,6 @@
 ]
 },
 {
-"hanzi": "颜色",
-"pinyin": "yánsè",
-"deutsch": "Farbe",
-"beispiele": [
-{
-"zh": "你喜欢什么颜色？",
-"pinyin": "Nǐ xǐ huan shén me yán sè?",
-"de": "Welche Farbe magst du?"
-}
-]
-},
-{
-"hanzi": "眼睛",
-"pinyin": "yǎnjing",
-"deutsch": "Auge",
-"beispiele": [
-{
-"zh": "她的眼睛很大。",
-"pinyin": "Tā de yǎn jing hěn dà.",
-"de": "Sie hat sehr große Augen."
-}
-]
-},
-{
 "hanzi": "羊肉",
 "pinyin": "yángròu",
 "deutsch": "Hammelfleisch, Lammfleisch",
@@ -3223,30 +2395,6 @@
 "zh": "北京的羊肉很好吃。",
 "pinyin": "Běi jīng de yáng ròu hěn hǎo chī.",
 "de": "Das Lammfleisch in Peking ist sehr lecker."
-}
-]
-},
-{
-"hanzi": "药",
-"pinyin": "yào",
-"deutsch": "Medikament",
-"beispiele": [
-{
-"zh": "你吃药了吗？",
-"pinyin": "Nǐ chī yào le ma?",
-"de": "Hast du deine Medizin genommen?"
-}
-]
-},
-{
-"hanzi": "要",
-"pinyin": "yào",
-"deutsch": "wollen; müssen; brauchen",
-"beispiele": [
-{
-"zh": "我要一杯咖啡。",
-"pinyin": "Wǒ yào yī bēi kā fēi.",
-"de": "Ich möchte einen Kaffee."
 }
 ]
 },
@@ -3271,18 +2419,6 @@
 "zh": "我们一起去吧。",
 "pinyin": "Wǒ men yì qǐ qù ba.",
 "de": "Lass uns zusammen gehen."
-}
-]
-},
-{
-"hanzi": "已经",
-"pinyin": "yǐjīng",
-"deutsch": "schon, bereits",
-"beispiele": [
-{
-"zh": "他已经回家了。",
-"pinyin": "Tā yǐ jīng huí jiā le.",
-"de": "Er ist schon nach Hause gegangen."
 }
 ]
 },
@@ -3383,30 +2519,6 @@
 ]
 },
 {
-"hanzi": "运动",
-"pinyin": "yùndòng",
-"deutsch": "Sport; Sport treiben",
-"beispiele": [
-{
-"zh": "你喜欢什么运动？",
-"pinyin": "Nǐ xǐ huan shén me yùn dòng?",
-"de": "Welchen Sport magst du?"
-}
-]
-},
-{
-"hanzi": "再",
-"pinyin": "zài",
-"deutsch": "wieder, noch einmal",
-"beispiele": [
-{
-"zh": "请再说一次。",
-"pinyin": "Qǐng zài shuō yī cì.",
-"de": "Bitte sag es noch einmal."
-}
-]
-},
-{
 "hanzi": "早上",
 "pinyin": "zǎoshang",
 "deutsch": "Morgen (Tageszeit)",
@@ -3431,18 +2543,6 @@
 ]
 },
 {
-"hanzi": "长",
-"pinyin": "cháng",
-"deutsch": "lang",
-"beispiele": [
-{
-"zh": "她的头发很长。",
-"pinyin": "Tā de tóu fa hěn cháng.",
-"de": "Sie hat sehr lange Haare."
-}
-]
-},
-{
 "hanzi": "丈夫",
 "pinyin": "zhàngfu",
 "deutsch": "Ehemann",
@@ -3451,30 +2551,6 @@
 "zh": "她丈夫是医生。",
 "pinyin": "Tā zhàng fu shì yī shēng.",
 "de": "Ihr Mann ist Arzt."
-}
-]
-},
-{
-"hanzi": "找",
-"pinyin": "zhǎo",
-"deutsch": "suchen",
-"beispiele": [
-{
-"zh": "我在找我的手机。",
-"pinyin": "Wǒ zài zhǎo wǒ de shǒu jī.",
-"de": "Ich suche mein Handy."
-}
-]
-},
-{
-"hanzi": "着",
-"pinyin": "zhe",
-"deutsch": "Partikel: andauernder Zustand",
-"beispiele": [
-{
-"zh": "门开着。",
-"pinyin": "Mén kāi zhe.",
-"de": "Die Tür steht offen."
 }
 ]
 },
@@ -3503,30 +2579,6 @@
 ]
 },
 {
-"hanzi": "知道",
-"pinyin": "zhīdao",
-"deutsch": "wissen",
-"beispiele": [
-{
-"zh": "我不知道他的名字。",
-"pinyin": "Wǒ bù zhī dao tā de míng zi.",
-"de": "Ich kenne seinen Namen nicht."
-}
-]
-},
-{
-"hanzi": "准备",
-"pinyin": "zhǔnbèi",
-"deutsch": "vorbereiten; vorhaben",
-"beispiele": [
-{
-"zh": "我在准备考试。",
-"pinyin": "Wǒ zài zhǔn bèi kǎo shì.",
-"de": "Ich bereite mich auf die Prüfung vor."
-}
-]
-},
-{
 "hanzi": "自行车",
 "pinyin": "zìxíngchē",
 "deutsch": "Fahrrad",
@@ -3535,30 +2587,6 @@
 "zh": "我骑自行车去学校。",
 "pinyin": "Wǒ qí zì xíng chē qù xué xiào.",
 "de": "Ich fahre mit dem Fahrrad zur Schule."
-}
-]
-},
-{
-"hanzi": "走",
-"pinyin": "zǒu",
-"deutsch": "gehen, laufen; weggehen",
-"beispiele": [
-{
-"zh": "我们走吧。",
-"pinyin": "Wǒ men zǒu ba.",
-"de": "Lass uns gehen."
-}
-]
-},
-{
-"hanzi": "最",
-"pinyin": "zuì",
-"deutsch": "am meisten, -ste(r)",
-"beispiele": [
-{
-"zh": "我最喜欢吃苹果。",
-"pinyin": "Wǒ zuì xǐ huan chī píng guǒ.",
-"de": "Am liebsten esse ich Äpfel."
 }
 ]
 },
@@ -3601,30 +2629,6 @@
 "zh": "这里的风景多美啊！",
 "pinyin": "Zhè lǐ de fēng jǐng duō měi a!",
 "de": "Wie schön die Landschaft hier ist!"
-}
-]
-},
-{
-"hanzi": "矮",
-"pinyin": "ǎi",
-"deutsch": "klein (Körpergröße), niedrig",
-"beispiele": [
-{
-"zh": "我比哥哥矮一点儿。",
-"pinyin": "Wǒ bǐ gē ge ǎi yì diǎnr.",
-"de": "Ich bin etwas kleiner als mein älterer Bruder."
-}
-]
-},
-{
-"hanzi": "爱好",
-"pinyin": "àihào",
-"deutsch": "Hobby; gern tun",
-"beispiele": [
-{
-"zh": "你有什么爱好？",
-"pinyin": "Nǐ yǒu shén me ài hào?",
-"de": "Was hast du für Hobbys?"
 }
 ]
 },
@@ -3689,18 +2693,6 @@
 ]
 },
 {
-"hanzi": "办公室",
-"pinyin": "bàngōngshì",
-"deutsch": "Büro",
-"beispiele": [
-{
-"zh": "经理在办公室里。",
-"pinyin": "Jīng lǐ zài bàn gōng shì lǐ.",
-"de": "Der Manager ist im Büro."
-}
-]
-},
-{
 "hanzi": "半",
 "pinyin": "bàn",
 "deutsch": "halb",
@@ -3709,18 +2701,6 @@
 "zh": "现在八点半。",
 "pinyin": "Xiàn zài bā diǎn bàn.",
 "de": "Es ist jetzt halb neun."
-}
-]
-},
-{
-"hanzi": "帮忙",
-"pinyin": "bāngmáng",
-"deutsch": "helfen",
-"beispiele": [
-{
-"zh": "你能帮我一个忙吗？",
-"pinyin": "Nǐ néng bāng wǒ yí gè máng ma?",
-"de": "Kannst du mir einen Gefallen tun?"
 }
 ]
 },
@@ -3769,18 +2749,6 @@
 "zh": "我的自行车被偷了。",
 "pinyin": "Wǒ de zì xíng chē bèi tōu le.",
 "de": "Mein Fahrrad wurde gestohlen."
-}
-]
-},
-{
-"hanzi": "鼻子",
-"pinyin": "bízi",
-"deutsch": "Nase",
-"beispiele": [
-{
-"zh": "他的鼻子很高。",
-"pinyin": "Tā de bí zi hěn gāo.",
-"de": "Er hat eine hohe Nase."
 }
 ]
 },
@@ -3965,18 +2933,6 @@
 ]
 },
 {
-"hanzi": "超市",
-"pinyin": "chāoshì",
-"deutsch": "Supermarkt",
-"beispiele": [
-{
-"zh": "我去超市买东西。",
-"pinyin": "Wǒ qù chāo shì mǎi dōng xi.",
-"de": "Ich gehe im Supermarkt einkaufen."
-}
-]
-},
-{
 "hanzi": "衬衫",
 "pinyin": "chènshān",
 "deutsch": "Hemd, Bluse",
@@ -3997,18 +2953,6 @@
 "zh": "他的考试成绩很好。",
 "pinyin": "Tā de kǎo shì chéng jì hěn hǎo.",
 "de": "Seine Prüfungsnote ist sehr gut."
-}
-]
-},
-{
-"hanzi": "城市",
-"pinyin": "chéngshì",
-"deutsch": "Stadt",
-"beispiele": [
-{
-"zh": "北京是一个大城市。",
-"pinyin": "Běi jīng shì yí gè dà chéng shì.",
-"de": "Peking ist eine große Stadt."
 }
 ]
 },
@@ -4109,18 +3053,6 @@
 ]
 },
 {
-"hanzi": "打算",
-"pinyin": "dǎsuan",
-"deutsch": "vorhaben, planen",
-"beispiele": [
-{
-"zh": "你打算什么时候去中国？",
-"pinyin": "Nǐ dǎ suan shén me shí hou qù Zhōng guó?",
-"de": "Wann hast du vor, nach China zu fahren?"
-}
-]
-},
-{
 "hanzi": "带",
 "pinyin": "dài",
 "deutsch": "mitnehmen, mitbringen",
@@ -4177,30 +3109,6 @@
 "zh": "他高兴地笑了。",
 "pinyin": "Tā gāo xìng de xiào le.",
 "de": "Er lachte fröhlich."
-}
-]
-},
-{
-"hanzi": "地方",
-"pinyin": "dìfang",
-"deutsch": "Ort, Platz",
-"beispiele": [
-{
-"zh": "这是什么地方？",
-"pinyin": "Zhè shì shén me dì fang?",
-"de": "Was ist das für ein Ort?"
-}
-]
-},
-{
-"hanzi": "地铁",
-"pinyin": "dìtiě",
-"deutsch": "U-Bahn",
-"beispiele": [
-{
-"zh": "我坐地铁上班。",
-"pinyin": "Wǒ zuò dì tiě shàng bān.",
-"de": "Ich fahre mit der U-Bahn zur Arbeit."
 }
 ]
 },
@@ -4265,18 +3173,6 @@
 ]
 },
 {
-"hanzi": "东",
-"pinyin": "dōng",
-"deutsch": "Osten",
-"beispiele": [
-{
-"zh": "太阳从东边出来。",
-"pinyin": "Tài yáng cóng dōng biān chū lái.",
-"de": "Die Sonne geht im Osten auf."
-}
-]
-},
-{
 "hanzi": "冬",
 "pinyin": "dōng",
 "deutsch": "Winter",
@@ -4297,18 +3193,6 @@
 "zh": "你喜欢什么动物？",
 "pinyin": "Nǐ xǐ huan shén me dòng wù?",
 "de": "Welche Tiere magst du?"
-}
-]
-},
-{
-"hanzi": "短",
-"pinyin": "duǎn",
-"deutsch": "kurz",
-"beispiele": [
-{
-"zh": "这条裤子太短了。",
-"pinyin": "Zhè tiáo kù zi tài duǎn le.",
-"de": "Diese Hose ist zu kurz."
 }
 ]
 },
@@ -4373,18 +3257,6 @@
 ]
 },
 {
-"hanzi": "耳朵",
-"pinyin": "ěrduo",
-"deutsch": "Ohr",
-"beispiele": [
-{
-"zh": "我的耳朵有点儿疼。",
-"pinyin": "Wǒ de ěr duo yǒu diǎnr téng.",
-"de": "Mein Ohr tut etwas weh."
-}
-]
-},
-{
 "hanzi": "发烧",
 "pinyin": "fāshāo",
 "deutsch": "Fieber haben",
@@ -4409,18 +3281,6 @@
 ]
 },
 {
-"hanzi": "方便",
-"pinyin": "fāngbiàn",
-"deutsch": "bequem, praktisch",
-"beispiele": [
-{
-"zh": "住在这儿很方便。",
-"pinyin": "Zhù zài zhèr hěn fāng biàn.",
-"de": "Hier zu wohnen ist sehr praktisch."
-}
-]
-},
-{
 "hanzi": "放",
 "pinyin": "fàng",
 "deutsch": "legen, stellen",
@@ -4441,18 +3301,6 @@
 "zh": "放心吧，我会照顾好自己。",
 "pinyin": "Fàng xīn ba, wǒ huì zhào gù hǎo zì jǐ.",
 "de": "Keine Sorge, ich passe gut auf mich auf."
-}
-]
-},
-{
-"hanzi": "分",
-"pinyin": "fēn",
-"deutsch": "teilen; Minute; Punkt",
-"beispiele": [
-{
-"zh": "我们把蛋糕分了吧。",
-"pinyin": "Wǒ men bǎ dàn gāo fēn le ba.",
-"de": "Lass uns den Kuchen aufteilen."
 }
 ]
 },
@@ -4565,18 +3413,6 @@
 ]
 },
 {
-"hanzi": "公园",
-"pinyin": "gōngyuán",
-"deutsch": "Park",
-"beispiele": [
-{
-"zh": "我们去公园散步吧。",
-"pinyin": "Wǒ men qù gōng yuán sàn bù ba.",
-"de": "Lass uns im Park spazieren gehen."
-}
-]
-},
-{
 "hanzi": "故事",
 "pinyin": "gùshi",
 "deutsch": "Geschichte, Erzählung",
@@ -4649,30 +3485,6 @@
 ]
 },
 {
-"hanzi": "国家",
-"pinyin": "guójiā",
-"deutsch": "Land, Staat",
-"beispiele": [
-{
-"zh": "你去过哪些国家？",
-"pinyin": "Nǐ qù guò nǎ xiē guó jiā?",
-"de": "In welchen Ländern warst du schon?"
-}
-]
-},
-{
-"hanzi": "果汁",
-"pinyin": "guǒzhī",
-"deutsch": "Fruchtsaft",
-"beispiele": [
-{
-"zh": "我要一杯果汁。",
-"pinyin": "Wǒ yào yī bēi guǒ zhī.",
-"de": "Ich möchte einen Fruchtsaft."
-}
-]
-},
-{
 "hanzi": "过去",
 "pinyin": "guòqù",
 "deutsch": "Vergangenheit; vorbeigehen",
@@ -4681,18 +3493,6 @@
 "zh": "过去的事情就别想了。",
 "pinyin": "Guò qù de shì qing jiù bié xiǎng le.",
 "de": "Denk nicht mehr an Vergangenes."
-}
-]
-},
-{
-"hanzi": "还是",
-"pinyin": "háishi",
-"deutsch": "oder (Frage); immer noch; lieber",
-"beispiele": [
-{
-"zh": "你喝茶还是喝咖啡？",
-"pinyin": "Nǐ hē chá hái shi hē kā fēi?",
-"de": "Trinkst du Tee oder Kaffee?"
 }
 ]
 },
@@ -4781,18 +3581,6 @@
 ]
 },
 {
-"hanzi": "坏",
-"pinyin": "huài",
-"deutsch": "schlecht; kaputt",
-"beispiele": [
-{
-"zh": "我的手机坏了。",
-"pinyin": "Wǒ de shǒu jī huài le.",
-"de": "Mein Handy ist kaputt."
-}
-]
-},
-{
 "hanzi": "环境",
 "pinyin": "huánjìng",
 "deutsch": "Umwelt, Umgebung",
@@ -4817,18 +3605,6 @@
 ]
 },
 {
-"hanzi": "换",
-"pinyin": "huàn",
-"deutsch": "wechseln, tauschen",
-"beispiele": [
-{
-"zh": "我想换一件衣服。",
-"pinyin": "Wǒ xiǎng huàn yī jiàn yī fu.",
-"de": "Ich möchte mich umziehen."
-}
-]
-},
-{
 "hanzi": "黄",
 "pinyin": "huáng",
 "deutsch": "gelb",
@@ -4849,18 +3625,6 @@
 "zh": "下午有一个会议。",
 "pinyin": "Xià wǔ yǒu yí gè huì yì.",
 "de": "Am Nachmittag ist eine Besprechung."
-}
-]
-},
-{
-"hanzi": "或者",
-"pinyin": "huòzhě",
-"deutsch": "oder (Aussage)",
-"beispiele": [
-{
-"zh": "你可以坐地铁或者坐公共汽车。",
-"pinyin": "Nǐ kě yǐ zuò dì tiě huò zhě zuò gōng gòng qì chē.",
-"de": "Du kannst mit der U-Bahn oder dem Bus fahren."
 }
 ]
 },
@@ -4913,18 +3677,6 @@
 ]
 },
 {
-"hanzi": "季节",
-"pinyin": "jìjié",
-"deutsch": "Jahreszeit",
-"beispiele": [
-{
-"zh": "你最喜欢哪个季节？",
-"pinyin": "Nǐ zuì xǐ huan nǎ ge jì jié?",
-"de": "Welche Jahreszeit magst du am liebsten?"
-}
-]
-},
-{
 "hanzi": "检查",
 "pinyin": "jiǎnchá",
 "deutsch": "untersuchen, kontrollieren",
@@ -4945,18 +3697,6 @@
 "zh": "这个问题很简单。",
 "pinyin": "Zhè ge wèn tí hěn jiǎn dān.",
 "de": "Diese Frage ist sehr einfach."
-}
-]
-},
-{
-"hanzi": "见面",
-"pinyin": "jiànmiàn",
-"deutsch": "sich treffen",
-"beispiele": [
-{
-"zh": "我们明天见面吧。",
-"pinyin": "Wǒ men míng tiān jiàn miàn ba.",
-"de": "Lass uns morgen treffen."
 }
 ]
 },
@@ -5081,18 +3821,6 @@
 ]
 },
 {
-"hanzi": "结束",
-"pinyin": "jiéshù",
-"deutsch": "enden, beenden",
-"beispiele": [
-{
-"zh": "会议几点结束？",
-"pinyin": "Huì yì jǐ diǎn jié shù?",
-"de": "Um wie viel Uhr endet die Besprechung?"
-}
-]
-},
-{
 "hanzi": "解决",
 "pinyin": "jiějué",
 "deutsch": "lösen",
@@ -5101,30 +3829,6 @@
 "zh": "这个问题已经解决了。",
 "pinyin": "Zhè ge wèn tí yǐ jīng jiě jué le.",
 "de": "Dieses Problem ist schon gelöst."
-}
-]
-},
-{
-"hanzi": "借",
-"pinyin": "jiè",
-"deutsch": "leihen, ausleihen",
-"beispiele": [
-{
-"zh": "我可以借你的笔吗？",
-"pinyin": "Wǒ kě yǐ jiè nǐ de bǐ ma?",
-"de": "Darf ich mir deinen Stift leihen?"
-}
-]
-},
-{
-"hanzi": "经常",
-"pinyin": "jīngcháng",
-"deutsch": "oft",
-"beispiele": [
-{
-"zh": "我经常去图书馆。",
-"pinyin": "Wǒ jīng cháng qù tú shū guǎn.",
-"de": "Ich gehe oft in die Bibliothek."
 }
 ]
 },
@@ -5213,18 +3917,6 @@
 ]
 },
 {
-"hanzi": "可爱",
-"pinyin": "kě'ài",
-"deutsch": "niedlich, süß",
-"beispiele": [
-{
-"zh": "这只熊猫很可爱。",
-"pinyin": "Zhè zhī xióng māo hěn kě ài.",
-"de": "Dieser Panda ist sehr niedlich."
-}
-]
-},
-{
 "hanzi": "渴",
 "pinyin": "kě",
 "deutsch": "durstig",
@@ -5297,18 +3989,6 @@
 ]
 },
 {
-"hanzi": "裤子",
-"pinyin": "kùzi",
-"deutsch": "Hose",
-"beispiele": [
-{
-"zh": "这条裤子多少钱？",
-"pinyin": "Zhè tiáo kù zi duō shao qián?",
-"de": "Wie viel kostet diese Hose?"
-}
-]
-},
-{
 "hanzi": "筷子",
 "pinyin": "kuàizi",
 "deutsch": "Essstäbchen",
@@ -5377,18 +4057,6 @@
 "zh": "这是我送你的礼物。",
 "pinyin": "Zhè shì wǒ sòng nǐ de lǐ wù.",
 "de": "Das ist mein Geschenk für dich."
-}
-]
-},
-{
-"hanzi": "历史",
-"pinyin": "lìshǐ",
-"deutsch": "Geschichte (Fach)",
-"beispiele": [
-{
-"zh": "我对中国历史很感兴趣。",
-"pinyin": "Wǒ duì Zhōng guó lì shǐ hěn gǎn xìng qù.",
-"de": "Ich interessiere mich sehr für chinesische Geschichte."
 }
 ]
 },
@@ -5501,18 +4169,6 @@
 ]
 },
 {
-"hanzi": "满意",
-"pinyin": "mǎnyì",
-"deutsch": "zufrieden",
-"beispiele": [
-{
-"zh": "你对这个房间满意吗？",
-"pinyin": "Nǐ duì zhè ge fáng jiān mǎn yì ma?",
-"de": "Bist du mit diesem Zimmer zufrieden?"
-}
-]
-},
-{
 "hanzi": "帽子",
 "pinyin": "màozi",
 "deutsch": "Hut, Mütze",
@@ -5521,30 +4177,6 @@
 "zh": "外面很冷，戴上帽子吧。",
 "pinyin": "Wài miàn hěn lěng, dài shàng mào zi ba.",
 "de": "Draußen ist es kalt, setz eine Mütze auf."
-}
-]
-},
-{
-"hanzi": "米",
-"pinyin": "mǐ",
-"deutsch": "Meter; Reis (roh)",
-"beispiele": [
-{
-"zh": "这条河有一百米宽。",
-"pinyin": "Zhè tiáo hé yǒu yì bǎi mǐ kuān.",
-"de": "Dieser Fluss ist hundert Meter breit."
-}
-]
-},
-{
-"hanzi": "面包",
-"pinyin": "miànbāo",
-"deutsch": "Brot",
-"beispiele": [
-{
-"zh": "我早上吃面包。",
-"pinyin": "Wǒ zǎo shang chī miàn bāo.",
-"de": "Morgens esse ich Brot."
 }
 ]
 },
@@ -5561,30 +4193,6 @@
 ]
 },
 {
-"hanzi": "明白",
-"pinyin": "míngbai",
-"deutsch": "verstehen; klar",
-"beispiele": [
-{
-"zh": "我明白你的意思了。",
-"pinyin": "Wǒ míng bai nǐ de yì si le.",
-"de": "Ich habe verstanden, was du meinst."
-}
-]
-},
-{
-"hanzi": "拿",
-"pinyin": "ná",
-"deutsch": "nehmen, halten",
-"beispiele": [
-{
-"zh": "请帮我拿一下。",
-"pinyin": "Qǐng bāng wǒ ná yī xià.",
-"de": "Bitte halt das mal für mich."
-}
-]
-},
-{
 "hanzi": "奶奶",
 "pinyin": "nǎinai",
 "deutsch": "Oma (väterlicherseits)",
@@ -5593,18 +4201,6 @@
 "zh": "奶奶今年八十岁了。",
 "pinyin": "Nǎi nai jīn nián bā shí suì le.",
 "de": "Oma ist dieses Jahr achtzig geworden."
-}
-]
-},
-{
-"hanzi": "南",
-"pinyin": "nán",
-"deutsch": "Süden",
-"beispiele": [
-{
-"zh": "我家在城市的南边。",
-"pinyin": "Wǒ jiā zài chéng shì de nán biān.",
-"de": "Mein Zuhause ist im Süden der Stadt."
 }
 ]
 },
@@ -5645,18 +4241,6 @@
 ]
 },
 {
-"hanzi": "年轻",
-"pinyin": "niánqīng",
-"deutsch": "jung",
-"beispiele": [
-{
-"zh": "你看起来很年轻。",
-"pinyin": "Nǐ kàn qǐ lai hěn nián qīng.",
-"de": "Du siehst sehr jung aus."
-}
-]
-},
-{
 "hanzi": "鸟",
 "pinyin": "niǎo",
 "deutsch": "Vogel",
@@ -5681,18 +4265,6 @@
 ]
 },
 {
-"hanzi": "爬山",
-"pinyin": "páshān",
-"deutsch": "wandern, Berg besteigen",
-"beispiele": [
-{
-"zh": "周末我们去爬山吧。",
-"pinyin": "Zhōu mò wǒ men qù pá shān ba.",
-"de": "Lass uns am Wochenende wandern gehen."
-}
-]
-},
-{
 "hanzi": "盘子",
 "pinyin": "pánzi",
 "deutsch": "Teller",
@@ -5705,18 +4277,6 @@
 ]
 },
 {
-"hanzi": "胖",
-"pinyin": "pàng",
-"deutsch": "dick",
-"beispiele": [
-{
-"zh": "我最近胖了。",
-"pinyin": "Wǒ zuì jìn pàng le.",
-"de": "Ich habe in letzter Zeit zugenommen."
-}
-]
-},
-{
 "hanzi": "啤酒",
 "pinyin": "píjiǔ",
 "deutsch": "Bier",
@@ -5725,18 +4285,6 @@
 "zh": "德国的啤酒很有名。",
 "pinyin": "Dé guó de pí jiǔ hěn yǒu míng.",
 "de": "Deutsches Bier ist sehr berühmt."
-}
-]
-},
-{
-"hanzi": "葡萄",
-"pinyin": "pútao",
-"deutsch": "Weintraube",
-"beispiele": [
-{
-"zh": "我喜欢吃葡萄。",
-"pinyin": "Wǒ xǐ huan chī pú tao.",
-"de": "Ich esse gern Trauben."
 }
 ]
 },
@@ -5761,18 +4309,6 @@
 "zh": "其实我不喜欢喝咖啡。",
 "pinyin": "Qí shí wǒ bù xǐ huan hē kā fēi.",
 "de": "Eigentlich trinke ich nicht gern Kaffee."
-}
-]
-},
-{
-"hanzi": "其他",
-"pinyin": "qítā",
-"deutsch": "andere(r, s)",
-"beispiele": [
-{
-"zh": "其他人都走了。",
-"pinyin": "Qí tā rén dōu zǒu le.",
-"de": "Die anderen sind alle gegangen."
 }
 ]
 },
@@ -5813,18 +4349,6 @@
 ]
 },
 {
-"hanzi": "清楚",
-"pinyin": "qīngchu",
-"deutsch": "klar, deutlich",
-"beispiele": [
-{
-"zh": "我听不清楚。",
-"pinyin": "Wǒ tīng bù qīng chu.",
-"de": "Ich kann es nicht deutlich hören."
-}
-]
-},
-{
 "hanzi": "秋",
 "pinyin": "qiū",
 "deutsch": "Herbst",
@@ -5857,18 +4381,6 @@
 "zh": "我先洗澡，然后吃饭。",
 "pinyin": "Wǒ xiān xǐ zǎo, rán hòu chī fàn.",
 "de": "Ich dusche zuerst und esse dann."
-}
-]
-},
-{
-"hanzi": "热情",
-"pinyin": "rèqíng",
-"deutsch": "herzlich, enthusiastisch",
-"beispiele": [
-{
-"zh": "中国人很热情。",
-"pinyin": "Zhōng guó rén hěn rè qíng.",
-"de": "Chinesen sind sehr herzlich."
 }
 ]
 },
@@ -5909,18 +4421,6 @@
 ]
 },
 {
-"hanzi": "如果",
-"pinyin": "rúguǒ",
-"deutsch": "wenn, falls",
-"beispiele": [
-{
-"zh": "如果明天下雨，我们就不去了。",
-"pinyin": "Rú guǒ míng tiān xià yǔ, wǒ men jiù bù qù le.",
-"de": "Wenn es morgen regnet, gehen wir nicht."
-}
-]
-},
-{
 "hanzi": "伞",
 "pinyin": "sǎn",
 "deutsch": "Regenschirm",
@@ -5957,18 +4457,6 @@
 ]
 },
 {
-"hanzi": "声音",
-"pinyin": "shēngyīn",
-"deutsch": "Stimme, Geräusch",
-"beispiele": [
-{
-"zh": "请说话的声音小一点儿。",
-"pinyin": "Qǐng shuō huà de shēng yīn xiǎo yì diǎnr.",
-"de": "Bitte sprich etwas leiser."
-}
-]
-},
-{
 "hanzi": "使",
 "pinyin": "shǐ",
 "deutsch": "veranlassen, machen dass",
@@ -5993,18 +4481,6 @@
 ]
 },
 {
-"hanzi": "瘦",
-"pinyin": "shòu",
-"deutsch": "dünn, schlank",
-"beispiele": [
-{
-"zh": "她比以前瘦了。",
-"pinyin": "Tā bǐ yǐ qián shòu le.",
-"de": "Sie ist dünner als früher."
-}
-]
-},
-{
 "hanzi": "叔叔",
 "pinyin": "shūshu",
 "deutsch": "Onkel",
@@ -6013,18 +4489,6 @@
 "zh": "叔叔，您好！",
 "pinyin": "Shū shu, nín hǎo!",
 "de": "Hallo, Onkel!"
-}
-]
-},
-{
-"hanzi": "舒服",
-"pinyin": "shūfu",
-"deutsch": "bequem; wohl fühlen",
-"beispiele": [
-{
-"zh": "我今天不太舒服。",
-"pinyin": "Wǒ jīn tiān bù tài shū fu.",
-"de": "Ich fühle mich heute nicht so wohl."
 }
 ]
 },
@@ -6061,18 +4525,6 @@
 "zh": "睡觉前要刷牙。",
 "pinyin": "Shuì jiào qián yào shuā yá.",
 "de": "Vor dem Schlafen muss man Zähne putzen."
-}
-]
-},
-{
-"hanzi": "双",
-"pinyin": "shuāng",
-"deutsch": "Paar",
-"beispiele": [
-{
-"zh": "我买了一双鞋。",
-"pinyin": "Wǒ mǎi le yī shuāng xié.",
-"de": "Ich habe ein Paar Schuhe gekauft."
 }
 ]
 },
@@ -6137,18 +4589,6 @@
 ]
 },
 {
-"hanzi": "特别",
-"pinyin": "tèbié",
-"deutsch": "besonders",
-"beispiele": [
-{
-"zh": "这个蛋糕特别好吃。",
-"pinyin": "Zhè ge dàn gāo tè bié hǎo chī.",
-"de": "Dieser Kuchen ist besonders lecker."
-}
-]
-},
-{
 "hanzi": "疼",
 "pinyin": "téng",
 "deutsch": "schmerzen, wehtun",
@@ -6185,18 +4625,6 @@
 ]
 },
 {
-"hanzi": "甜",
-"pinyin": "tián",
-"deutsch": "süß",
-"beispiele": [
-{
-"zh": "这个西瓜很甜。",
-"pinyin": "Zhè ge xī guā hěn tián.",
-"de": "Diese Wassermelone ist sehr süß."
-}
-]
-},
-{
 "hanzi": "条",
 "pinyin": "tiáo",
 "deutsch": "Zählwort für lange, schmale Dinge",
@@ -6229,18 +4657,6 @@
 "zh": "我同意你的看法。",
 "pinyin": "Wǒ tóng yì nǐ de kàn fǎ.",
 "de": "Ich stimme deiner Ansicht zu."
-}
-]
-},
-{
-"hanzi": "头发",
-"pinyin": "tóufa",
-"deutsch": "Haar (Kopf)",
-"beispiele": [
-{
-"zh": "她的头发很长。",
-"pinyin": "Tā de tóu fa hěn cháng.",
-"de": "Ihre Haare sind sehr lang."
 }
 ]
 },
@@ -6377,18 +4793,6 @@
 ]
 },
 {
-"hanzi": "西",
-"pinyin": "xī",
-"deutsch": "Westen",
-"beispiele": [
-{
-"zh": "太阳从西边下山。",
-"pinyin": "Tài yáng cóng xī biān xià shān.",
-"de": "Die Sonne geht im Westen unter."
-}
-]
-},
-{
 "hanzi": "习惯",
 "pinyin": "xíguàn",
 "deutsch": "Gewohnheit; gewöhnt sein",
@@ -6397,18 +4801,6 @@
 "zh": "我已经习惯了这里的生活。",
 "pinyin": "Wǒ yǐ jīng xí guàn le zhè lǐ de shēng huó.",
 "de": "Ich habe mich an das Leben hier gewöhnt."
-}
-]
-},
-{
-"hanzi": "洗手间",
-"pinyin": "xǐshǒujiān",
-"deutsch": "Toilette",
-"beispiele": [
-{
-"zh": "请问，洗手间在哪儿？",
-"pinyin": "Qǐng wèn, xǐ shǒu jiān zài nǎr?",
-"de": "Entschuldigung, wo ist die Toilette?"
 }
 ]
 },
@@ -6469,30 +4861,6 @@
 "zh": "我相信你。",
 "pinyin": "Wǒ xiāng xìn nǐ.",
 "de": "Ich glaube dir."
-}
-]
-},
-{
-"hanzi": "香蕉",
-"pinyin": "xiāngjiāo",
-"deutsch": "Banane",
-"beispiele": [
-{
-"zh": "猴子喜欢吃香蕉。",
-"pinyin": "Hóu zi xǐ huan chī xiāng jiāo.",
-"de": "Affen essen gern Bananen."
-}
-]
-},
-{
-"hanzi": "像",
-"pinyin": "xiàng",
-"deutsch": "ähneln; wie",
-"beispiele": [
-{
-"zh": "你很像你妈妈。",
-"pinyin": "Nǐ hěn xiàng nǐ mā ma.",
-"de": "Du siehst deiner Mutter sehr ähnlich."
 }
 ]
 },
@@ -6593,18 +4961,6 @@
 ]
 },
 {
-"hanzi": "熊猫",
-"pinyin": "xióngmāo",
-"deutsch": "Panda",
-"beispiele": [
-{
-"zh": "熊猫是中国的国宝。",
-"pinyin": "Xióng māo shì Zhōng guó de guó bǎo.",
-"de": "Der Panda ist Chinas Nationalschatz."
-}
-]
-},
-{
 "hanzi": "需要",
 "pinyin": "xūyào",
 "deutsch": "brauchen",
@@ -6625,18 +4981,6 @@
 "zh": "你可以自己选择。",
 "pinyin": "Nǐ kě yǐ zì jǐ xuǎn zé.",
 "de": "Du kannst selbst wählen."
-}
-]
-},
-{
-"hanzi": "眼镜",
-"pinyin": "yǎnjìng",
-"deutsch": "Brille",
-"beispiele": [
-{
-"zh": "我找不到我的眼镜了。",
-"pinyin": "Wǒ zhǎo bú dào wǒ de yǎn jìng le.",
-"de": "Ich finde meine Brille nicht."
 }
 ]
 },
@@ -6701,90 +5045,6 @@
 ]
 },
 {
-"hanzi": "一共",
-"pinyin": "yígòng",
-"deutsch": "insgesamt",
-"beispiele": [
-{
-"zh": "一共多少钱？",
-"pinyin": "Yí gòng duō shao qián?",
-"de": "Wie viel macht das insgesamt?"
-}
-]
-},
-{
-"hanzi": "一会儿",
-"pinyin": "yíhuìr",
-"deutsch": "einen Moment",
-"beispiele": [
-{
-"zh": "请等一会儿。",
-"pinyin": "Qǐng děng yī huìr.",
-"de": "Bitte warte einen Moment."
-}
-]
-},
-{
-"hanzi": "一样",
-"pinyin": "yíyàng",
-"deutsch": "gleich",
-"beispiele": [
-{
-"zh": "我们的衣服一样。",
-"pinyin": "Wǒ men de yī fu yí yàng.",
-"de": "Unsere Kleidung ist gleich."
-}
-]
-},
-{
-"hanzi": "一直",
-"pinyin": "yìzhí",
-"deutsch": "immer; geradeaus",
-"beispiele": [
-{
-"zh": "一直往前走。",
-"pinyin": "Yì zhí wǎng qián zǒu.",
-"de": "Geh immer geradeaus."
-}
-]
-},
-{
-"hanzi": "以后",
-"pinyin": "yǐhòu",
-"deutsch": "danach; in Zukunft",
-"beispiele": [
-{
-"zh": "以后我想当医生。",
-"pinyin": "Yǐ hòu wǒ xiǎng dāng yī shēng.",
-"de": "In Zukunft möchte ich Arzt werden."
-}
-]
-},
-{
-"hanzi": "以前",
-"pinyin": "yǐqián",
-"deutsch": "früher; vor",
-"beispiele": [
-{
-"zh": "以前我住在北京。",
-"pinyin": "Yǐ qián wǒ zhù zài Běi jīng.",
-"de": "Früher habe ich in Peking gewohnt."
-}
-]
-},
-{
-"hanzi": "以为",
-"pinyin": "yǐwéi",
-"deutsch": "(fälschlich) annehmen",
-"beispiele": [
-{
-"zh": "我以为你不来了。",
-"pinyin": "Wǒ yǐ wéi nǐ bù lái le.",
-"de": "Ich dachte, du kommst nicht mehr."
-}
-]
-},
-{
 "hanzi": "音乐",
 "pinyin": "yīnyuè",
 "deutsch": "Musik",
@@ -6793,18 +5053,6 @@
 "zh": "你喜欢听什么音乐？",
 "pinyin": "Nǐ xǐ huan tīng shén me yīn yuè?",
 "de": "Welche Musik hörst du gern?"
-}
-]
-},
-{
-"hanzi": "银行",
-"pinyin": "yínháng",
-"deutsch": "Bank",
-"beispiele": [
-{
-"zh": "银行几点开门？",
-"pinyin": "Yín háng jǐ diǎn kāi mén?",
-"de": "Um wie viel Uhr öffnet die Bank?"
 }
 ]
 },
@@ -6833,18 +5081,6 @@
 ]
 },
 {
-"hanzi": "用",
-"pinyin": "yòng",
-"deutsch": "benutzen",
-"beispiele": [
-{
-"zh": "我可以用你的电脑吗？",
-"pinyin": "Wǒ kě yǐ yòng nǐ de diàn nǎo ma?",
-"de": "Darf ich deinen Computer benutzen?"
-}
-]
-},
-{
 "hanzi": "游戏",
 "pinyin": "yóuxì",
 "deutsch": "Spiel",
@@ -6857,18 +5093,6 @@
 ]
 },
 {
-"hanzi": "有名",
-"pinyin": "yǒumíng",
-"deutsch": "berühmt",
-"beispiele": [
-{
-"zh": "这个饭馆很有名。",
-"pinyin": "Zhè ge fàn guǎn hěn yǒu míng.",
-"de": "Dieses Restaurant ist sehr berühmt."
-}
-]
-},
-{
 "hanzi": "又",
 "pinyin": "yòu",
 "deutsch": "wieder (Vergangenheit); sowohl … als auch",
@@ -6877,18 +5101,6 @@
 "zh": "他又迟到了。",
 "pinyin": "Tā yòu chí dào le.",
 "de": "Er ist schon wieder zu spät."
-}
-]
-},
-{
-"hanzi": "遇到",
-"pinyin": "yùdào",
-"deutsch": "begegnen, treffen auf",
-"beispiele": [
-{
-"zh": "我在路上遇到了老师。",
-"pinyin": "Wǒ zài lù shàng yù dào le lǎo shī.",
-"de": "Ich bin unterwegs meinem Lehrer begegnet."
 }
 ]
 },
@@ -6941,30 +5153,6 @@
 ]
 },
 {
-"hanzi": "站",
-"pinyin": "zhàn",
-"deutsch": "stehen; Haltestelle",
-"beispiele": [
-{
-"zh": "下一站是火车站。",
-"pinyin": "Xià yī zhàn shì huǒ chē zhàn.",
-"de": "Die nächste Haltestelle ist der Bahnhof."
-}
-]
-},
-{
-"hanzi": "长",
-"pinyin": "zhǎng",
-"deutsch": "wachsen; aussehen",
-"beispiele": [
-{
-"zh": "你长得很像你爸爸。",
-"pinyin": "Nǐ zhǎng de hěn xiàng nǐ bà ba.",
-"de": "Du siehst deinem Vater sehr ähnlich."
-}
-]
-},
-{
 "hanzi": "着急",
 "pinyin": "zháojí",
 "deutsch": "besorgt, ungeduldig",
@@ -6985,18 +5173,6 @@
 "zh": "她在家照顾孩子。",
 "pinyin": "Tā zài jiā zhào gù hái zi.",
 "de": "Sie kümmert sich zu Hause um die Kinder."
-}
-]
-},
-{
-"hanzi": "照片",
-"pinyin": "zhàopiàn",
-"deutsch": "Foto",
-"beispiele": [
-{
-"zh": "这张照片很漂亮。",
-"pinyin": "Zhè zhāng zhào piàn hěn piào liang.",
-"de": "Dieses Foto ist sehr schön."
 }
 ]
 },
@@ -7057,42 +5233,6 @@
 "zh": "我们终于到了。",
 "pinyin": "Wǒ men zhōng yú dào le.",
 "de": "Wir sind endlich angekommen."
-}
-]
-},
-{
-"hanzi": "种",
-"pinyin": "zhǒng",
-"deutsch": "Art, Sorte",
-"beispiele": [
-{
-"zh": "这种水果很好吃。",
-"pinyin": "Zhè zhǒng shuǐ guǒ hěn hǎo chī.",
-"de": "Diese Obstsorte ist sehr lecker."
-}
-]
-},
-{
-"hanzi": "重要",
-"pinyin": "zhòngyào",
-"deutsch": "wichtig",
-"beispiele": [
-{
-"zh": "这个会议很重要。",
-"pinyin": "Zhè ge huì yì hěn zhòng yào.",
-"de": "Diese Besprechung ist sehr wichtig."
-}
-]
-},
-{
-"hanzi": "周末",
-"pinyin": "zhōumò",
-"deutsch": "Wochenende",
-"beispiele": [
-{
-"zh": "周末你做什么？",
-"pinyin": "Zhōu mò nǐ zuò shén me?",
-"de": "Was machst du am Wochenende?"
 }
 ]
 },
@@ -7177,18 +5317,6 @@
 "zh": "你最近怎么样？",
 "pinyin": "Nǐ zuì jìn zěn me yàng?",
 "de": "Wie geht es dir in letzter Zeit?"
-}
-]
-},
-{
-"hanzi": "作业",
-"pinyin": "zuòyè",
-"deutsch": "Hausaufgabe",
-"beispiele": [
-{
-"zh": "你做完作业了吗？",
-"pinyin": "Nǐ zuò wán zuò yè le ma?",
-"de": "Hast du die Hausaufgaben fertig?"
 }
 ]
 },
@@ -7487,18 +5615,6 @@
 ]
 },
 {
-"hanzi": "饼干",
-"pinyin": "bǐnggān",
-"deutsch": "Keks",
-"beispiele": [
-{
-"zh": "孩子很喜欢吃饼干。",
-"pinyin": "Hái zi hěn xǐ huan chī bǐng gān.",
-"de": "Das Kind isst sehr gern Kekse."
-}
-]
-},
-{
 "hanzi": "并且",
 "pinyin": "bìngqiě",
 "deutsch": "und außerdem",
@@ -7507,18 +5623,6 @@
 "zh": "他很聪明，并且很努力。",
 "pinyin": "Tā hěn cōng ming, bìng qiě hěn nǔ lì.",
 "de": "Er ist klug und außerdem fleißig."
-}
-]
-},
-{
-"hanzi": "博士",
-"pinyin": "bóshì",
-"deutsch": "Doktor (Titel), Promotion",
-"beispiele": [
-{
-"zh": "她在读博士。",
-"pinyin": "Tā zài dú bó shì.",
-"de": "Sie promoviert gerade."
 }
 ]
 },
@@ -7691,18 +5795,6 @@
 ]
 },
 {
-"hanzi": "吵",
-"pinyin": "chǎo",
-"deutsch": "laut; streiten",
-"beispiele": [
-{
-"zh": "外面太吵了。",
-"pinyin": "Wài miàn tài chǎo le.",
-"de": "Draußen ist es zu laut."
-}
-]
-},
-{
 "hanzi": "成功",
 "pinyin": "chénggōng",
 "deutsch": "Erfolg; erfolgreich",
@@ -7723,18 +5815,6 @@
 "zh": "他比以前成熟多了。",
 "pinyin": "Tā bǐ yǐ qián chéng shú duō le.",
 "de": "Er ist viel reifer als früher."
-}
-]
-},
-{
-"hanzi": "成为",
-"pinyin": "chéngwéi",
-"deutsch": "werden (zu)",
-"beispiele": [
-{
-"zh": "我想成为一名医生。",
-"pinyin": "Wǒ xiǎng chéng wéi yī míng yī shēng.",
-"de": "Ich möchte Arzt werden."
 }
 ]
 },
@@ -8027,18 +6107,6 @@
 ]
 },
 {
-"hanzi": "戴",
-"pinyin": "dài",
-"deutsch": "tragen (Brille, Hut, Schmuck)",
-"beispiele": [
-{
-"zh": "他戴着一副眼镜。",
-"pinyin": "Tā dài zhe yī fù yǎn jìng.",
-"de": "Er trägt eine Brille."
-}
-]
-},
-{
 "hanzi": "弹钢琴",
 "pinyin": "tán gāngqín",
 "deutsch": "Klavier spielen",
@@ -8051,18 +6119,6 @@
 ]
 },
 {
-"hanzi": "当",
-"pinyin": "dāng",
-"deutsch": "als, werden zu; wenn",
-"beispiele": [
-{
-"zh": "我想当老师。",
-"pinyin": "Wǒ xiǎng dāng lǎo shī.",
-"de": "Ich möchte Lehrer werden."
-}
-]
-},
-{
 "hanzi": "当地",
 "pinyin": "dāngdì",
 "deutsch": "örtlich, lokal",
@@ -8071,18 +6127,6 @@
 "zh": "我们尝了很多当地的菜。",
 "pinyin": "Wǒ men cháng le hěn duō dāng dì de cài.",
 "de": "Wir haben viele lokale Gerichte probiert."
-}
-]
-},
-{
-"hanzi": "当时",
-"pinyin": "dāngshí",
-"deutsch": "damals",
-"beispiele": [
-{
-"zh": "当时我才十岁。",
-"pinyin": "Dāng shí wǒ cái shí suì.",
-"de": "Damals war ich erst zehn."
 }
 ]
 },
@@ -8183,30 +6227,6 @@
 ]
 },
 {
-"hanzi": "得",
-"pinyin": "děi",
-"deutsch": "müssen",
-"beispiele": [
-{
-"zh": "我得走了。",
-"pinyin": "Wǒ děi zǒu le.",
-"de": "Ich muss los."
-}
-]
-},
-{
-"hanzi": "等",
-"pinyin": "děng",
-"deutsch": "warten; usw.",
-"beispiele": [
-{
-"zh": "我买了苹果、香蕉等水果。",
-"pinyin": "Wǒ mǎi le píng guǒ, xiāng jiāo děng shuǐ guǒ.",
-"de": "Ich habe Äpfel, Bananen und anderes Obst gekauft."
-}
-]
-},
-{
 "hanzi": "底",
 "pinyin": "dǐ",
 "deutsch": "Boden; Ende (Monat, Jahr)",
@@ -8239,18 +6259,6 @@
 "zh": "我的手机掉在地上了。",
 "pinyin": "Wǒ de shǒu jī diào zài de shàng le.",
 "de": "Mein Handy ist auf den Boden gefallen."
-}
-]
-},
-{
-"hanzi": "丢",
-"pinyin": "diū",
-"deutsch": "verlieren",
-"beispiele": [
-{
-"zh": "我把钥匙丢了。",
-"pinyin": "Wǒ bǎ yào shi diū le.",
-"de": "Ich habe meinen Schlüssel verloren."
 }
 ]
 },
@@ -8603,18 +6611,6 @@
 ]
 },
 {
-"hanzi": "风景",
-"pinyin": "fēngjǐng",
-"deutsch": "Landschaft",
-"beispiele": [
-{
-"zh": "这里的风景太美了。",
-"pinyin": "Zhè lǐ de fēng jǐng tài měi le.",
-"de": "Die Landschaft hier ist wunderschön."
-}
-]
-},
-{
 "hanzi": "否则",
 "pinyin": "fǒuzé",
 "deutsch": "sonst, andernfalls",
@@ -8815,18 +6811,6 @@
 "zh": "这是一家高级饭店。",
 "pinyin": "Zhè shì yī jiā gāo jí fàn diàn.",
 "de": "Das ist ein gehobenes Restaurant."
-}
-]
-},
-{
-"hanzi": "个子",
-"pinyin": "gèzi",
-"deutsch": "Körpergröße",
-"beispiele": [
-{
-"zh": "他个子很高。",
-"pinyin": "Tā gè zi hěn gāo.",
-"de": "Er ist sehr groß."
 }
 ]
 },
@@ -9347,18 +7331,6 @@
 ]
 },
 {
-"hanzi": "互相",
-"pinyin": "hùxiāng",
-"deutsch": "gegenseitig",
-"beispiele": [
-{
-"zh": "同学们应该互相帮助。",
-"pinyin": "Tóng xué men yīng gāi hù xiāng bāng zhù.",
-"de": "Mitschüler sollten sich gegenseitig helfen."
-}
-]
-},
-{
 "hanzi": "护士",
 "pinyin": "hùshi",
 "deutsch": "Krankenpfleger, Krankenschwester",
@@ -9391,18 +7363,6 @@
 "zh": "这里有我很多美好的回忆。",
 "pinyin": "Zhè lǐ yǒu wǒ hěn duō měi hǎo de huí yì.",
 "de": "Hier habe ich viele schöne Erinnerungen."
-}
-]
-},
-{
-"hanzi": "活动",
-"pinyin": "huódòng",
-"deutsch": "Aktivität, Veranstaltung",
-"beispiele": [
-{
-"zh": "学校下周有很多活动。",
-"pinyin": "Xué xiào xià zhōu yǒu hěn duō huó dòng.",
-"de": "Nächste Woche gibt es an der Schule viele Veranstaltungen."
 }
 ]
 },
@@ -9539,18 +7499,6 @@
 ]
 },
 {
-"hanzi": "计划",
-"pinyin": "jìhuà",
-"deutsch": "Plan; planen",
-"beispiele": [
-{
-"zh": "你有什么计划？",
-"pinyin": "Nǐ yǒu shén me jì huà?",
-"de": "Was hast du für Pläne?"
-}
-]
-},
-{
 "hanzi": "记者",
 "pinyin": "jìzhě",
 "deutsch": "Journalist",
@@ -9583,18 +7531,6 @@
 "zh": "既然你病了，就在家休息吧。",
 "pinyin": "Jì rán nǐ bìng le, jiù zài jiā xiū xi ba.",
 "de": "Da du krank bist, ruh dich zu Hause aus."
-}
-]
-},
-{
-"hanzi": "继续",
-"pinyin": "jìxù",
-"deutsch": "fortsetzen",
-"beispiele": [
-{
-"zh": "请继续说。",
-"pinyin": "Qǐng jì xù shuō.",
-"de": "Bitte sprich weiter."
 }
 ]
 },
@@ -10031,18 +7967,6 @@
 ]
 },
 {
-"hanzi": "镜子",
-"pinyin": "jìngzi",
-"deutsch": "Spiegel",
-"beispiele": [
-{
-"zh": "她在照镜子。",
-"pinyin": "Tā zài zhào jìng zi.",
-"de": "Sie schaut in den Spiegel."
-}
-]
-},
-{
 "hanzi": "究竟",
 "pinyin": "jiūjìng",
 "deutsch": "eigentlich, letztlich",
@@ -10063,18 +7987,6 @@
 "zh": "学校举办了一场音乐会。",
 "pinyin": "Xué xiào jǔ bàn le yī cháng yīn yuè huì.",
 "de": "Die Schule hat ein Konzert veranstaltet."
-}
-]
-},
-{
-"hanzi": "拒绝",
-"pinyin": "jùjué",
-"deutsch": "ablehnen",
-"beispiele": [
-{
-"zh": "他拒绝了我的邀请。",
-"pinyin": "Tā jù jué le wǒ de yāo qǐng.",
-"de": "Er hat meine Einladung abgelehnt."
 }
 ]
 },
@@ -10111,18 +8023,6 @@
 "zh": "你对这件事有什么看法？",
 "pinyin": "Nǐ duì zhè jiàn shì yǒu shén me kàn fǎ?",
 "de": "Was hältst du von dieser Sache?"
-}
-]
-},
-{
-"hanzi": "考虑",
-"pinyin": "kǎolǜ",
-"deutsch": "überlegen, erwägen",
-"beispiele": [
-{
-"zh": "让我考虑一下。",
-"pinyin": "Ràng wǒ kǎo lǜ yī xià.",
-"de": "Lass mich darüber nachdenken."
 }
 ]
 },
@@ -10315,18 +8215,6 @@
 "zh": "请拉开窗帘。",
 "pinyin": "Qǐng lā kāi chuāng lián.",
 "de": "Bitte zieh den Vorhang auf."
-}
-]
-},
-{
-"hanzi": "辣",
-"pinyin": "là",
-"deutsch": "scharf (Geschmack)",
-"beispiele": [
-{
-"zh": "四川菜很辣。",
-"pinyin": "Sì chuān cài hěn là.",
-"de": "Sichuan-Küche ist sehr scharf."
 }
 ]
 },
@@ -10559,18 +8447,6 @@
 ]
 },
 {
-"hanzi": "聊天",
-"pinyin": "liáotiān",
-"deutsch": "plaudern, chatten",
-"beispiele": [
-{
-"zh": "我们一边喝茶一边聊天。",
-"pinyin": "Wǒ men yì biān hē chá yì biān liáo tiān.",
-"de": "Wir trinken Tee und plaudern dabei."
-}
-]
-},
-{
 "hanzi": "另外",
 "pinyin": "lìngwài",
 "deutsch": "außerdem; andere(r, s)",
@@ -10667,18 +8543,6 @@
 ]
 },
 {
-"hanzi": "麻烦",
-"pinyin": "máfan",
-"deutsch": "lästig; belästigen; Ärger",
-"beispiele": [
-{
-"zh": "麻烦你帮我开一下门。",
-"pinyin": "Má fan nǐ bāng wǒ kāi yī xià mén.",
-"de": "Darf ich dich bitten, mir die Tür zu öffnen?"
-}
-]
-},
-{
 "hanzi": "马虎",
 "pinyin": "mǎhu",
 "deutsch": "schlampig, nachlässig",
@@ -10735,18 +8599,6 @@
 "zh": "我昨天做了一个梦。",
 "pinyin": "Wǒ zuó tiān zuò le yí gè mèng.",
 "de": "Ich hatte gestern einen Traum."
-}
-]
-},
-{
-"hanzi": "迷路",
-"pinyin": "mílù",
-"deutsch": "sich verlaufen",
-"beispiele": [
-{
-"zh": "我在北京迷路了。",
-"pinyin": "Wǒ zài Běi jīng mí lù le.",
-"de": "Ich habe mich in Peking verlaufen."
 }
 ]
 },
@@ -10927,18 +8779,6 @@
 "zh": "今天天气很暖和。",
 "pinyin": "Jīn tiān tiān qì hěn nuǎn huo.",
 "de": "Heute ist das Wetter angenehm warm."
-}
-]
-},
-{
-"hanzi": "偶尔",
-"pinyin": "ǒu'ěr",
-"deutsch": "gelegentlich",
-"beispiele": [
-{
-"zh": "我偶尔喝一点儿酒。",
-"pinyin": "Wǒ ǒu ěr hē yì diǎnr jiǔ.",
-"de": "Ich trinke gelegentlich etwas Alkohol."
 }
 ]
 },
@@ -11215,30 +9055,6 @@
 "zh": "有人在敲门。",
 "pinyin": "Yǒu rén zài qiāo mén.",
 "de": "Jemand klopft an die Tür."
-}
-]
-},
-{
-"hanzi": "桥",
-"pinyin": "qiáo",
-"deutsch": "Brücke",
-"beispiele": [
-{
-"zh": "河上有一座桥。",
-"pinyin": "Hé shàng yǒu yī zuò qiáo.",
-"de": "Über den Fluss führt eine Brücke."
-}
-]
-},
-{
-"hanzi": "巧克力",
-"pinyin": "qiǎokèlì",
-"deutsch": "Schokolade",
-"beispiele": [
-{
-"zh": "我很喜欢吃巧克力。",
-"pinyin": "Wǒ hěn xǐ huan chī qiǎo kè lì.",
-"de": "Ich esse sehr gern Schokolade."
 }
 ]
 },
@@ -11587,18 +9403,6 @@
 "zh": "她伤心地哭了。",
 "pinyin": "Tā shāng xīn de kū le.",
 "de": "Sie weinte traurig."
-}
-]
-},
-{
-"hanzi": "商量",
-"pinyin": "shāngliang",
-"deutsch": "besprechen, beraten",
-"beispiele": [
-{
-"zh": "这件事我们商量一下吧。",
-"pinyin": "Zhè jiàn shì wǒ men shāng liang yī xià ba.",
-"de": "Lass uns diese Sache besprechen."
 }
 ]
 },
@@ -12031,18 +9835,6 @@
 "zh": "请写下这些数字。",
 "pinyin": "Qǐng xiě xià zhè xiē shù zì.",
 "de": "Bitte schreib diese Zahlen auf."
-}
-]
-},
-{
-"hanzi": "帅",
-"pinyin": "shuài",
-"deutsch": "gut aussehend",
-"beispiele": [
-{
-"zh": "你哥哥很帅。",
-"pinyin": "Nǐ gē ge hěn shuài.",
-"de": "Dein Bruder sieht sehr gut aus."
 }
 ]
 },
@@ -12563,18 +10355,6 @@
 ]
 },
 {
-"hanzi": "往",
-"pinyin": "wǎng",
-"deutsch": "nach, in Richtung",
-"beispiele": [
-{
-"zh": "一直往前走。",
-"pinyin": "Yì zhí wǎng qián zǒu.",
-"de": "Geh immer geradeaus."
-}
-]
-},
-{
 "hanzi": "往往",
 "pinyin": "wǎngwǎng",
 "deutsch": "oft, häufig",
@@ -12719,18 +10499,6 @@
 ]
 },
 {
-"hanzi": "洗衣机",
-"pinyin": "xǐyījī",
-"deutsch": "Waschmaschine",
-"beispiele": [
-{
-"zh": "洗衣机坏了。",
-"pinyin": "Xǐ yī jī huài le.",
-"de": "Die Waschmaschine ist kaputt."
-}
-]
-},
-{
 "hanzi": "西红柿",
 "pinyin": "xīhóngshì",
 "deutsch": "Tomate",
@@ -12739,18 +10507,6 @@
 "zh": "我喜欢吃西红柿炒鸡蛋。",
 "pinyin": "Wǒ xǐ huan chī xī hóng shì chǎo jī dàn.",
 "de": "Ich esse gern Rührei mit Tomaten."
-}
-]
-},
-{
-"hanzi": "咸",
-"pinyin": "xián",
-"deutsch": "salzig",
-"beispiele": [
-{
-"zh": "这个菜太咸了。",
-"pinyin": "Zhè ge cài tài xián le.",
-"de": "Dieses Gericht ist zu salzig."
 }
 ]
 },
@@ -13019,18 +10775,6 @@
 ]
 },
 {
-"hanzi": "修",
-"pinyin": "xiū",
-"deutsch": "reparieren",
-"beispiele": [
-{
-"zh": "我要去修自行车。",
-"pinyin": "Wǒ yào qù xiū zì xíng chē.",
-"de": "Ich muss das Fahrrad reparieren lassen."
-}
-]
-},
-{
 "hanzi": "许多",
 "pinyin": "xǔduō",
 "deutsch": "viele",
@@ -13147,18 +10891,6 @@
 "zh": "他在研究中国历史。",
 "pinyin": "Tā zài yán jiū Zhōng guó lì shǐ.",
 "de": "Er erforscht die Geschichte Chinas."
-}
-]
-},
-{
-"hanzi": "研究生",
-"pinyin": "yánjiūshēng",
-"deutsch": "Masterstudent, Doktorand",
-"beispiele": [
-{
-"zh": "她是北京大学的研究生。",
-"pinyin": "Tā shì Běi jīng dà xué de yán jiū shēng.",
-"de": "Sie ist Masterstudentin an der Peking-Universität."
 }
 ]
 },
@@ -13631,18 +11363,6 @@
 ]
 },
 {
-"hanzi": "语言",
-"pinyin": "yǔyán",
-"deutsch": "Sprache",
-"beispiele": [
-{
-"zh": "他会说五种语言。",
-"pinyin": "Tā huì shuō wǔ zhǒng yǔ yán.",
-"de": "Er spricht fünf Sprachen."
-}
-]
-},
-{
 "hanzi": "预习",
 "pinyin": "yùxí",
 "deutsch": "(Lektion) vorbereiten",
@@ -13747,18 +11467,6 @@
 "zh": "我在看一本杂志。",
 "pinyin": "Wǒ zài kàn yī běn zá zhì.",
 "de": "Ich lese gerade eine Zeitschrift."
-}
-]
-},
-{
-"hanzi": "咱们",
-"pinyin": "zánmen",
-"deutsch": "wir (inklusive Gesprächspartner)",
-"beispiele": [
-{
-"zh": "咱们一起去吧。",
-"pinyin": "Zán men yì qǐ qù ba.",
-"de": "Lass uns zusammen gehen."
 }
 ]
 },
@@ -14015,18 +11723,6 @@
 ]
 },
 {
-"hanzi": "直接",
-"pinyin": "zhíjiē",
-"deutsch": "direkt",
-"beispiele": [
-{
-"zh": "你直接问他吧。",
-"pinyin": "Nǐ zhí jiē wèn tā ba.",
-"de": "Frag ihn doch direkt."
-}
-]
-},
-{
 "hanzi": "值得",
 "pinyin": "zhíde",
 "deutsch": "sich lohnen",
@@ -14131,18 +11827,6 @@
 "zh": "这件衣服质量很好。",
 "pinyin": "Zhè jiàn yī fu zhì liàng hěn hǎo.",
 "de": "Dieses Kleidungsstück ist von guter Qualität."
-}
-]
-},
-{
-"hanzi": "中文",
-"pinyin": "Zhōngwén",
-"deutsch": "Chinesisch (Sprache, Schrift)",
-"beispiele": [
-{
-"zh": "你的中文说得很好。",
-"pinyin": "Nǐ de Zhōng wén shuō de hěn hǎo.",
-"de": "Du sprichst sehr gut Chinesisch."
 }
 ]
 },
@@ -14263,18 +11947,6 @@
 "zh": "这是专门为你准备的。",
 "pinyin": "Zhè shì zhuān mén wèi nǐ zhǔn bèi de.",
 "de": "Das ist speziell für dich vorbereitet."
-}
-]
-},
-{
-"hanzi": "专业",
-"pinyin": "zhuānyè",
-"deutsch": "Studienfach; professionell",
-"beispiele": [
-{
-"zh": "你学什么专业？",
-"pinyin": "Nǐ xué shén me zhuān yè?",
-"de": "Was studierst du?"
 }
 ]
 },
