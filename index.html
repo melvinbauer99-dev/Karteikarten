@@ -71,6 +71,10 @@ details summary{cursor:pointer;color:var(--muted);padding:6px 0}
 .decklist li{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
 .decklist li:first-child{border-top:0}
 .decklist li .grow{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.decklist li.sub,label.check.sub{padding-left:22px}
+.decklist li.grp-h{padding-bottom:4px}
+.grp{margin:6px 0 8px}
+label.check.grp-h{margin-top:4px}
 .clickable{cursor:pointer}
 .cardlist{list-style:none;margin:0;padding:0}
 .cardlist li{padding:10px 4px;border-top:1px solid var(--line);display:flex;gap:10px;align-items:center;cursor:pointer}
@@ -157,7 +161,7 @@ const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/864
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const INTERVALS=[0,1,2,4,8,16]; // Tage je Box 1–5
 const RUBRICS={zh:{name:'Chinesisch',icon:'中'},neuro:{name:'Neurochirurgie',icon:'🧠'}};
-const DIRS={hz:'Hanzi → Deutsch',de:'Deutsch → Hanzi',au:'Hören → Bedeutung'};
+const DIRS={hz:'Hanzi → Bedeutung',de:'Bedeutung → Hanzi',au:'Hören → Bedeutung'};
 const TYPES={zh:'Vokabel',basic:'Frage / Definition',cloze:'Lückentext',table:'Klassifikation (Tabelle)'};
 const KEY='leitner-karten-v1';
 
@@ -294,6 +298,10 @@ function itemsOf(c){
     case 'table':return [c.id+'|t'];
   }return [];
 }
+/* Unterkategorien: „Preply · …“ → Preply, „HSK 1“ → HSK */
+function groupOf(d){const n=d.name||'';if(n.includes(' · '))return n.split(' · ')[0].trim();const m=n.match(/^(HSK)\s*\d/i);return m?m[1].toUpperCase():''}
+function deckLabel(d){const g=groupOf(d);return g&&d.name.startsWith(g+' · ')?d.name.slice(g.length+3):d.name}
+function groupedDecks(r){const out=[],idx={};for(const d of decksOf(r)){const g=groupOf(d);if(!g){out.push({g:'',decks:[d]});continue}if(!(g in idx)){idx[g]=out.length;out.push({g,decks:[]})}out[idx[g]].decks.push(d)}return out}
 function decksOf(r){return S.decks.filter(d=>d.rubric===r).sort((a,b)=>a.name.localeCompare(b.name,'de',{numeric:true}))}
 function cardsOf(r,deckIds){const ds=new Set(S.decks.filter(d=>d.rubric===r&&(!deckIds||deckIds.includes(d.id))).map(d=>d.id));return S.cards.filter(c=>ds.has(c.deck))}
 function itemsOfRubric(r,deckIds){return cardsOf(r,deckIds).flatMap(c=>itemsOf(c).map(k=>({key:k,card:c})))}
@@ -339,7 +347,7 @@ function renderLearn(app){
     <div class="panel"><h2>Willkommen</h2>
     <p>Zwei Rubriken: <b>Chinesisch</b> und <b>Neurochirurgie</b>. Innerhalb einer Rubrik lernst du alle Stapel gemischt, die beiden Rubriken werden nie vermischt.</p>
     <p>Gelernt wird mit dem Leitner-System: 5 Boxen mit 1, 2, 4, 8 und 16 Tagen Abstand. Gewusst rückt eine Box weiter, nicht gewusst geht zurück in Box 1.</p>
-    <div class="row"><button class="primary" onclick="A.loadHSK()">HSK 1–4 Vokabeln laden</button><button onclick="A.loadSamples()">Beispielkarten laden</button><button onclick="go('data')">Eigene Karten importieren</button><button onclick="go('decks')">Selbst anlegen</button></div></div>`;
+    <div class="row"><button class="primary" onclick="A.loadHSK()">HSK 1–4 Vokabeln laden</button><button class="primary" onclick="A.loadPreply()">Preply laden</button><button onclick="A.loadSamples()">Beispielkarten laden</button><button onclick="go('data')">Eigene Karten importieren</button><button onclick="go('decks')">Selbst anlegen</button></div></div>`;
     return;
   }
   let h='<h1>Lernen</h1>';
@@ -357,11 +365,16 @@ function renderLearn(app){
       <button class="primary wide" ${decks.length?'':'disabled'} onclick="A.start('${r}')">${mode==='due'?(n?`${n} Karten lernen`:'Heute nichts fällig'):mode==='weak'?'Schwachstellen wiederholen':'Gemischt üben (ohne Wertung)'}</button>
       ${decks.length?`<details style="margin-top:8px"><summary>Stapel auswählen</summary>
         <div class="row" style="margin:6px 0"><button class="ghost small" onclick="A.selAll('${r}',true)">Alle</button><button class="ghost small" onclick="A.selAll('${r}',false)">Keine</button></div>
-        ${decks.map(d=>{const dc=counts(r,[d.id]);return `<label class="check"><input type="checkbox" ${!selIds||sel.includes(d.id)?'checked':''} onchange="A.toggleSel('${r}','${d.id}',this.checked)"> <span class="grow">${esc(d.name)}</span> <span class="badge due">${dc.due} fällig</span> <span class="badge new">${dc.nw} neu</span></label>`}).join('')}
+        ${groupedDecks(r).map(({g,decks:gd})=>{const on=d=>!selIds||sel.includes(d.id);
+          const row=(d,sub)=>{const dc=counts(r,[d.id]);return `<label class="check${sub?' sub':''}"><input type="checkbox" ${on(d)?'checked':''} onchange="A.toggleSel('${r}','${d.id}',this.checked)"> <span class="grow">${esc(sub?deckLabel(d):d.name)}</span> <span class="badge due">${dc.due} fällig</span> <span class="badge new">${dc.nw} neu</span></label>`};
+          if(!g)return row(gd[0],false);
+          const ids=gd.map(d=>d.id);const n=gd.filter(on).length;const gc=counts(r,ids);
+          return `<div class="grp"><label class="check grp-h"><input type="checkbox" ${n===gd.length?'checked':''} ${n&&n<gd.length?'data-mixed="1"':''} onchange="A.toggleGrp('${r}','${ids.join(',')}',this.checked)"> <span class="grow"><b>${esc(g)}</b> <span class="small muted">${gd.length} Stapel</span></span> <span class="badge due">${gc.due} fällig</span> <span class="badge new">${gc.nw} neu</span></label>${gd.map(d=>row(d,true)).join('')}</div>`}).join('')}
       </details>`:'<p class="small muted">Noch keine Stapel.</p>'}
     </div>`;
   }
   const last=S.settings.lastExport;
+  setTimeout(()=>document.querySelectorAll('input[data-mixed]').forEach(i=>i.indeterminate=true));
   if(S.cards.length&&!syncCfg().token&&(!last||Date.now()-last>7*864e5))h+=`<p class="small muted">Tipp: ${last?'Letztes Backup vor über einer Woche.':'Noch kein Backup erstellt.'} Unter <a href="#" onclick="go('data');return false">Daten</a> den automatischen Sync einrichten.</p>`;
   app.innerHTML=h;
 }
@@ -487,8 +500,10 @@ function renderDecks(app){
   for(const r of Object.keys(RUBRICS)){
     const ds=decksOf(r);
     h+=`<div class="panel rubric ${r}"><div class="spread"><h2 style="margin:0">${RUBRICS[r].icon} ${RUBRICS[r].name}</h2><button onclick="A.newDeck('${r}')">+ Stapel</button></div>
-    <ul class="decklist">${ds.map(d=>{const n=S.cards.filter(c=>c.deck===d.id).length;const dc=counts(r,[d.id]);
-      return `<li class="clickable" onclick="go('deck','${d.id}')"><span class="grow">${esc(d.name)}</span><span class="badge">${n} Karten</span>${dc.due?`<span class="badge due">${dc.due} fällig</span>`:''}<span class="muted">›</span></li>`}).join('')||'<li class="muted small">Noch keine Stapel</li>'}</ul></div>`;
+    <ul class="decklist">${groupedDecks(r).map(({g,decks:gd})=>{const li=(d,sub)=>{const n=S.cards.filter(c=>c.deck===d.id).length;const dc=counts(r,[d.id]);
+      return `<li class="clickable${sub?' sub':''}" onclick="go('deck','${d.id}')"><span class="grow">${esc(sub?deckLabel(d):d.name)}</span><span class="badge">${n} Karten</span>${dc.due?`<span class="badge due">${dc.due} fällig</span>`:''}<span class="muted">›</span></li>`};
+      if(!g)return li(gd[0],false);const n=S.cards.filter(c=>gd.some(d=>d.id===c.deck)).length;
+      return `<li class="grp-h"><span class="grow"><b>${esc(g)}</b></span><span class="badge">${gd.length} Stapel · ${n} Karten</span></li>${gd.map(d=>li(d,true)).join('')}`}).join('')||'<li class="muted small">Noch keine Stapel</li>'}</ul></div>`;
   }
   app.innerHTML=h;
 }
@@ -517,7 +532,7 @@ function renderEdit(app){
     h+=`<label>Hanzi<input id="f-hanzi" value="${esc(d.hanzi)}" lang="zh" style="font-size:1.6rem"></label>
     <label>Pinyin <span class="small">(Tonzeichen oder Zahlen, z. B. ni3 hao3)</span><input id="f-pinyin" value="${esc(d.pinyin)}" oninput="A.pyPrev()" autocapitalize="off" spellcheck="false"></label>
     <div class="preview" id="py-prev"></div>
-    <label>Deutsche Bedeutung<input id="f-meaning" value="${esc(d.meaning)}"></label>
+    <label>Bedeutung<input id="f-meaning" value="${esc(d.meaning)}"></label>
     <h3>Beispielsätze</h3>
     ${d.examples.map((e,i)=>`<div class="exgroup"><label>Satz (Hanzi)<input id="ex-zh-${i}" value="${esc(e.zh)}" lang="zh"></label><label>Pinyin<input id="ex-py-${i}" value="${esc(e.py)}" autocapitalize="off" spellcheck="false"></label><label>Deutsch<input id="ex-de-${i}" value="${esc(e.de)}"></label><button class="ghost danger small" onclick="A.delEx(${i})">Satz entfernen</button></div>`).join('')}
     <button onclick="A.addEx()" style="margin-bottom:12px">+ Beispielsatz</button>
@@ -639,7 +654,7 @@ Vaskulär;tabelle;Hunt &amp; Hess;Grad | Klinik || I | asymptomatisch … || II 
   <div class="row" style="margin-bottom:12px"><button onclick="speak('你好，我在学习中文。')">🔊 Stimme testen</button><span class="small muted">${hasVoice?(zhVoice?'Stimme: '+esc(zhVoice.name):'Keine chinesische Gerätestimme gefunden – es wird die Online-Stimme genutzt (Internet nötig). Alternativ in den Systemeinstellungen (Sprachausgabe) Chinesisch installieren.'):'Sprachausgabe nicht verfügbar'}</span></div>
   <label>Darstellung<select onchange="A.set('theme',this.value)">${[['auto','Automatisch'],['light','Hell'],['dark','Dunkel']].map(([v,l])=>`<option value="${v}" ${st.theme===v?'selected':''}>${l}</option>`).join('')}</select></label>
   </div>
-  <div class="panel"><h2>Fertige Kartensätze</h2><p class="small">Chinesisch HSK 1–4 (altes System, ca. 1200 Wörter, je mit Beispielsatz) und Neurochirurgie-Stapel aus deinen Büchern (auf Englisch). Erneutes Laden holt neue Stapel dazu, dein Lernstand bleibt. Bereits geladene Karten werden aktualisiert, dein Lernstand bleibt erhalten.</p><div class="row"><button class="primary" onclick="A.loadHSK()">HSK 1–4 laden</button><button class="primary" onclick="A.loadNCH()">Neurochirurgie laden</button><button onclick="A.loadSamples()">Beispielkarten</button></div></div>
+  <div class="panel"><h2>Fertige Kartensätze</h2><p class="small">Chinesisch HSK 1–4 (altes System, ca. 1200 Wörter, je mit Beispielsatz), Chinesisch Preply (Vokabeln aus deinen Preply-Stunden, auf Englisch, als Unterkategorie „Preply“) und Neurochirurgie-Stapel aus deinen Büchern (auf Englisch). Erneutes Laden holt neue Stapel dazu, dein Lernstand bleibt. Bereits geladene Karten werden aktualisiert, dein Lernstand bleibt erhalten.</p><div class="row"><button class="primary" onclick="A.loadHSK()">HSK 1–4 laden</button><button class="primary" onclick="A.loadPreply()">Preply laden</button><button class="primary" onclick="A.loadNCH()">Neurochirurgie laden</button><button onclick="A.loadSamples()">Beispielkarten</button></div></div>
   <div class="panel"><h2>Zurücksetzen</h2><div class="row"><button class="danger" onclick="A.resetProgress()">Lernfortschritt zurücksetzen</button><button class="danger" onclick="A.wipe()">Alles löschen</button></div>
   <p class="small muted">${S.cards.length} Karten · ${Object.keys(S.progress).length} Lerneinträge · ${syncCfg().token?'Wird über GitHub synchronisiert.':'Daten liegen nur lokal in diesem Browser.'}</p></div>`;
 }
@@ -769,6 +784,8 @@ const A={
   setMode(r,m){S.settings.mode[r]=m;save();render()},
   toggleSel(r,id,on){const all=decksOf(r).map(d=>d.id);let sel=S.settings.sel[r]&&S.settings.sel[r].length?S.settings.sel[r].filter(x=>all.includes(x)):all.slice();
     sel=on?[...new Set([...sel,id])]:sel.filter(x=>x!==id);S.settings.sel[r]=sel.length===all.length?null:sel;if(!sel.length)S.settings.sel[r]=[];save();render();$(`.rubric.${r} details`)?.setAttribute('open','')},
+  toggleGrp(r,ids,on){ids=ids.split(',');const all=decksOf(r).map(d=>d.id);let sel=S.settings.sel[r]&&S.settings.sel[r].length?S.settings.sel[r].filter(x=>all.includes(x)):all.slice();
+    sel=on?[...new Set([...sel,...ids])]:sel.filter(x=>!ids.includes(x));S.settings.sel[r]=sel.length===all.length?null:sel;if(!sel.length)S.settings.sel[r]=[];save();render();$(`.rubric.${r} details`)?.setAttribute('open','')},
   selAll(r,on){S.settings.sel[r]=on?null:[];save();render();$(`.rubric.${r} details`)?.setAttribute('open','')},
   learnDeck(id){const d=deckById(id);S.settings.sel[d.rubric]=[id];if(S.settings.mode[d.rubric]==='weak')S.settings.mode[d.rubric]='due';save();go('learn');toast('Nur „'+d.name+'“ ausgewählt. Unter „Stapel auswählen“ wieder alle aktivieren.',4000)},
   reveal(){if(!sess)return;sess.revealed=true;render()},
@@ -822,6 +839,7 @@ const A={
     setTimeout(()=>download(new Blob(['﻿stapel;typ;vorderseite;rueckseite;notiz\nGrundlagen;definition;Monro-Kellie-Doktrin;Summe aus Hirn, Blut und Liquor ist bei geschlossenem Schädel konstant.;\nGrundlagen;lueckentext;CPP = {{c1::MAP}} − {{c2::ICP}};;\nVaskulär;tabelle;Modifizierte Fisher-Skala;Grad | CT-Befund || 0 | keine SAB, keine IVB || 1 | dünne SAB, keine IVB;\n'],{type:'text/csv'}),'vorlage-neurochirurgie.csv'),400);
   },
   loadHSK(){return A.loadSet('hsk1-4.json','HSK 1–4')},
+  loadPreply(){return A.loadSet('preply.json','Preply')},
   async loadNCH(){try{const r=await fetch('nch-index.json',{cache:'no-cache'});if(!r.ok)throw new Error('Index nicht gefunden');const files=await r.json();let a=0,u=0;
     for(const f of files){const t=await (await fetch(f,{cache:'no-cache'})).text();const m=importText(t,{rubric:'neuro',deck:'Neurochirurgie'}).match(/(\d+) neu, (\d+) aktualisiert/);if(m){a+=+m[1];u+=+m[2]}}
     toast(`Neurochirurgie: ${files.length} Stapel, ${a} neu, ${u} aktualisiert`,5000);render()}catch(e){toast('Laden fehlgeschlagen: '+e.message,6000)}},

@@ -1,0 +1,4790 @@
+{
+ "rubrik": "Chinesisch",
+ "decks": [
+  {
+   "rubrik": "Chinesisch",
+   "name": "Preply · 1 Meeting people & studying",
+   "cards": [
+    {
+     "hanzi": "遇到",
+     "pinyin": "yùdào",
+     "meaning": "to come across; to run into (by chance)",
+     "beispiele": [
+      {
+       "zh": "我在校车上遇到了一个留学生。",
+       "pinyin": "Wǒ zài xiàochē shang yùdào le yí ge liúxuéshēng.",
+       "de": "On the school bus I ran into an international student."
+      }
+     ]
+    },
+    {
+     "hanzi": "留学生",
+     "pinyin": "liúxuéshēng",
+     "meaning": "international student; student studying abroad",
+     "beispiele": [
+      {
+       "zh": "她是从法国来的留学生。",
+       "pinyin": "Tā shì cóng Fǎguó lái de liúxuéshēng.",
+       "de": "She is an international student from France."
+      }
+     ]
+    },
+    {
+     "hanzi": "校车",
+     "pinyin": "xiàochē",
+     "meaning": "school bus",
+     "beispiele": [
+      {
+       "zh": "我每天坐校车去学校。",
+       "pinyin": "Wǒ měi tiān zuò xiàochē qù xuéxiào.",
+       "de": "I take the school bus to school every day."
+      }
+     ]
+    },
+    {
+     "hanzi": "中文",
+     "pinyin": "Zhōngwén",
+     "meaning": "Chinese (language)",
+     "beispiele": [
+      {
+       "zh": "我在学习中文。",
+       "pinyin": "Wǒ zài xuéxí Zhōngwén.",
+       "de": "I am studying Chinese."
+      }
+     ]
+    },
+    {
+     "hanzi": "学院",
+     "pinyin": "xuéyuàn",
+     "meaning": "institute; college; faculty",
+     "beispiele": [
+      {
+       "zh": "她是中文学院的新生。",
+       "pinyin": "Tā shì Zhōngwén xuéyuàn de xīnshēng.",
+       "de": "She is a new student at the Chinese language institute."
+      }
+     ]
+    },
+    {
+     "hanzi": "新生",
+     "pinyin": "xīnshēng",
+     "meaning": "new student; freshman",
+     "beispiele": [
+      {
+       "zh": "他是新生，不知道图书馆在哪儿。",
+       "pinyin": "Tā shì xīnshēng, bù zhīdào túshūguǎn zài nǎr.",
+       "de": "He is a new student and doesn't know where the library is."
+      }
+     ]
+    },
+    {
+     "hanzi": "同学",
+     "pinyin": "tóngxué",
+     "meaning": "classmate; fellow student",
+     "beispiele": [
+      {
+       "zh": "我也是，咱们是同学！",
+       "pinyin": "Wǒ yě shì, zánmen shì tóngxué!",
+       "de": "Me too, we are classmates!"
+      }
+     ]
+    },
+    {
+     "hanzi": "咱们",
+     "pinyin": "zánmen",
+     "meaning": "we; us (including the listener)",
+     "beispiele": [
+      {
+       "zh": "今天晚上咱们一起出去吃饭吧！",
+       "pinyin": "Jīntiān wǎnshang zánmen yìqǐ chūqu chī fàn ba!",
+       "de": "Let's go out to eat together tonight!"
+      }
+     ],
+     "notiz": "Spoken; like 我们, but always includes the person you are talking to."
+    },
+    {
+     "hanzi": "以为",
+     "pinyin": "yǐwéi",
+     "meaning": "to (wrongly) think; to assume",
+     "beispiele": [
+      {
+       "zh": "我以为她是中国人，结果她是韩国人。",
+       "pinyin": "Wǒ yǐwéi tā shì Zhōngguó rén, jiéguǒ tā shì Hánguó rén.",
+       "de": "I thought she was Chinese, but it turned out she was Korean."
+      }
+     ],
+     "notiz": "Used when the assumption turned out to be wrong. 觉得 = to think / feel (opinion)."
+    },
+    {
+     "hanzi": "啊……是这样",
+     "pinyin": "à … shì zhèyàng",
+     "meaning": "ah, I see; oh, so that's how it is",
+     "beispiele": [
+      {
+       "zh": "谢谢，因为我妈妈是中国人。——啊……是这样。",
+       "pinyin": "Xièxie, yīnwèi wǒ māma shì Zhōngguó rén. — À … shì zhèyàng.",
+       "de": "Thanks, it's because my mother is Chinese. – Ah, I see."
+      }
+     ]
+    },
+    {
+     "hanzi": "从……来",
+     "pinyin": "cóng … lái",
+     "meaning": "to come from …",
+     "beispiele": [
+      {
+       "zh": "我是从瑞士来的。",
+       "pinyin": "Wǒ shì cóng Ruìshì lái de.",
+       "de": "I come from Switzerland."
+      }
+     ]
+    },
+    {
+     "hanzi": "意大利",
+     "pinyin": "Yìdàlì",
+     "meaning": "Italy",
+     "beispiele": [
+      {
+       "zh": "他是意大利人。",
+       "pinyin": "Tā shì Yìdàlì rén.",
+       "de": "He is Italian."
+      }
+     ]
+    },
+    {
+     "hanzi": "法国",
+     "pinyin": "Fǎguó",
+     "meaning": "France",
+     "beispiele": [
+      {
+       "zh": "她是从法国来的。",
+       "pinyin": "Tā shì cóng Fǎguó lái de.",
+       "de": "She comes from France."
+      }
+     ]
+    },
+    {
+     "hanzi": "俄罗斯",
+     "pinyin": "Éluósī",
+     "meaning": "Russia",
+     "beispiele": [
+      {
+       "zh": "她的室友是俄罗斯人。",
+       "pinyin": "Tā de shìyǒu shì Éluósī rén.",
+       "de": "Her roommate is Russian."
+      }
+     ]
+    },
+    {
+     "hanzi": "瑞士",
+     "pinyin": "Ruìshì",
+     "meaning": "Switzerland",
+     "beispiele": [
+      {
+       "zh": "我在瑞士当医生。",
+       "pinyin": "Wǒ zài Ruìshì dāng yīshēng.",
+       "de": "I work as a doctor in Switzerland."
+      }
+     ]
+    },
+    {
+     "hanzi": "室友",
+     "pinyin": "shìyǒu",
+     "meaning": "roommate",
+     "beispiele": [
+      {
+       "zh": "我的室友是法国人。",
+       "pinyin": "Wǒ de shìyǒu shì Fǎguó rén.",
+       "de": "My roommate is French."
+      }
+     ]
+    },
+    {
+     "hanzi": "见面",
+     "pinyin": "jiànmiàn",
+     "meaning": "to meet (each other)",
+     "beispiele": [
+      {
+       "zh": "我们今天第一次见面。",
+       "pinyin": "Wǒmen jīntiān dì-yī cì jiànmiàn.",
+       "de": "Today we are meeting for the first time."
+      }
+     ]
+    },
+    {
+     "hanzi": "加",
+     "pinyin": "jiā",
+     "meaning": "to add",
+     "beispiele": [
+      {
+       "zh": "我们加一下微信吧！",
+       "pinyin": "Wǒmen jiā yíxià wēixìn ba!",
+       "de": "Let's add each other on WeChat!"
+      }
+     ]
+    },
+    {
+     "hanzi": "微信",
+     "pinyin": "wēixìn",
+     "meaning": "WeChat",
+     "beispiele": [
+      {
+       "zh": "她们一起加了个微信。",
+       "pinyin": "Tāmen yìqǐ jiā le ge wēixìn.",
+       "de": "They added each other on WeChat."
+      }
+     ]
+    },
+    {
+     "hanzi": "第一次",
+     "pinyin": "dì-yī cì",
+     "meaning": "the first time",
+     "beispiele": [
+      {
+       "zh": "这是我第一次来中国。",
+       "pinyin": "Zhè shì wǒ dì-yī cì lái Zhōngguó.",
+       "de": "This is my first time in China."
+      }
+     ]
+    },
+    {
+     "hanzi": "得",
+     "pinyin": "de",
+     "meaning": "particle: verb + 得 + comment on how well it is done",
+     "beispiele": [
+      {
+       "zh": "你汉语说得真好！",
+       "pinyin": "Nǐ Hànyǔ shuō de zhēn hǎo!",
+       "de": "You speak Chinese really well!"
+      }
+     ],
+     "notiz": "Pattern: verb + 得 + adj., e.g. 他跑得很快 (he runs fast)."
+    },
+    {
+     "hanzi": "母语",
+     "pinyin": "mǔyǔ",
+     "meaning": "mother tongue; native language",
+     "beispiele": [
+      {
+       "zh": "我的母语是德语。",
+       "pinyin": "Wǒ de mǔyǔ shì Déyǔ.",
+       "de": "My native language is German."
+      }
+     ]
+    },
+    {
+     "hanzi": "语言",
+     "pinyin": "yǔyán",
+     "meaning": "language",
+     "beispiele": [
+      {
+       "zh": "你会说哪些语言？",
+       "pinyin": "Nǐ huì shuō nǎxiē yǔyán?",
+       "de": "Which languages can you speak?"
+      }
+     ]
+    },
+    {
+     "hanzi": "会",
+     "pinyin": "huì",
+     "meaning": "can; to know how to (learned skill)",
+     "beispiele": [
+      {
+       "zh": "我会说德语，也会说一点儿中文。",
+       "pinyin": "Wǒ huì shuō Déyǔ, yě huì shuō yìdiǎnr Zhōngwén.",
+       "de": "I can speak German and also a little Chinese."
+      }
+     ],
+     "notiz": "会 = ability you learned; 能 = able to (physically / circumstances allow)."
+    },
+    {
+     "hanzi": "能",
+     "pinyin": "néng",
+     "meaning": "can; to be able to (circumstances / physically)",
+     "beispiele": [
+      {
+       "zh": "您能告诉我上课的时间吗？",
+       "pinyin": "Nín néng gàosu wǒ shàngkè de shíjiān ma?",
+       "de": "Could you tell me when class starts?"
+      }
+     ]
+    },
+    {
+     "hanzi": "告诉",
+     "pinyin": "gàosu",
+     "meaning": "to tell",
+     "beispiele": [
+      {
+       "zh": "小薇告诉我，她妈妈是中国人。",
+       "pinyin": "Xiǎowēi gàosu wǒ, tā māma shì Zhōngguó rén.",
+       "de": "Xiaowei told me her mother is Chinese."
+      }
+     ]
+    },
+    {
+     "hanzi": "所以",
+     "pinyin": "suǒyǐ",
+     "meaning": "so; therefore",
+     "beispiele": [
+      {
+       "zh": "她妈妈是中国人，所以她汉语说得很好。",
+       "pinyin": "Tā māma shì Zhōngguó rén, suǒyǐ tā Hànyǔ shuō de hěn hǎo.",
+       "de": "Her mother is Chinese, so she speaks Chinese well."
+      }
+     ],
+     "notiz": "Often 因为……，所以…… (because …, therefore …)."
+    },
+    {
+     "hanzi": "交换生",
+     "pinyin": "jiāohuànshēng",
+     "meaning": "exchange student",
+     "beispiele": [
+      {
+       "zh": "他是从德国来的交换生。",
+       "pinyin": "Tā shì cóng Déguó lái de jiāohuànshēng.",
+       "de": "He is an exchange student from Germany."
+      }
+     ]
+    },
+    {
+     "hanzi": "专业",
+     "pinyin": "zhuānyè",
+     "meaning": "major; field of study",
+     "beispiele": [
+      {
+       "zh": "她的专业是英语。",
+       "pinyin": "Tā de zhuānyè shì Yīngyǔ.",
+       "de": "Her major is English."
+      }
+     ]
+    },
+    {
+     "hanzi": "爱好",
+     "pinyin": "àihào",
+     "meaning": "hobby",
+     "beispiele": [
+      {
+       "zh": "我的爱好是打网球。",
+       "pinyin": "Wǒ de àihào shì dǎ wǎngqiú.",
+       "de": "My hobby is playing tennis."
+      }
+     ]
+    },
+    {
+     "hanzi": "打网球",
+     "pinyin": "dǎ wǎngqiú",
+     "meaning": "to play tennis",
+     "beispiele": [
+      {
+       "zh": "周末我经常打网球。",
+       "pinyin": "Zhōumò wǒ jīngcháng dǎ wǎngqiú.",
+       "de": "I often play tennis on weekends."
+      }
+     ]
+    },
+    {
+     "hanzi": "下次",
+     "pinyin": "xià cì",
+     "meaning": "next time",
+     "beispiele": [
+      {
+       "zh": "今天我们没有时间了，我们下次再见吧。",
+       "pinyin": "Jīntiān wǒmen méiyǒu shíjiān le, wǒmen xià cì zài jiàn ba.",
+       "de": "We're out of time today, let's meet again next time."
+      }
+     ]
+    },
+    {
+     "hanzi": "以后",
+     "pinyin": "yǐhòu",
+     "meaning": "after; afterwards; in the future",
+     "beispiele": [
+      {
+       "zh": "他以后想要成为一个老师。",
+       "pinyin": "Tā yǐhòu xiǎng yào chéngwéi yí ge lǎoshī.",
+       "de": "In the future he wants to become a teacher."
+      }
+     ],
+     "notiz": "Also: 下课以后 = after class."
+    },
+    {
+     "hanzi": "成为",
+     "pinyin": "chéngwéi",
+     "meaning": "to become",
+     "beispiele": [
+      {
+       "zh": "我想成为一个好医生。",
+       "pinyin": "Wǒ xiǎng chéngwéi yí ge hǎo yīshēng.",
+       "de": "I want to become a good doctor."
+      }
+     ]
+    },
+    {
+     "hanzi": "想要",
+     "pinyin": "xiǎng yào",
+     "meaning": "to want; would like",
+     "beispiele": [
+      {
+       "zh": "我想要一杯咖啡。",
+       "pinyin": "Wǒ xiǎng yào yì bēi kāfēi.",
+       "de": "I'd like a cup of coffee."
+      }
+     ]
+    },
+    {
+     "hanzi": "聊天",
+     "pinyin": "liáotiān",
+     "meaning": "to chat",
+     "beispiele": [
+      {
+       "zh": "如果你们要跟她聊天，你们加微信吧。",
+       "pinyin": "Rúguǒ nǐmen yào gēn tā liáotiān, nǐmen jiā wēixìn ba.",
+       "de": "If you want to chat with her, add her on WeChat."
+      }
+     ],
+     "notiz": "和 / 跟 + someone + 聊天 = to chat with someone."
+    },
+    {
+     "hanzi": "如果",
+     "pinyin": "rúguǒ",
+     "meaning": "if",
+     "beispiele": [
+      {
+       "zh": "如果你有时间，我们一起去吃饭吧。",
+       "pinyin": "Rúguǒ nǐ yǒu shíjiān, wǒmen yìqǐ qù chī fàn ba.",
+       "de": "If you have time, let's go eat together."
+      }
+     ]
+    },
+    {
+     "hanzi": "让",
+     "pinyin": "ràng",
+     "meaning": "to let; to make (someone do sth.)",
+     "beispiele": [
+      {
+       "zh": "让我想想。",
+       "pinyin": "Ràng wǒ xiǎngxiang.",
+       "de": "Let me think about it."
+      }
+     ]
+    },
+    {
+     "hanzi": "起名字",
+     "pinyin": "qǐ míngzi",
+     "meaning": "to give a name",
+     "beispiele": [
+      {
+       "zh": "老师给我起了一个中文名字。",
+       "pinyin": "Lǎoshī gěi wǒ qǐ le yí ge Zhōngwén míngzi.",
+       "de": "My teacher gave me a Chinese name."
+      }
+     ]
+    },
+    {
+     "hanzi": "认识",
+     "pinyin": "rènshi",
+     "meaning": "to know (a person); to get to know",
+     "beispiele": [
+      {
+       "zh": "认识你很高兴！",
+       "pinyin": "Rènshi nǐ hěn gāoxìng!",
+       "de": "Nice to meet you!"
+      }
+     ]
+    },
+    {
+     "hanzi": "介绍",
+     "pinyin": "jièshào",
+     "meaning": "to introduce",
+     "beispiele": [
+      {
+       "zh": "我给你们介绍一下。",
+       "pinyin": "Wǒ gěi nǐmen jièshào yíxià.",
+       "de": "Let me introduce you to each other."
+      }
+     ]
+    },
+    {
+     "hanzi": "说话",
+     "pinyin": "shuōhuà",
+     "meaning": "to talk; to speak",
+     "beispiele": [
+      {
+       "zh": "上课的时候不要说话。",
+       "pinyin": "Shàngkè de shíhou búyào shuōhuà.",
+       "de": "Don't talk during class."
+      }
+     ]
+    },
+    {
+     "hanzi": "大学生",
+     "pinyin": "dàxuéshēng",
+     "meaning": "university student",
+     "beispiele": [
+      {
+       "zh": "我妹妹是大学生。",
+       "pinyin": "Wǒ mèimei shì dàxuéshēng.",
+       "de": "My younger sister is a university student."
+      }
+     ]
+    },
+    {
+     "hanzi": "大一",
+     "pinyin": "dà yī",
+     "meaning": "first-year university student",
+     "beispiele": [
+      {
+       "zh": "我是大一的学生。",
+       "pinyin": "Wǒ shì dà yī de xuésheng.",
+       "de": "I'm a first-year student."
+      }
+     ],
+     "notiz": "大一、大二、大三、大四 = 1st–4th year; 研一 = 1st year of master's; 博一 = 1st year of PhD."
+    },
+    {
+     "hanzi": "研究生",
+     "pinyin": "yánjiūshēng",
+     "meaning": "graduate student (master's)",
+     "beispiele": [
+      {
+       "zh": "她是研究生，在读研二。",
+       "pinyin": "Tā shì yánjiūshēng, zài dú yán èr.",
+       "de": "She is a master's student in her second year."
+      }
+     ]
+    },
+    {
+     "hanzi": "博士",
+     "pinyin": "bóshì",
+     "meaning": "doctorate; PhD",
+     "beispiele": [
+      {
+       "zh": "他在大学读博士。",
+       "pinyin": "Tā zài dàxué dú bóshì.",
+       "de": "He is doing a PhD at university."
+      }
+     ]
+    },
+    {
+     "hanzi": "医学",
+     "pinyin": "yīxué",
+     "meaning": "medicine (field of study)",
+     "beispiele": [
+      {
+       "zh": "我在大学学习医学。",
+       "pinyin": "Wǒ zài dàxué xuéxí yīxué.",
+       "de": "I studied medicine at university."
+      }
+     ]
+    },
+    {
+     "hanzi": "当",
+     "pinyin": "dāng",
+     "meaning": "to work as; to serve as",
+     "beispiele": [
+      {
+       "zh": "我在瑞士当医生。",
+       "pinyin": "Wǒ zài Ruìshì dāng yīshēng.",
+       "de": "I work as a doctor in Switzerland."
+      }
+     ]
+    },
+    {
+     "hanzi": "待",
+     "pinyin": "dāi",
+     "meaning": "to stay (for a while)",
+     "beispiele": [
+      {
+       "zh": "你在上海待了几天？",
+       "pinyin": "Nǐ zài Shànghǎi dāi le jǐ tiān?",
+       "de": "How many days did you stay in Shanghai?"
+      }
+     ]
+    },
+    {
+     "hanzi": "继续",
+     "pinyin": "jìxù",
+     "meaning": "to continue",
+     "beispiele": [
+      {
+       "zh": "我想继续学习中文。",
+       "pinyin": "Wǒ xiǎng jìxù xuéxí Zhōngwén.",
+       "de": "I want to continue learning Chinese."
+      }
+     ]
+    },
+    {
+     "hanzi": "当时",
+     "pinyin": "dāngshí",
+     "meaning": "at that time; back then",
+     "beispiele": [
+      {
+       "zh": "我当时住在温州。",
+       "pinyin": "Wǒ dāngshí zhù zài Wēnzhōu.",
+       "de": "Back then I lived in Wenzhou."
+      }
+     ]
+    },
+    {
+     "hanzi": "长大",
+     "pinyin": "zhǎngdà",
+     "meaning": "to grow up",
+     "beispiele": [
+      {
+       "zh": "我在德国长大。",
+       "pinyin": "Wǒ zài Déguó zhǎngdà.",
+       "de": "I grew up in Germany."
+      }
+     ]
+    },
+    {
+     "hanzi": "上大学",
+     "pinyin": "shàng dàxué",
+     "meaning": "to go to university",
+     "beispiele": [
+      {
+       "zh": "你在哪儿上大学？",
+       "pinyin": "Nǐ zài nǎr shàng dàxué?",
+       "de": "Where do you go to university?"
+      }
+     ]
+    },
+    {
+     "hanzi": "哪些",
+     "pinyin": "nǎxiē",
+     "meaning": "which (plural)",
+     "beispiele": [
+      {
+       "zh": "你去过哪些城市？",
+       "pinyin": "Nǐ qùguo nǎxiē chéngshì?",
+       "de": "Which cities have you been to?"
+      }
+     ]
+    },
+    {
+     "hanzi": "宿舍",
+     "pinyin": "sùshè",
+     "meaning": "dormitory",
+     "beispiele": [
+      {
+       "zh": "她不知道她的宿舍在哪儿。",
+       "pinyin": "Tā bù zhīdào tā de sùshè zài nǎr.",
+       "de": "She doesn't know where her dorm is."
+      }
+     ]
+    },
+    {
+     "hanzi": "报到",
+     "pinyin": "bàodào",
+     "meaning": "to register; to check in (on arrival)",
+     "beispiele": [
+      {
+       "zh": "新生今天去学院报到。",
+       "pinyin": "Xīnshēng jīntiān qù xuéyuàn bàodào.",
+       "de": "The new students register at the institute today."
+      }
+     ]
+    },
+    {
+     "hanzi": "节",
+     "pinyin": "jié",
+     "meaning": "measure word for class periods",
+     "beispiele": [
+      {
+       "zh": "我们今天有七节课。",
+       "pinyin": "Wǒmen jīntiān yǒu qī jié kè.",
+       "de": "We have seven classes today."
+      }
+     ]
+    },
+    {
+     "hanzi": "一……就……",
+     "pinyin": "yī … jiù …",
+     "meaning": "as soon as …",
+     "beispiele": [
+      {
+       "zh": "我一出门就下雨了。",
+       "pinyin": "Wǒ yì chūmén jiù xià yǔ le.",
+       "de": "As soon as I went out, it started raining."
+      }
+     ]
+    },
+    {
+     "hanzi": "吧",
+     "pinyin": "ba",
+     "meaning": "particle: let's …; suggestion",
+     "beispiele": [
+      {
+       "zh": "咱们走吧！",
+       "pinyin": "Zánmen zǒu ba!",
+       "de": "Let's go!"
+      }
+     ]
+    },
+    {
+     "hanzi": "电影院",
+     "pinyin": "diànyǐngyuàn",
+     "meaning": "cinema",
+     "beispiele": [
+      {
+       "zh": "他们在电影院看电影。",
+       "pinyin": "Tāmen zài diànyǐngyuàn kàn diànyǐng.",
+       "de": "They are watching a film at the cinema."
+      }
+     ],
+     "notiz": "在 + place + verb: where an action happens."
+    }
+   ]
+  },
+  {
+   "rubrik": "Chinesisch",
+   "name": "Preply · 2 Getting around & directions",
+   "cards": [
+    {
+     "hanzi": "地铁",
+     "pinyin": "dìtiě",
+     "meaning": "subway; metro",
+     "beispiele": [
+      {
+       "zh": "坐地铁最便宜，也最快。",
+       "pinyin": "Zuò dìtiě zuì piányi, yě zuì kuài.",
+       "de": "Taking the subway is the cheapest and also the fastest."
+      }
+     ]
+    },
+    {
+     "hanzi": "地铁站",
+     "pinyin": "dìtiězhàn",
+     "meaning": "subway station",
+     "beispiele": [
+      {
+       "zh": "最近的地铁站在哪儿？",
+       "pinyin": "Zuì jìn de dìtiězhàn zài nǎr?",
+       "de": "Where is the nearest subway station?"
+      }
+     ]
+    },
+    {
+     "hanzi": "大巴",
+     "pinyin": "dàbā",
+     "meaning": "coach; (large) bus",
+     "beispiele": [
+      {
+       "zh": "你可以坐机场大巴去机场。",
+       "pinyin": "Nǐ kěyǐ zuò jīchǎng dàbā qù jīchǎng.",
+       "de": "You can take the airport bus to the airport."
+      }
+     ]
+    },
+    {
+     "hanzi": "公交车",
+     "pinyin": "gōngjiāochē",
+     "meaning": "(city) bus",
+     "beispiele": [
+      {
+       "zh": "我坐公交车去上班。",
+       "pinyin": "Wǒ zuò gōngjiāochē qù shàngbān.",
+       "de": "I take the bus to work."
+      }
+     ],
+     "notiz": "Also 公共汽车 gōnggòng qìchē."
+    },
+    {
+     "hanzi": "出租车",
+     "pinyin": "chūzūchē",
+     "meaning": "taxi",
+     "beispiele": [
+      {
+       "zh": "你可以坐大巴或者出租车。",
+       "pinyin": "Nǐ kěyǐ zuò dàbā huòzhě chūzūchē.",
+       "de": "You can take the bus or a taxi."
+      }
+     ]
+    },
+    {
+     "hanzi": "火车",
+     "pinyin": "huǒchē",
+     "meaning": "train",
+     "beispiele": [
+      {
+       "zh": "我坐火车去维也纳。",
+       "pinyin": "Wǒ zuò huǒchē qù Wéiyěnà.",
+       "de": "I'm taking the train to Vienna."
+      }
+     ]
+    },
+    {
+     "hanzi": "高铁",
+     "pinyin": "gāotiě",
+     "meaning": "high-speed train",
+     "beispiele": [
+      {
+       "zh": "坐高铁去上海只要一个小时。",
+       "pinyin": "Zuò gāotiě qù Shànghǎi zhǐ yào yí ge xiǎoshí.",
+       "de": "By high-speed train it only takes one hour to Shanghai."
+      }
+     ]
+    },
+    {
+     "hanzi": "飞机",
+     "pinyin": "fēijī",
+     "meaning": "airplane",
+     "beispiele": [
+      {
+       "zh": "放假的时候我坐飞机回瑞士。",
+       "pinyin": "Fàngjià de shíhou wǒ zuò fēijī huí Ruìshì.",
+       "de": "During the holidays I fly back to Switzerland."
+      }
+     ]
+    },
+    {
+     "hanzi": "机场",
+     "pinyin": "jīchǎng",
+     "meaning": "airport",
+     "beispiele": [
+      {
+       "zh": "从这儿到机场怎么走？",
+       "pinyin": "Cóng zhèr dào jīchǎng zěnme zǒu?",
+       "de": "How do I get from here to the airport?"
+      }
+     ]
+    },
+    {
+     "hanzi": "坐",
+     "pinyin": "zuò",
+     "meaning": "to take (a vehicle); to sit",
+     "beispiele": [
+      {
+       "zh": "坐几号线呢？",
+       "pinyin": "Zuò jǐ hào xiàn ne?",
+       "de": "Which line should I take?"
+      }
+     ]
+    },
+    {
+     "hanzi": "线",
+     "pinyin": "xiàn",
+     "meaning": "(metro) line",
+     "beispiele": [
+      {
+       "zh": "先坐5号线，然后换4号线。",
+       "pinyin": "Xiān zuò wǔ hào xiàn, ránhòu huàn sì hào xiàn.",
+       "de": "First take line 5, then change to line 4."
+      }
+     ]
+    },
+    {
+     "hanzi": "换",
+     "pinyin": "huàn",
+     "meaning": "to change; to transfer",
+     "beispiele": [
+      {
+       "zh": "你得换两次车。",
+       "pinyin": "Nǐ děi huàn liǎng cì chē.",
+       "de": "You have to change twice."
+      }
+     ]
+    },
+    {
+     "hanzi": "先……然后……",
+     "pinyin": "xiān … ránhòu …",
+     "meaning": "first …, then …",
+     "beispiele": [
+      {
+       "zh": "我先回家休息一下，然后去运动。",
+       "pinyin": "Wǒ xiān huí jiā xiūxi yíxià, ránhòu qù yùndòng.",
+       "de": "First I go home and rest a bit, then I go work out."
+      }
+     ]
+    },
+    {
+     "hanzi": "先……再……",
+     "pinyin": "xiān … zài …",
+     "meaning": "first …, then … (and only then)",
+     "beispiele": [
+      {
+       "zh": "我们先吃饭，再去看电影。",
+       "pinyin": "Wǒmen xiān chī fàn, zài qù kàn diànyǐng.",
+       "de": "Let's eat first and then go see a movie."
+      }
+     ]
+    },
+    {
+     "hanzi": "或者",
+     "pinyin": "huòzhě",
+     "meaning": "or (in statements)",
+     "beispiele": [
+      {
+       "zh": "你可以坐地铁或者出租车。",
+       "pinyin": "Nǐ kěyǐ zuò dìtiě huòzhě chūzūchē.",
+       "de": "You can take the subway or a taxi."
+      }
+     ],
+     "notiz": "或者 = or in statements; 还是 = or in questions."
+    },
+    {
+     "hanzi": "还是",
+     "pinyin": "háishi",
+     "meaning": "or (in questions)",
+     "beispiele": [
+      {
+       "zh": "你坐地铁还是坐公交车？",
+       "pinyin": "Nǐ zuò dìtiě háishi zuò gōngjiāochē?",
+       "de": "Are you taking the subway or the bus?"
+      }
+     ]
+    },
+    {
+     "hanzi": "种",
+     "pinyin": "zhǒng",
+     "meaning": "kind; type (measure word)",
+     "beispiele": [
+      {
+       "zh": "哪种最便宜？",
+       "pinyin": "Nǎ zhǒng zuì piányi?",
+       "de": "Which kind is the cheapest?"
+      }
+     ]
+    },
+    {
+     "hanzi": "查",
+     "pinyin": "chá",
+     "meaning": "to look up; to check",
+     "beispiele": [
+      {
+       "zh": "您等一下，我帮您查一下。",
+       "pinyin": "Nín děng yíxià, wǒ bāng nín chá yíxià.",
+       "de": "One moment, let me look it up for you."
+      }
+     ]
+    },
+    {
+     "hanzi": "找",
+     "pinyin": "zhǎo",
+     "meaning": "to look for; to find",
+     "beispiele": [
+      {
+       "zh": "我在找我的手机。",
+       "pinyin": "Wǒ zài zhǎo wǒ de shǒujī.",
+       "de": "I'm looking for my phone."
+      }
+     ]
+    },
+    {
+     "hanzi": "得",
+     "pinyin": "děi",
+     "meaning": "to have to; must",
+     "beispiele": [
+      {
+       "zh": "你得换两次车。",
+       "pinyin": "Nǐ děi huàn liǎng cì chē.",
+       "de": "You have to change trains twice."
+      }
+     ],
+     "notiz": "Same character as the particle 得 de."
+    },
+    {
+     "hanzi": "次",
+     "pinyin": "cì",
+     "meaning": "time(s) (measure for occurrences)",
+     "beispiele": [
+      {
+       "zh": "我一共去了上海五次。",
+       "pinyin": "Wǒ yígòng qù le Shànghǎi wǔ cì.",
+       "de": "I've been to Shanghai five times in total."
+      }
+     ]
+    },
+    {
+     "hanzi": "下车",
+     "pinyin": "xià chē",
+     "meaning": "to get off (a vehicle)",
+     "beispiele": [
+      {
+       "zh": "下车后再往西走十分钟左右就到了。",
+       "pinyin": "Xià chē hòu zài wǎng xī zǒu shí fēnzhōng zuǒyòu jiù dào le.",
+       "de": "After getting off, walk west for about ten minutes and you're there."
+      }
+     ]
+    },
+    {
+     "hanzi": "往",
+     "pinyin": "wǎng",
+     "meaning": "towards; in the direction of",
+     "beispiele": [
+      {
+       "zh": "往前走，然后往右拐。",
+       "pinyin": "Wǎng qián zǒu, ránhòu wǎng yòu guǎi.",
+       "de": "Go forward, then turn right."
+      }
+     ]
+    },
+    {
+     "hanzi": "左右",
+     "pinyin": "zuǒyòu",
+     "meaning": "about; or so (after a number)",
+     "beispiele": [
+      {
+       "zh": "从这儿到机场要一个小时左右。",
+       "pinyin": "Cóng zhèr dào jīchǎng yào yí ge xiǎoshí zuǒyòu.",
+       "de": "It takes about an hour from here to the airport."
+      }
+     ]
+    },
+    {
+     "hanzi": "到",
+     "pinyin": "dào",
+     "meaning": "to arrive; to reach; to",
+     "beispiele": [
+      {
+       "zh": "到第二个路口往左拐。",
+       "pinyin": "Dào dì-èr ge lùkǒu wǎng zuǒ guǎi.",
+       "de": "Turn left at the second intersection."
+      }
+     ]
+    },
+    {
+     "hanzi": "从……到……",
+     "pinyin": "cóng … dào …",
+     "meaning": "from … to …",
+     "beispiele": [
+      {
+       "zh": "从学校到我家要二十分钟。",
+       "pinyin": "Cóng xuéxiào dào wǒ jiā yào èrshí fēnzhōng.",
+       "de": "It takes twenty minutes from school to my home."
+      }
+     ]
+    },
+    {
+     "hanzi": "走",
+     "pinyin": "zǒu",
+     "meaning": "to walk; to go",
+     "beispiele": [
+      {
+       "zh": "请问，国家图书馆怎么走？",
+       "pinyin": "Qǐngwèn, Guójiā Túshūguǎn zěnme zǒu?",
+       "de": "Excuse me, how do I get to the National Library?"
+      }
+     ]
+    },
+    {
+     "hanzi": "左",
+     "pinyin": "zuǒ",
+     "meaning": "left",
+     "beispiele": [
+      {
+       "zh": "往左拐。",
+       "pinyin": "Wǎng zuǒ guǎi.",
+       "de": "Turn left."
+      }
+     ]
+    },
+    {
+     "hanzi": "右",
+     "pinyin": "yòu",
+     "meaning": "right",
+     "beispiele": [
+      {
+       "zh": "一直走，然后往右拐。",
+       "pinyin": "Yìzhí zǒu, ránhòu wǎng yòu guǎi.",
+       "de": "Go straight, then turn right."
+      }
+     ]
+    },
+    {
+     "hanzi": "拐",
+     "pinyin": "guǎi",
+     "meaning": "to turn",
+     "beispiele": [
+      {
+       "zh": "第二个路口往左拐。",
+       "pinyin": "Dì-èr ge lùkǒu wǎng zuǒ guǎi.",
+       "de": "Turn left at the second intersection."
+      }
+     ]
+    },
+    {
+     "hanzi": "一直",
+     "pinyin": "yìzhí",
+     "meaning": "straight (ahead); all along",
+     "beispiele": [
+      {
+       "zh": "一直走到头，再往右拐。",
+       "pinyin": "Yìzhí zǒu dào tóu, zài wǎng yòu guǎi.",
+       "de": "Go straight to the end, then turn right."
+      }
+     ]
+    },
+    {
+     "hanzi": "路口",
+     "pinyin": "lùkǒu",
+     "meaning": "intersection; crossing",
+     "beispiele": [
+      {
+       "zh": "第二个路口",
+       "pinyin": "dì-èr ge lùkǒu",
+       "de": "the second intersection"
+      }
+     ]
+    },
+    {
+     "hanzi": "尽头",
+     "pinyin": "jìntóu",
+     "meaning": "end (of a road)",
+     "beispiele": [
+      {
+       "zh": "这条路的尽头就是公园。",
+       "pinyin": "Zhè tiáo lù de jìntóu jiù shì gōngyuán.",
+       "de": "At the end of this road is the park."
+      }
+     ]
+    },
+    {
+     "hanzi": "前",
+     "pinyin": "qián",
+     "meaning": "front; forward",
+     "beispiele": [
+      {
+       "zh": "往前走五百米。",
+       "pinyin": "Wǎng qián zǒu wǔbǎi mǐ.",
+       "de": "Walk 500 meters forward."
+      }
+     ]
+    },
+    {
+     "hanzi": "米",
+     "pinyin": "mǐ",
+     "meaning": "meter",
+     "beispiele": [
+      {
+       "zh": "往前走五百米就到了。",
+       "pinyin": "Wǎng qián zǒu wǔbǎi mǐ jiù dào le.",
+       "de": "Walk 500 meters forward and you're there."
+      }
+     ]
+    },
+    {
+     "hanzi": "马路",
+     "pinyin": "mǎlù",
+     "meaning": "road; street",
+     "beispiele": [
+      {
+       "zh": "国家图书馆在马路西边。",
+       "pinyin": "Guójiā Túshūguǎn zài mǎlù xībian.",
+       "de": "The National Library is on the west side of the road."
+      }
+     ]
+    },
+    {
+     "hanzi": "东",
+     "pinyin": "dōng",
+     "meaning": "east",
+     "beispiele": [
+      {
+       "zh": "往东走八百米。",
+       "pinyin": "Wǎng dōng zǒu bābǎi mǐ.",
+       "de": "Walk 800 meters east."
+      }
+     ]
+    },
+    {
+     "hanzi": "西",
+     "pinyin": "xī",
+     "meaning": "west",
+     "beispiele": [
+      {
+       "zh": "下车后往西走。",
+       "pinyin": "Xià chē hòu wǎng xī zǒu.",
+       "de": "After getting off, head west."
+      }
+     ]
+    },
+    {
+     "hanzi": "南",
+     "pinyin": "nán",
+     "meaning": "south",
+     "beispiele": [
+      {
+       "zh": "从这儿往南走。",
+       "pinyin": "Cóng zhèr wǎng nán zǒu.",
+       "de": "Go south from here."
+      }
+     ]
+    },
+    {
+     "hanzi": "北",
+     "pinyin": "běi",
+     "meaning": "north",
+     "beispiele": [
+      {
+       "zh": "北京大学在马路北边。",
+       "pinyin": "Běijīng Dàxué zài mǎlù běibian.",
+       "de": "Peking University is on the north side of the road."
+      }
+     ]
+    },
+    {
+     "hanzi": "西边",
+     "pinyin": "xībian",
+     "meaning": "west side",
+     "beispiele": [
+      {
+       "zh": "这边是西边吗？",
+       "pinyin": "Zhèbian shì xībian ma?",
+       "de": "Is this the west side?"
+      }
+     ],
+     "notiz": "东边、南边、西边、北边、前边、后边、左边、右边"
+    },
+    {
+     "hanzi": "房间",
+     "pinyin": "fángjiān",
+     "meaning": "room",
+     "beispiele": [
+      {
+       "zh": "请问，105房间在哪儿？",
+       "pinyin": "Qǐngwèn, yāo líng wǔ fángjiān zài nǎr?",
+       "de": "Excuse me, where is room 105?"
+      }
+     ]
+    },
+    {
+     "hanzi": "一（幺）",
+     "pinyin": "yāo",
+     "meaning": "\"one\" when reading out phone or room numbers",
+     "beispiele": [
+      {
+       "zh": "我的房间号是一零五。",
+       "pinyin": "Wǒ de fángjiān hào shì yāo líng wǔ.",
+       "de": "My room number is 105."
+      }
+     ],
+     "notiz": "105 as a number = 一百零五; 150 = 一百五."
+    },
+    {
+     "hanzi": "洗手间",
+     "pinyin": "xǐshǒujiān",
+     "meaning": "restroom; toilet",
+     "beispiele": [
+      {
+       "zh": "请问，洗手间在哪儿？",
+       "pinyin": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+       "de": "Excuse me, where is the restroom?"
+      }
+     ],
+     "notiz": "卫生间 = 洗手间 = 厕所 cèsuǒ"
+    },
+    {
+     "hanzi": "知道",
+     "pinyin": "zhīdao",
+     "meaning": "to know (a fact)",
+     "beispiele": [
+      {
+       "zh": "对不起，我也不知道。",
+       "pinyin": "Duìbuqǐ, wǒ yě bù zhīdào.",
+       "de": "Sorry, I don't know either."
+      }
+     ]
+    },
+    {
+     "hanzi": "迷路",
+     "pinyin": "mílù",
+     "meaning": "to get lost",
+     "beispiele": [
+      {
+       "zh": "今天是他第一天在大学，他迷路了。",
+       "pinyin": "Jīntiān shì tā dì-yī tiān zài dàxué, tā mílù le.",
+       "de": "Today is his first day at university and he got lost."
+      }
+     ]
+    },
+    {
+     "hanzi": "问路",
+     "pinyin": "wèn lù",
+     "meaning": "to ask the way",
+     "beispiele": [
+      {
+       "zh": "我迷路了，所以去问路。",
+       "pinyin": "Wǒ mílù le, suǒyǐ qù wèn lù.",
+       "de": "I got lost, so I went to ask for directions."
+      }
+     ]
+    },
+    {
+     "hanzi": "其他",
+     "pinyin": "qítā",
+     "meaning": "other; others",
+     "beispiele": [
+      {
+       "zh": "他问其他人怎么走。",
+       "pinyin": "Tā wèn qítā rén zěnme zǒu.",
+       "de": "He asks other people how to get there."
+      }
+     ],
+     "notiz": "其他的 = 别的 (others)"
+    },
+    {
+     "hanzi": "导航",
+     "pinyin": "dǎoháng",
+     "meaning": "to navigate; navigation",
+     "beispiele": [
+      {
+       "zh": "你能用手机导航吗？",
+       "pinyin": "Nǐ néng yòng shǒujī dǎoháng ma?",
+       "de": "Can you navigate with your phone?"
+      }
+     ]
+    },
+    {
+     "hanzi": "桥",
+     "pinyin": "qiáo",
+     "meaning": "bridge",
+     "beispiele": [
+      {
+       "zh": "过了桥就是新月公园。",
+       "pinyin": "Guò le qiáo jiù shì Xīnyuè Gōngyuán.",
+       "de": "Once you cross the bridge, you're at Xinyue Park."
+      }
+     ]
+    },
+    {
+     "hanzi": "公园",
+     "pinyin": "gōngyuán",
+     "meaning": "park",
+     "beispiele": [
+      {
+       "zh": "我经常去公园跑步。",
+       "pinyin": "Wǒ jīngcháng qù gōngyuán pǎobù.",
+       "de": "I often go running in the park."
+      }
+     ]
+    },
+    {
+     "hanzi": "银行",
+     "pinyin": "yínháng",
+     "meaning": "bank",
+     "beispiele": [
+      {
+       "zh": "银行在马路南边。",
+       "pinyin": "Yínháng zài mǎlù nánbian.",
+       "de": "The bank is on the south side of the road."
+      }
+     ]
+    },
+    {
+     "hanzi": "医院",
+     "pinyin": "yīyuàn",
+     "meaning": "hospital",
+     "beispiele": [
+      {
+       "zh": "医院在学校东边。",
+       "pinyin": "Yīyuàn zài xuéxiào dōngbian.",
+       "de": "The hospital is east of the school."
+      }
+     ]
+    },
+    {
+     "hanzi": "电视台",
+     "pinyin": "diànshìtái",
+     "meaning": "TV station",
+     "beispiele": [
+      {
+       "zh": "电视台在超市旁边。",
+       "pinyin": "Diànshìtái zài chāoshì pángbiān.",
+       "de": "The TV station is next to the supermarket."
+      }
+     ]
+    },
+    {
+     "hanzi": "国家",
+     "pinyin": "guójiā",
+     "meaning": "country; nation",
+     "beispiele": [
+      {
+       "zh": "你去过哪些国家？",
+       "pinyin": "Nǐ qùguo nǎxiē guójiā?",
+       "de": "Which countries have you been to?"
+      }
+     ]
+    },
+    {
+     "hanzi": "电话号码",
+     "pinyin": "diànhuà hàomǎ",
+     "meaning": "phone number",
+     "beispiele": [
+      {
+       "zh": "你的电话号码是多少？",
+       "pinyin": "Nǐ de diànhuà hàomǎ shì duōshao?",
+       "de": "What's your phone number?"
+      }
+     ]
+    },
+    {
+     "hanzi": "出门",
+     "pinyin": "chūmén",
+     "meaning": "to go out; to leave the house",
+     "beispiele": [
+      {
+       "zh": "我八点出门。",
+       "pinyin": "Wǒ bā diǎn chūmén.",
+       "de": "I leave the house at eight."
+      }
+     ]
+    },
+    {
+     "hanzi": "工作人员",
+     "pinyin": "gōngzuò rényuán",
+     "meaning": "staff; staff member",
+     "beispiele": [
+      {
+       "zh": "我去问一下工作人员。",
+       "pinyin": "Wǒ qù wèn yíxià gōngzuò rényuán.",
+       "de": "I'll go ask a staff member."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Chinesisch",
+   "name": "Preply · 3 Appearance & clothes",
+   "cards": [
+    {
+     "hanzi": "照片",
+     "pinyin": "zhàopiàn",
+     "meaning": "photo",
+     "beispiele": [
+      {
+       "zh": "我旅游的时候照了很多照片。",
+       "pinyin": "Wǒ lǚyóu de shíhou zhào le hěn duō zhàopiàn.",
+       "de": "I took lots of photos while travelling."
+      }
+     ]
+    },
+    {
+     "hanzi": "拍照",
+     "pinyin": "pāizhào",
+     "meaning": "to take photos",
+     "beispiele": [
+      {
+       "zh": "我不经常拍照。",
+       "pinyin": "Wǒ bù jīngcháng pāizhào.",
+       "de": "I don't often take photos."
+      }
+     ],
+     "notiz": "Also 照照片 / 拍照片."
+    },
+    {
+     "hanzi": "拿",
+     "pinyin": "ná",
+     "meaning": "to hold; to take",
+     "beispiele": [
+      {
+       "zh": "这个穿着白色衣服，拿着书的小女孩儿是你吗？",
+       "pinyin": "Zhège chuān zhe báisè yīfu, ná zhe shū de xiǎo nǚháir shì nǐ ma?",
+       "de": "Is this little girl in white clothes holding a book you?"
+      }
+     ]
+    },
+    {
+     "hanzi": "可爱",
+     "pinyin": "kě'ài",
+     "meaning": "cute; lovely",
+     "beispiele": [
+      {
+       "zh": "这个小孩儿真可爱！",
+       "pinyin": "Zhège xiǎoháir zhēn kě'ài!",
+       "de": "This child is so cute!"
+      }
+     ]
+    },
+    {
+     "hanzi": "看起来",
+     "pinyin": "kàn qǐlai",
+     "meaning": "to look; to seem",
+     "beispiele": [
+      {
+       "zh": "你看起来和你妈妈年轻时一样。",
+       "pinyin": "Nǐ kàn qǐlai hé nǐ māma niánqīng shí yíyàng.",
+       "de": "You look just like your mother when she was young."
+      }
+     ],
+     "notiz": "Verb + 起来 = impression: 看起来, 听起来."
+    },
+    {
+     "hanzi": "听起来",
+     "pinyin": "tīng qǐlai",
+     "meaning": "to sound (like)",
+     "beispiele": [
+      {
+       "zh": "这首歌听起来很好听。",
+       "pinyin": "Zhè shǒu gē tīng qǐlai hěn hǎotīng.",
+       "de": "This song sounds really nice."
+      }
+     ]
+    },
+    {
+     "hanzi": "年轻",
+     "pinyin": "niánqīng",
+     "meaning": "young",
+     "beispiele": [
+      {
+       "zh": "她长得像她爸爸年轻的时候。",
+       "pinyin": "Tā zhǎng de xiàng tā bàba niánqīng de shíhou.",
+       "de": "She looks like her father when he was young."
+      }
+     ]
+    },
+    {
+     "hanzi": "长",
+     "pinyin": "zhǎng",
+     "meaning": "to grow; (of looks) to look",
+     "beispiele": [
+      {
+       "zh": "他长得很漂亮。",
+       "pinyin": "Tā zhǎng de hěn piàoliang.",
+       "de": "He is very good-looking."
+      }
+     ],
+     "notiz": "长得 + adj. = looks …; 长着 + feature = has (eyes, nose …). 长 cháng = long."
+    },
+    {
+     "hanzi": "长",
+     "pinyin": "cháng",
+     "meaning": "long",
+     "beispiele": [
+      {
+       "zh": "她的头发很长。",
+       "pinyin": "Tā de tóufa hěn cháng.",
+       "de": "Her hair is very long."
+      }
+     ],
+     "notiz": "Opposite: 短 duǎn (short)."
+    },
+    {
+     "hanzi": "短",
+     "pinyin": "duǎn",
+     "meaning": "short (length)",
+     "beispiele": [
+      {
+       "zh": "我想剪短头发。",
+       "pinyin": "Wǒ xiǎng jiǎn duǎn tóufa.",
+       "de": "I want to cut my hair short."
+      }
+     ],
+     "notiz": "For people's height use 矮 ǎi."
+    },
+    {
+     "hanzi": "长得像",
+     "pinyin": "zhǎng de xiàng",
+     "meaning": "to look like (someone)",
+     "beispiele": [
+      {
+       "zh": "你长得像妈妈。——没错。",
+       "pinyin": "Nǐ zhǎng de xiàng māma. — Méi cuò.",
+       "de": "You look like your mum. – That's right."
+      }
+     ]
+    },
+    {
+     "hanzi": "像",
+     "pinyin": "xiàng",
+     "meaning": "to look like; to resemble",
+     "beispiele": [
+      {
+       "zh": "他很像他爸爸。",
+       "pinyin": "Tā hěn xiàng tā bàba.",
+       "de": "He looks a lot like his father."
+      }
+     ]
+    },
+    {
+     "hanzi": "鼻子",
+     "pinyin": "bízi",
+     "meaning": "nose",
+     "beispiele": [
+      {
+       "zh": "他长着高高的鼻子。",
+       "pinyin": "Tā zhǎng zhe gāogāo de bízi.",
+       "de": "He has a high nose."
+      }
+     ]
+    },
+    {
+     "hanzi": "眼睛",
+     "pinyin": "yǎnjing",
+     "meaning": "eye(s)",
+     "beispiele": [
+      {
+       "zh": "我长着一双棕色的眼睛。",
+       "pinyin": "Wǒ zhǎng zhe yì shuāng zōngsè de yǎnjing.",
+       "de": "I have brown eyes."
+      }
+     ]
+    },
+    {
+     "hanzi": "耳朵",
+     "pinyin": "ěrduo",
+     "meaning": "ear(s)",
+     "beispiele": [
+      {
+       "zh": "小狗的耳朵很大。",
+       "pinyin": "Xiǎogǒu de ěrduo hěn dà.",
+       "de": "The puppy's ears are very big."
+      }
+     ]
+    },
+    {
+     "hanzi": "双",
+     "pinyin": "shuāng",
+     "meaning": "pair (measure word)",
+     "beispiele": [
+      {
+       "zh": "她长着一双大大的眼睛。",
+       "pinyin": "Tā zhǎng zhe yì shuāng dàdà de yǎnjing.",
+       "de": "She has big eyes."
+      }
+     ]
+    },
+    {
+     "hanzi": "戴",
+     "pinyin": "dài",
+     "meaning": "to wear (glasses, watch, hat)",
+     "beispiele": [
+      {
+       "zh": "他们都戴着眼镜。",
+       "pinyin": "Tāmen dōu dài zhe yǎnjìng.",
+       "de": "They all wear glasses."
+      }
+     ],
+     "notiz": "穿 = wear clothes; 戴 = wear accessories."
+    },
+    {
+     "hanzi": "眼镜",
+     "pinyin": "yǎnjìng",
+     "meaning": "glasses",
+     "beispiele": [
+      {
+       "zh": "我戴了一副新眼镜。",
+       "pinyin": "Wǒ dài le yí fù xīn yǎnjìng.",
+       "de": "I'm wearing a new pair of glasses."
+      }
+     ]
+    },
+    {
+     "hanzi": "副",
+     "pinyin": "fù",
+     "meaning": "pair; set (measure word for glasses)",
+     "beispiele": [
+      {
+       "zh": "一副眼镜",
+       "pinyin": "yí fù yǎnjìng",
+       "de": "a pair of glasses"
+      }
+     ],
+     "notiz": "Don't mix up with 姨夫 yífu (uncle)."
+    },
+    {
+     "hanzi": "手表",
+     "pinyin": "shǒubiǎo",
+     "meaning": "wristwatch",
+     "beispiele": [
+      {
+       "zh": "他戴着一块手表。",
+       "pinyin": "Tā dài zhe yí kuài shǒubiǎo.",
+       "de": "He is wearing a watch."
+      }
+     ]
+    },
+    {
+     "hanzi": "姨夫",
+     "pinyin": "yífu",
+     "meaning": "uncle (husband of mother's sister)",
+     "beispiele": [
+      {
+       "zh": "我姨夫在上海工作。",
+       "pinyin": "Wǒ yífu zài Shànghǎi gōngzuò.",
+       "de": "My uncle works in Shanghai."
+      }
+     ]
+    },
+    {
+     "hanzi": "瘦",
+     "pinyin": "shòu",
+     "meaning": "thin; slim",
+     "beispiele": [
+      {
+       "zh": "他长得很瘦。",
+       "pinyin": "Tā zhǎng de hěn shòu.",
+       "de": "He is very thin."
+      }
+     ],
+     "notiz": "Opposite: 胖 pàng."
+    },
+    {
+     "hanzi": "胖",
+     "pinyin": "pàng",
+     "meaning": "plump; fat",
+     "beispiele": [
+      {
+       "zh": "他长得胖胖的。",
+       "pinyin": "Tā zhǎng de pàngpàng de.",
+       "de": "He is a bit chubby."
+      }
+     ]
+    },
+    {
+     "hanzi": "个子",
+     "pinyin": "gèzi",
+     "meaning": "height; build",
+     "beispiele": [
+      {
+       "zh": "他个子很高。",
+       "pinyin": "Tā gèzi hěn gāo.",
+       "de": "He is tall."
+      }
+     ]
+    },
+    {
+     "hanzi": "高",
+     "pinyin": "gāo",
+     "meaning": "tall; high",
+     "beispiele": [
+      {
+       "zh": "我哥哥比我高。",
+       "pinyin": "Wǒ gēge bǐ wǒ gāo.",
+       "de": "My older brother is taller than me."
+      }
+     ]
+    },
+    {
+     "hanzi": "矮",
+     "pinyin": "ǎi",
+     "meaning": "short (height)",
+     "beispiele": [
+      {
+       "zh": "我个子有点儿矮。",
+       "pinyin": "Wǒ gèzi yǒudiǎnr ǎi.",
+       "de": "I'm a bit short."
+      }
+     ]
+    },
+    {
+     "hanzi": "头发",
+     "pinyin": "tóufa",
+     "meaning": "hair (on the head)",
+     "beispiele": [
+      {
+       "zh": "他的头发和很多中国人都不一样。",
+       "pinyin": "Tā de tóufa hé hěn duō Zhōngguó rén dōu bù yíyàng.",
+       "de": "His hair is different from that of many Chinese people."
+      }
+     ]
+    },
+    {
+     "hanzi": "帅",
+     "pinyin": "shuài",
+     "meaning": "handsome",
+     "beispiele": [
+      {
+       "zh": "他长得真帅！",
+       "pinyin": "Tā zhǎng de zhēn shuài!",
+       "de": "He's really handsome!"
+      }
+     ]
+    },
+    {
+     "hanzi": "漂亮",
+     "pinyin": "piàoliang",
+     "meaning": "pretty; beautiful",
+     "beispiele": [
+      {
+       "zh": "这儿的景色真漂亮！",
+       "pinyin": "Zhèr de jǐngsè zhēn piàoliang!",
+       "de": "The scenery here is really beautiful!"
+      }
+     ]
+    },
+    {
+     "hanzi": "好看",
+     "pinyin": "hǎokàn",
+     "meaning": "good-looking; nice to look at",
+     "beispiele": [
+      {
+       "zh": "你穿这件衣服很好看。",
+       "pinyin": "Nǐ chuān zhè jiàn yīfu hěn hǎokàn.",
+       "de": "You look good in these clothes."
+      }
+     ]
+    },
+    {
+     "hanzi": "穿",
+     "pinyin": "chuān",
+     "meaning": "to wear (clothes); to put on",
+     "beispiele": [
+      {
+       "zh": "她穿着红色的衣服。",
+       "pinyin": "Tā chuān zhe hóngsè de yīfu.",
+       "de": "She is wearing red clothes."
+      }
+     ]
+    },
+    {
+     "hanzi": "着",
+     "pinyin": "zhe",
+     "meaning": "particle: ongoing state (wearing, holding, standing …)",
+     "beispiele": [
+      {
+       "zh": "她站着，手里拿着手机。",
+       "pinyin": "Tā zhàn zhe, shǒu li ná zhe shǒujī.",
+       "de": "She is standing, holding a phone in her hand."
+      }
+     ]
+    },
+    {
+     "hanzi": "衣服",
+     "pinyin": "yīfu",
+     "meaning": "clothes",
+     "beispiele": [
+      {
+       "zh": "我想买几件新衣服。",
+       "pinyin": "Wǒ xiǎng mǎi jǐ jiàn xīn yīfu.",
+       "de": "I want to buy some new clothes."
+      }
+     ]
+    },
+    {
+     "hanzi": "裤子",
+     "pinyin": "kùzi",
+     "meaning": "trousers",
+     "beispiele": [
+      {
+       "zh": "我买了一条黑色的裤子。",
+       "pinyin": "Wǒ mǎi le yì tiáo hēisè de kùzi.",
+       "de": "I bought a pair of black trousers."
+      }
+     ],
+     "notiz": "Measure word: 条 tiáo."
+    },
+    {
+     "hanzi": "颜色",
+     "pinyin": "yánsè",
+     "meaning": "colour",
+     "beispiele": [
+      {
+       "zh": "你最喜欢什么颜色？",
+       "pinyin": "Nǐ zuì xǐhuan shénme yánsè?",
+       "de": "What's your favourite colour?"
+      }
+     ]
+    },
+    {
+     "hanzi": "白色",
+     "pinyin": "báisè",
+     "meaning": "white",
+     "beispiele": [
+      {
+       "zh": "他穿着白色的衣服。",
+       "pinyin": "Tā chuān zhe báisè de yīfu.",
+       "de": "He is wearing white clothes."
+      }
+     ]
+    },
+    {
+     "hanzi": "黑色",
+     "pinyin": "hēisè",
+     "meaning": "black",
+     "beispiele": [
+      {
+       "zh": "他长着黑色的眼睛。",
+       "pinyin": "Tā zhǎng zhe hēisè de yǎnjing.",
+       "de": "He has black eyes."
+      }
+     ]
+    },
+    {
+     "hanzi": "红色",
+     "pinyin": "hóngsè",
+     "meaning": "red",
+     "beispiele": [
+      {
+       "zh": "我喜欢红色的车。",
+       "pinyin": "Wǒ xǐhuan hóngsè de chē.",
+       "de": "I like red cars."
+      }
+     ]
+    },
+    {
+     "hanzi": "蓝色",
+     "pinyin": "lánsè",
+     "meaning": "blue",
+     "beispiele": [
+      {
+       "zh": "今天的天空是蓝色的。",
+       "pinyin": "Jīntiān de tiānkōng shì lánsè de.",
+       "de": "The sky is blue today."
+      }
+     ]
+    },
+    {
+     "hanzi": "棕色",
+     "pinyin": "zōngsè",
+     "meaning": "brown",
+     "beispiele": [
+      {
+       "zh": "我长着一双棕色的眼睛。",
+       "pinyin": "Wǒ zhǎng zhe yì shuāng zōngsè de yǎnjing.",
+       "de": "I have brown eyes."
+      }
+     ]
+    },
+    {
+     "hanzi": "黄色",
+     "pinyin": "huángsè",
+     "meaning": "yellow",
+     "beispiele": [
+      {
+       "zh": "她穿着一件黄色的衣服。",
+       "pinyin": "Tā chuān zhe yí jiàn huángsè de yīfu.",
+       "de": "She is wearing a yellow top."
+      }
+     ]
+    },
+    {
+     "hanzi": "站",
+     "pinyin": "zhàn",
+     "meaning": "to stand",
+     "beispiele": [
+      {
+       "zh": "你旁边站着的人是谁？",
+       "pinyin": "Nǐ pángbiān zhàn zhe de rén shì shéi?",
+       "de": "Who is the person standing next to you?"
+      }
+     ],
+     "notiz": "站着 = standing; 站起来 = to stand up."
+    },
+    {
+     "hanzi": "旁边",
+     "pinyin": "pángbiān",
+     "meaning": "next to; beside",
+     "beispiele": [
+      {
+       "zh": "你旁边的人是谁？",
+       "pinyin": "Nǐ pángbiān de rén shì shéi?",
+       "de": "Who is the person next to you?"
+      }
+     ]
+    },
+    {
+     "hanzi": "一样",
+     "pinyin": "yíyàng",
+     "meaning": "the same",
+     "beispiele": [
+      {
+       "zh": "你看起来和你妈妈一样。",
+       "pinyin": "Nǐ kàn qǐlai hé nǐ māma yíyàng.",
+       "de": "You look the same as your mother."
+      }
+     ],
+     "notiz": "和……（不）一样 = (not) the same as …"
+    },
+    {
+     "hanzi": "又……又……",
+     "pinyin": "yòu … yòu …",
+     "meaning": "both … and …",
+     "beispiele": [
+      {
+       "zh": "她又高又瘦。",
+       "pinyin": "Tā yòu gāo yòu shòu.",
+       "de": "She is both tall and slim."
+      }
+     ]
+    },
+    {
+     "hanzi": "虽然……但是……",
+     "pinyin": "suīrán … dànshì …",
+     "meaning": "although …, (still) …",
+     "beispiele": [
+      {
+       "zh": "虽然他工作很忙，但是每天都很快乐。",
+       "pinyin": "Suīrán tā gōngzuò hěn máng, dànshì měi tiān dōu hěn kuàilè.",
+       "de": "Although he is busy at work, he is happy every day."
+      }
+     ]
+    },
+    {
+     "hanzi": "但是",
+     "pinyin": "dànshì",
+     "meaning": "but",
+     "beispiele": [
+      {
+       "zh": "我想去，但是没有时间。",
+       "pinyin": "Wǒ xiǎng qù, dànshì méiyǒu shíjiān.",
+       "de": "I want to go, but I don't have time."
+      }
+     ],
+     "notiz": "Also 可是 kěshì."
+    },
+    {
+     "hanzi": "笑",
+     "pinyin": "xiào",
+     "meaning": "to smile; to laugh",
+     "beispiele": [
+      {
+       "zh": "照片上的她笑得很开心。",
+       "pinyin": "Zhàopiàn shang de tā xiào de hěn kāixīn.",
+       "de": "In the photo she is smiling happily."
+      }
+     ]
+    },
+    {
+     "hanzi": "快乐",
+     "pinyin": "kuàilè",
+     "meaning": "happy",
+     "beispiele": [
+      {
+       "zh": "他每天都很快乐。",
+       "pinyin": "Tā měi tiān dōu hěn kuàilè.",
+       "de": "He is happy every day."
+      }
+     ]
+    },
+    {
+     "hanzi": "没错",
+     "pinyin": "méi cuò",
+     "meaning": "that's right; exactly",
+     "beispiele": [
+      {
+       "zh": "你是马波罗吗？——没错。",
+       "pinyin": "Nǐ shì Mǎ Bōluó ma? — Méi cuò.",
+       "de": "Are you Ma Boluo? – That's right."
+      }
+     ]
+    },
+    {
+     "hanzi": "已经",
+     "pinyin": "yǐjīng",
+     "meaning": "already",
+     "beispiele": [
+      {
+       "zh": "我已经两年没见他了。",
+       "pinyin": "Wǒ yǐjīng liǎng nián méi jiàn tā le.",
+       "de": "I haven't seen him for two years already."
+      }
+     ]
+    },
+    {
+     "hanzi": "小时候",
+     "pinyin": "xiǎo shíhou",
+     "meaning": "in childhood; as a child",
+     "beispiele": [
+      {
+       "zh": "我小时候很胖。",
+       "pinyin": "Wǒ xiǎo shíhou hěn pàng.",
+       "de": "I was chubby as a child."
+      }
+     ]
+    },
+    {
+     "hanzi": "……的时候",
+     "pinyin": "… de shíhou",
+     "meaning": "when …; at the time of …",
+     "beispiele": [
+      {
+       "zh": "我五岁的时候住在北京。",
+       "pinyin": "Wǒ wǔ suì de shíhou zhù zài Běijīng.",
+       "de": "When I was five I lived in Beijing."
+      }
+     ]
+    },
+    {
+     "hanzi": "想",
+     "pinyin": "xiǎng",
+     "meaning": "to miss; to want; to think",
+     "beispiele": [
+      {
+       "zh": "我很想我的家人。",
+       "pinyin": "Wǒ hěn xiǎng wǒ de jiārén.",
+       "de": "I miss my family a lot."
+      }
+     ]
+    },
+    {
+     "hanzi": "一家人",
+     "pinyin": "yì jiā rén",
+     "meaning": "the whole family",
+     "beispiele": [
+      {
+       "zh": "他们一家人在看照片。",
+       "pinyin": "Tāmen yì jiā rén zài kàn zhàopiàn.",
+       "de": "The whole family is looking at photos."
+      }
+     ]
+    },
+    {
+     "hanzi": "小狗",
+     "pinyin": "xiǎogǒu",
+     "meaning": "puppy; little dog",
+     "beispiele": [
+      {
+       "zh": "我家的小狗很可爱。",
+       "pinyin": "Wǒ jiā de xiǎogǒu hěn kě'ài.",
+       "de": "Our puppy is very cute."
+      }
+     ]
+    },
+    {
+     "hanzi": "首",
+     "pinyin": "shǒu",
+     "meaning": "measure word for songs and poems",
+     "beispiele": [
+      {
+       "zh": "这首歌听起来很好听。",
+       "pinyin": "Zhè shǒu gē tīng qǐlai hěn hǎotīng.",
+       "de": "This song sounds nice."
+      }
+     ]
+    },
+    {
+     "hanzi": "觉得",
+     "pinyin": "juéde",
+     "meaning": "to think; to feel",
+     "beispiele": [
+      {
+       "zh": "我们觉得这个不重要。",
+       "pinyin": "Wǒmen juéde zhège bú zhòngyào.",
+       "de": "We don't think this is important."
+      }
+     ]
+    },
+    {
+     "hanzi": "重要",
+     "pinyin": "zhòngyào",
+     "meaning": "important",
+     "beispiele": [
+      {
+       "zh": "学习语言，说话最重要。",
+       "pinyin": "Xuéxí yǔyán, shuōhuà zuì zhòngyào.",
+       "de": "When learning a language, speaking is the most important thing."
+      }
+     ]
+    },
+    {
+     "hanzi": "还行",
+     "pinyin": "hái xíng",
+     "meaning": "it's OK; not bad",
+     "beispiele": [
+      {
+       "zh": "你的中文怎么样？——还行。",
+       "pinyin": "Nǐ de Zhōngwén zěnmeyàng? — Hái xíng.",
+       "de": "How's your Chinese? – Not bad."
+      }
+     ]
+    },
+    {
+     "hanzi": "开始",
+     "pinyin": "kāishǐ",
+     "meaning": "to start; to begin",
+     "beispiele": [
+      {
+       "zh": "假期已经开始一周了。",
+       "pinyin": "Jiàqī yǐjīng kāishǐ yì zhōu le.",
+       "de": "The holidays started a week ago."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Chinesisch",
+   "name": "Preply · 4 Travel, seasons & weather",
+   "cards": [
+    {
+     "hanzi": "放假",
+     "pinyin": "fàngjià",
+     "meaning": "to have a holiday; to be on vacation",
+     "beispiele": [
+      {
+       "zh": "放假的时候，我会去维也纳旅游。",
+       "pinyin": "Fàngjià de shíhou, wǒ huì qù Wéiyěnà lǚyóu.",
+       "de": "During the holidays I'll travel to Vienna."
+      }
+     ],
+     "notiz": "Verb. Noun: 假期. 我现在在放假 = I'm on holiday now."
+    },
+    {
+     "hanzi": "假期",
+     "pinyin": "jiàqī",
+     "meaning": "holiday; vacation (noun)",
+     "beispiele": [
+      {
+       "zh": "假期马上要结束了。",
+       "pinyin": "Jiàqī mǎshàng yào jiéshù le.",
+       "de": "The holidays are about to end."
+      }
+     ]
+    },
+    {
+     "hanzi": "旅游",
+     "pinyin": "lǚyóu",
+     "meaning": "to travel; tourism",
+     "beispiele": [
+      {
+       "zh": "马波罗放假的时候去武汉旅游了。",
+       "pinyin": "Mǎ Bōluó fàngjià de shíhou qù Wǔhàn lǚyóu le.",
+       "de": "Ma Boluo travelled to Wuhan during the holidays."
+      }
+     ]
+    },
+    {
+     "hanzi": "去过",
+     "pinyin": "qùguo",
+     "meaning": "to have been to (experience)",
+     "beispiele": [
+      {
+       "zh": "几年以前我去过克罗地亚。",
+       "pinyin": "Jǐ nián yǐqián wǒ qùguo Kèluódìyà.",
+       "de": "I went to Croatia a few years ago."
+      }
+     ],
+     "notiz": "Verb + 过 = have done sth. before."
+    },
+    {
+     "hanzi": "历史",
+     "pinyin": "lìshǐ",
+     "meaning": "history",
+     "beispiele": [
+      {
+       "zh": "黄鹤楼有一千多年的历史了。",
+       "pinyin": "Huánghè Lóu yǒu yìqiān duō nián de lìshǐ le.",
+       "de": "The Yellow Crane Tower is more than a thousand years old."
+      }
+     ]
+    },
+    {
+     "hanzi": "千",
+     "pinyin": "qiān",
+     "meaning": "thousand",
+     "beispiele": [
+      {
+       "zh": "中国有五千年的历史。",
+       "pinyin": "Zhōngguó yǒu wǔqiān nián de lìshǐ.",
+       "de": "China has 5,000 years of history."
+      }
+     ]
+    },
+    {
+     "hanzi": "城市",
+     "pinyin": "chéngshì",
+     "meaning": "city",
+     "beispiele": [
+      {
+       "zh": "武汉是一个有名的城市。",
+       "pinyin": "Wǔhàn shì yí ge yǒumíng de chéngshì.",
+       "de": "Wuhan is a famous city."
+      }
+     ]
+    },
+    {
+     "hanzi": "景色",
+     "pinyin": "jǐngsè",
+     "meaning": "scenery; view",
+     "beispiele": [
+      {
+       "zh": "在上面能看到城市的景色。",
+       "pinyin": "Zài shàngmian néng kàndào chéngshì de jǐngsè.",
+       "de": "From the top you can see the view of the city."
+      }
+     ]
+    },
+    {
+     "hanzi": "风景",
+     "pinyin": "fēngjǐng",
+     "meaning": "scenery; landscape",
+     "beispiele": [
+      {
+       "zh": "瑞士的风景很美。",
+       "pinyin": "Ruìshì de fēngjǐng hěn měi.",
+       "de": "Switzerland's scenery is beautiful."
+      }
+     ]
+    },
+    {
+     "hanzi": "景点",
+     "pinyin": "jǐngdiǎn",
+     "meaning": "tourist attraction; sight",
+     "beispiele": [
+      {
+       "zh": "北京有很多有名的景点。",
+       "pinyin": "Běijīng yǒu hěn duō yǒumíng de jǐngdiǎn.",
+       "de": "Beijing has many famous sights."
+      }
+     ]
+    },
+    {
+     "hanzi": "博物馆",
+     "pinyin": "bówùguǎn",
+     "meaning": "museum",
+     "beispiele": [
+      {
+       "zh": "我们下午去博物馆吧。",
+       "pinyin": "Wǒmen xiàwǔ qù bówùguǎn ba.",
+       "de": "Let's go to the museum this afternoon."
+      }
+     ]
+    },
+    {
+     "hanzi": "建筑",
+     "pinyin": "jiànzhù",
+     "meaning": "building; architecture",
+     "beispiele": [
+      {
+       "zh": "维也纳的建筑很漂亮。",
+       "pinyin": "Wéiyěnà de jiànzhù hěn piàoliang.",
+       "de": "The buildings in Vienna are beautiful."
+      }
+     ]
+    },
+    {
+     "hanzi": "游客",
+     "pinyin": "yóukè",
+     "meaning": "tourist",
+     "beispiele": [
+      {
+       "zh": "夏天这儿的游客很多。",
+       "pinyin": "Xiàtiān zhèr de yóukè hěn duō.",
+       "de": "There are lots of tourists here in summer."
+      }
+     ]
+    },
+    {
+     "hanzi": "人山人海",
+     "pinyin": "rén shān rén hǎi",
+     "meaning": "huge crowds of people",
+     "beispiele": [
+      {
+       "zh": "放假的时候，景点人山人海。",
+       "pinyin": "Fàngjià de shíhou, jǐngdiǎn rén shān rén hǎi.",
+       "de": "During the holidays, the sights are packed with people."
+      }
+     ]
+    },
+    {
+     "hanzi": "行李",
+     "pinyin": "xíngli",
+     "meaning": "luggage",
+     "beispiele": [
+      {
+       "zh": "我的行李太多了。",
+       "pinyin": "Wǒ de xíngli tài duō le.",
+       "de": "I have too much luggage."
+      }
+     ]
+    },
+    {
+     "hanzi": "有名",
+     "pinyin": "yǒumíng",
+     "meaning": "famous",
+     "beispiele": [
+      {
+       "zh": "热干面是武汉最有名的小吃。",
+       "pinyin": "Règānmiàn shì Wǔhàn zuì yǒumíng de xiǎochī.",
+       "de": "Hot dry noodles are Wuhan's most famous snack."
+      }
+     ]
+    },
+    {
+     "hanzi": "热干面",
+     "pinyin": "règānmiàn",
+     "meaning": "hot dry noodles (with sesame paste, Wuhan speciality)",
+     "beispiele": [
+      {
+       "zh": "我想吃一碗热干面。",
+       "pinyin": "Wǒ xiǎng chī yì wǎn règānmiàn.",
+       "de": "I'd like a bowl of hot dry noodles."
+      }
+     ]
+    },
+    {
+     "hanzi": "小吃",
+     "pinyin": "xiǎochī",
+     "meaning": "snack; local street food",
+     "beispiele": [
+      {
+       "zh": "你最喜欢哪种中国小吃？",
+       "pinyin": "Nǐ zuì xǐhuan nǎ zhǒng Zhōngguó xiǎochī?",
+       "de": "Which Chinese snack do you like best?"
+      }
+     ]
+    },
+    {
+     "hanzi": "地方",
+     "pinyin": "dìfang",
+     "meaning": "place",
+     "beispiele": [
+      {
+       "zh": "武汉是个好地方。",
+       "pinyin": "Wǔhàn shì ge hǎo dìfang.",
+       "de": "Wuhan is a great place."
+      }
+     ]
+    },
+    {
+     "hanzi": "比如",
+     "pinyin": "bǐrú",
+     "meaning": "for example",
+     "beispiele": [
+      {
+       "zh": "中国大城市很多，比如北京、上海。",
+       "pinyin": "Zhōngguó dà chéngshì hěn duō, bǐrú Běijīng, Shànghǎi.",
+       "de": "China has many big cities, for example Beijing and Shanghai."
+      }
+     ]
+    },
+    {
+     "hanzi": "热情",
+     "pinyin": "rèqíng",
+     "meaning": "warm; welcoming; enthusiastic",
+     "beispiele": [
+      {
+       "zh": "瑞士人非常热情。",
+       "pinyin": "Ruìshì rén fēicháng rèqíng.",
+       "de": "Swiss people are very welcoming."
+      }
+     ]
+    },
+    {
+     "hanzi": "舒服",
+     "pinyin": "shūfu",
+     "meaning": "comfortable",
+     "beispiele": [
+      {
+       "zh": "春天天气很舒服。",
+       "pinyin": "Chūntiān tiānqì hěn shūfu.",
+       "de": "The weather in spring is very pleasant."
+      }
+     ]
+    },
+    {
+     "hanzi": "季节",
+     "pinyin": "jìjié",
+     "meaning": "season",
+     "beispiele": [
+      {
+       "zh": "你最喜欢哪个季节？",
+       "pinyin": "Nǐ zuì xǐhuan nǎge jìjié?",
+       "de": "Which season do you like best?"
+      }
+     ]
+    },
+    {
+     "hanzi": "春天",
+     "pinyin": "chūntiān",
+     "meaning": "spring",
+     "beispiele": [
+      {
+       "zh": "春天天气很舒服。",
+       "pinyin": "Chūntiān tiānqì hěn shūfu.",
+       "de": "The weather is pleasant in spring."
+      }
+     ]
+    },
+    {
+     "hanzi": "夏天",
+     "pinyin": "xiàtiān",
+     "meaning": "summer",
+     "beispiele": [
+      {
+       "zh": "在夏天有很多晴天。",
+       "pinyin": "Zài xiàtiān yǒu hěn duō qíngtiān.",
+       "de": "There are many sunny days in summer."
+      }
+     ]
+    },
+    {
+     "hanzi": "秋天",
+     "pinyin": "qiūtiān",
+     "meaning": "autumn; fall",
+     "beispiele": [
+      {
+       "zh": "北京的秋天很漂亮。",
+       "pinyin": "Běijīng de qiūtiān hěn piàoliang.",
+       "de": "Autumn in Beijing is beautiful."
+      }
+     ]
+    },
+    {
+     "hanzi": "冬天",
+     "pinyin": "dōngtiān",
+     "meaning": "winter",
+     "beispiele": [
+      {
+       "zh": "在冬天有很多雪山。",
+       "pinyin": "Zài dōngtiān yǒu hěn duō xuěshān.",
+       "de": "In winter there are many snowy mountains."
+      }
+     ]
+    },
+    {
+     "hanzi": "天气",
+     "pinyin": "tiānqì",
+     "meaning": "weather",
+     "beispiele": [
+      {
+       "zh": "看起来天气不错！",
+       "pinyin": "Kàn qǐlai tiānqì búcuò!",
+       "de": "The weather looks good!"
+      }
+     ]
+    },
+    {
+     "hanzi": "晴天",
+     "pinyin": "qíngtiān",
+     "meaning": "sunny day",
+     "beispiele": [
+      {
+       "zh": "明天是晴天。",
+       "pinyin": "Míngtiān shì qíngtiān.",
+       "de": "Tomorrow will be sunny."
+      }
+     ]
+    },
+    {
+     "hanzi": "风",
+     "pinyin": "fēng",
+     "meaning": "wind",
+     "beispiele": [
+      {
+       "zh": "今天有风。",
+       "pinyin": "Jīntiān yǒu fēng.",
+       "de": "It's windy today."
+      }
+     ],
+     "notiz": "有风 = windy."
+    },
+    {
+     "hanzi": "下雪",
+     "pinyin": "xià xuě",
+     "meaning": "to snow",
+     "beispiele": [
+      {
+       "zh": "冬天这儿经常下雪。",
+       "pinyin": "Dōngtiān zhèr jīngcháng xià xuě.",
+       "de": "It often snows here in winter."
+      }
+     ]
+    },
+    {
+     "hanzi": "零下",
+     "pinyin": "língxià",
+     "meaning": "below zero",
+     "beispiele": [
+      {
+       "zh": "今天零下五度。",
+       "pinyin": "Jīntiān língxià wǔ dù.",
+       "de": "It's minus five degrees today."
+      }
+     ],
+     "notiz": "零上五度 = five degrees above zero."
+    },
+    {
+     "hanzi": "度",
+     "pinyin": "dù",
+     "meaning": "degree (temperature)",
+     "beispiele": [
+      {
+       "zh": "今天多少度？",
+       "pinyin": "Jīntiān duōshao dù?",
+       "de": "What's the temperature today?"
+      }
+     ]
+    },
+    {
+     "hanzi": "山",
+     "pinyin": "shān",
+     "meaning": "mountain",
+     "beispiele": [
+      {
+       "zh": "这座山很高。",
+       "pinyin": "Zhè zuò shān hěn gāo.",
+       "de": "This mountain is very high."
+      }
+     ],
+     "notiz": "雪山 = snowy mountain; 高山 = high mountain."
+    },
+    {
+     "hanzi": "湖",
+     "pinyin": "hú",
+     "meaning": "lake",
+     "beispiele": [
+      {
+       "zh": "湖边的风景很美。",
+       "pinyin": "Hú biān de fēngjǐng hěn měi.",
+       "de": "The scenery by the lake is beautiful."
+      }
+     ]
+    },
+    {
+     "hanzi": "镜子",
+     "pinyin": "jìngzi",
+     "meaning": "mirror",
+     "beispiele": [
+      {
+       "zh": "天池的水像一面镜子。",
+       "pinyin": "Tiānchí de shuǐ xiàng yí miàn jìngzi.",
+       "de": "The water of the Heavenly Lake is like a mirror."
+      }
+     ]
+    },
+    {
+     "hanzi": "熊猫",
+     "pinyin": "xióngmāo",
+     "meaning": "panda",
+     "beispiele": [
+      {
+       "zh": "成都有很多大熊猫。",
+       "pinyin": "Chéngdū yǒu hěn duō dàxióngmāo.",
+       "de": "There are many giant pandas in Chengdu."
+      }
+     ]
+    },
+    {
+     "hanzi": "竹子",
+     "pinyin": "zhúzi",
+     "meaning": "bamboo",
+     "beispiele": [
+      {
+       "zh": "熊猫喜欢吃竹子。",
+       "pinyin": "Xióngmāo xǐhuan chī zhúzi.",
+       "de": "Pandas love eating bamboo."
+      }
+     ]
+    },
+    {
+     "hanzi": "动物园",
+     "pinyin": "dòngwùyuán",
+     "meaning": "zoo",
+     "beispiele": [
+      {
+       "zh": "我们和孩子们去动物园看熊猫。",
+       "pinyin": "Wǒmen hé háizimen qù dòngwùyuán kàn xióngmāo.",
+       "de": "We're going to the zoo with the kids to see the pandas."
+      }
+     ]
+    },
+    {
+     "hanzi": "辣",
+     "pinyin": "là",
+     "meaning": "spicy (hot)",
+     "beispiele": [
+      {
+       "zh": "成都的菜太辣了！",
+       "pinyin": "Chéngdū de cài tài là le!",
+       "de": "The food in Chengdu is too spicy!"
+      }
+     ],
+     "notiz": "微辣 wēilà = mildly spicy."
+    },
+    {
+     "hanzi": "爬山",
+     "pinyin": "páshān",
+     "meaning": "to climb a mountain; to go hiking",
+     "beispiele": [
+      {
+       "zh": "周末我们去爬山吧。",
+       "pinyin": "Zhōumò wǒmen qù páshān ba.",
+       "de": "Let's go hiking this weekend."
+      }
+     ]
+    },
+    {
+     "hanzi": "徒步",
+     "pinyin": "túbù",
+     "meaning": "hiking; on foot",
+     "beispiele": [
+      {
+       "zh": "我喜欢在瑞士徒步。",
+       "pinyin": "Wǒ xǐhuan zài Ruìshì túbù.",
+       "de": "I like hiking in Switzerland."
+      }
+     ]
+    },
+    {
+     "hanzi": "滑雪",
+     "pinyin": "huáxuě",
+     "meaning": "to ski; skiing",
+     "beispiele": [
+      {
+       "zh": "冬天我经常去滑雪。",
+       "pinyin": "Dōngtiān wǒ jīngcháng qù huáxuě.",
+       "de": "I often go skiing in winter."
+      }
+     ]
+    },
+    {
+     "hanzi": "露营",
+     "pinyin": "lùyíng",
+     "meaning": "to camp; camping",
+     "beispiele": [
+      {
+       "zh": "我们和孩子们一起露营。",
+       "pinyin": "Wǒmen hé háizimen yìqǐ lùyíng.",
+       "de": "We go camping together with the children."
+      }
+     ]
+    },
+    {
+     "hanzi": "活动",
+     "pinyin": "huódòng",
+     "meaning": "activity; event",
+     "beispiele": [
+      {
+       "zh": "放假的时候你有什么活动？",
+       "pinyin": "Fàngjià de shíhou nǐ yǒu shénme huódòng?",
+       "de": "What activities do you have during the holidays?"
+      }
+     ]
+    },
+    {
+     "hanzi": "结束",
+     "pinyin": "jiéshù",
+     "meaning": "to end; to finish",
+     "beispiele": [
+      {
+       "zh": "假期马上要结束了。",
+       "pinyin": "Jiàqī mǎshàng yào jiéshù le.",
+       "de": "The holidays are about to end."
+      }
+     ]
+    },
+    {
+     "hanzi": "回去",
+     "pinyin": "huíqu",
+     "meaning": "to go back",
+     "beispiele": [
+      {
+       "zh": "太晚了，我得回去了。",
+       "pinyin": "Tài wǎn le, wǒ děi huíqu le.",
+       "de": "It's too late, I have to go back."
+      }
+     ],
+     "notiz": "回来 huílai = to come back; 回 + place: 回瑞士了."
+    },
+    {
+     "hanzi": "回来",
+     "pinyin": "huílai",
+     "meaning": "to come back",
+     "beispiele": [
+      {
+       "zh": "你什么时候回来？",
+       "pinyin": "Nǐ shénme shíhou huílai?",
+       "de": "When are you coming back?"
+      }
+     ]
+    },
+    {
+     "hanzi": "看见",
+     "pinyin": "kànjiàn",
+     "meaning": "to see",
+     "beispiele": [
+      {
+       "zh": "我看见了两个人。",
+       "pinyin": "Wǒ kànjiàn le liǎng ge rén.",
+       "de": "I saw two people."
+      }
+     ]
+    },
+    {
+     "hanzi": "听见",
+     "pinyin": "tīngjiàn",
+     "meaning": "to hear",
+     "beispiele": [
+      {
+       "zh": "你听见了吗？",
+       "pinyin": "Nǐ tīngjiàn le ma?",
+       "de": "Did you hear that?"
+      }
+     ],
+     "notiz": "Also 听到 tīngdào."
+    },
+    {
+     "hanzi": "特别",
+     "pinyin": "tèbié",
+     "meaning": "special; especially",
+     "beispiele": [
+      {
+       "zh": "那儿的景色很特别。",
+       "pinyin": "Nàr de jǐngsè hěn tèbié.",
+       "de": "The scenery there is very special."
+      }
+     ]
+    },
+    {
+     "hanzi": "食物",
+     "pinyin": "shíwù",
+     "meaning": "food",
+     "beispiele": [
+      {
+       "zh": "瑞士的食物很好吃。",
+       "pinyin": "Ruìshì de shíwù hěn hǎochī.",
+       "de": "Swiss food is delicious."
+      }
+     ]
+    },
+    {
+     "hanzi": "唱歌",
+     "pinyin": "chànggē",
+     "meaning": "to sing",
+     "beispiele": [
+      {
+       "zh": "你喜欢唱歌吗？",
+       "pinyin": "Nǐ xǐhuan chànggē ma?",
+       "de": "Do you like singing?"
+      }
+     ]
+    },
+    {
+     "hanzi": "跳舞",
+     "pinyin": "tiàowǔ",
+     "meaning": "to dance",
+     "beispiele": [
+      {
+       "zh": "周末我们去跳舞吧。",
+       "pinyin": "Zhōumò wǒmen qù tiàowǔ ba.",
+       "de": "Let's go dancing this weekend."
+      }
+     ]
+    },
+    {
+     "hanzi": "确定",
+     "pinyin": "quèdìng",
+     "meaning": "sure; certain",
+     "beispiele": [
+      {
+       "zh": "我不太确定。",
+       "pinyin": "Wǒ bú tài quèdìng.",
+       "de": "I'm not quite sure."
+      }
+     ]
+    },
+    {
+     "hanzi": "小时",
+     "pinyin": "xiǎoshí",
+     "meaning": "hour",
+     "beispiele": [
+      {
+       "zh": "坐火车要一个小时二十五分钟。",
+       "pinyin": "Zuò huǒchē yào yí ge xiǎoshí èrshíwǔ fēnzhōng.",
+       "de": "It takes one hour and 25 minutes by train."
+      }
+     ]
+    },
+    {
+     "hanzi": "分钟",
+     "pinyin": "fēnzhōng",
+     "meaning": "minute (duration)",
+     "beispiele": [
+      {
+       "zh": "我每天运动二十分钟。",
+       "pinyin": "Wǒ měi tiān yùndòng èrshí fēnzhōng.",
+       "de": "I work out for 20 minutes every day."
+      }
+     ]
+    },
+    {
+     "hanzi": "以前",
+     "pinyin": "yǐqián",
+     "meaning": "before; ago",
+     "beispiele": [
+      {
+       "zh": "六个星期以前我剪了头发。",
+       "pinyin": "Liù ge xīngqī yǐqián wǒ jiǎn le tóufa.",
+       "de": "I got a haircut six weeks ago."
+      }
+     ]
+    },
+    {
+     "hanzi": "住",
+     "pinyin": "zhù",
+     "meaning": "to live; to stay",
+     "beispiele": [
+      {
+       "zh": "我住在苏黎世。",
+       "pinyin": "Wǒ zhù zài Sūlíshì.",
+       "de": "I live in Zurich."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Chinesisch",
+   "name": "Preply · 5 Shopping & food",
+   "cards": [
+    {
+     "hanzi": "买",
+     "pinyin": "mǎi",
+     "meaning": "to buy",
+     "beispiele": [
+      {
+       "zh": "您买什么？",
+       "pinyin": "Nín mǎi shénme?",
+       "de": "What would you like to buy?"
+      }
+     ],
+     "notiz": "买 mǎi (3rd tone) = buy; 卖 mài (4th tone) = sell."
+    },
+    {
+     "hanzi": "卖",
+     "pinyin": "mài",
+     "meaning": "to sell",
+     "beispiele": [
+      {
+       "zh": "苹果怎么卖？",
+       "pinyin": "Píngguǒ zěnme mài?",
+       "de": "How much are the apples?"
+      }
+     ]
+    },
+    {
+     "hanzi": "怎么卖",
+     "pinyin": "zěnme mài",
+     "meaning": "how much (is it sold for)?",
+     "beispiele": [
+      {
+       "zh": "西瓜怎么卖？",
+       "pinyin": "Xīguā zěnme mài?",
+       "de": "How much is the watermelon?"
+      }
+     ],
+     "notiz": "Common way to ask the price of fruit and vegetables."
+    },
+    {
+     "hanzi": "一共",
+     "pinyin": "yígòng",
+     "meaning": "altogether; in total",
+     "beispiele": [
+      {
+       "zh": "一共多少钱？",
+       "pinyin": "Yígòng duōshao qián?",
+       "de": "How much is it altogether?"
+      }
+     ]
+    },
+    {
+     "hanzi": "斤",
+     "pinyin": "jīn",
+     "meaning": "jin (unit of weight, 500 g)",
+     "beispiele": [
+      {
+       "zh": "西瓜多少钱一斤？",
+       "pinyin": "Xīguā duōshao qián yì jīn?",
+       "de": "How much is the watermelon per jin?"
+      }
+     ],
+     "notiz": "1 公斤 = 2 斤 = 1000 克."
+    },
+    {
+     "hanzi": "块",
+     "pinyin": "kuài",
+     "meaning": "kuai (spoken word for yuan)",
+     "beispiele": [
+      {
+       "zh": "苹果十块钱三斤。",
+       "pinyin": "Píngguǒ shí kuài qián sān jīn.",
+       "de": "Apples are 10 kuai for three jin."
+      }
+     ],
+     "notiz": "元/块, 角/毛 (0.1), 分 (0.01). ¥2.50 = 两块五."
+    },
+    {
+     "hanzi": "毛",
+     "pinyin": "máo",
+     "meaning": "mao (spoken word for 0.1 yuan)",
+     "beispiele": [
+      {
+       "zh": "西瓜两块五毛一斤。",
+       "pinyin": "Xīguā liǎng kuài wǔ máo yì jīn.",
+       "de": "Watermelon is 2.50 per jin."
+      }
+     ],
+     "notiz": "Written form: 角 jiǎo."
+    },
+    {
+     "hanzi": "欧元",
+     "pinyin": "ōuyuán",
+     "meaning": "euro",
+     "beispiele": [
+      {
+       "zh": "这个五欧元。",
+       "pinyin": "Zhège wǔ ōuyuán.",
+       "de": "This one is five euros."
+      }
+     ]
+    },
+    {
+     "hanzi": "原价",
+     "pinyin": "yuánjià",
+     "meaning": "original price",
+     "beispiele": [
+      {
+       "zh": "原价十欧元，现在五欧元。",
+       "pinyin": "Yuánjià shí ōuyuán, xiànzài wǔ ōuyuán.",
+       "de": "The original price was ten euros, now it's five."
+      }
+     ]
+    },
+    {
+     "hanzi": "贵",
+     "pinyin": "guì",
+     "meaning": "expensive",
+     "beispiele": [
+      {
+       "zh": "这个太贵了！",
+       "pinyin": "Zhège tài guì le!",
+       "de": "This is too expensive!"
+      }
+     ]
+    },
+    {
+     "hanzi": "便宜",
+     "pinyin": "piányi",
+     "meaning": "cheap",
+     "beispiele": [
+      {
+       "zh": "超市里，什么东西都很便宜。",
+       "pinyin": "Chāoshì li, shénme dōngxi dōu hěn piányi.",
+       "de": "In the supermarket everything is cheap."
+      }
+     ]
+    },
+    {
+     "hanzi": "最",
+     "pinyin": "zuì",
+     "meaning": "most; -est",
+     "beispiele": [
+      {
+       "zh": "坐地铁最便宜，也最快。",
+       "pinyin": "Zuò dìtiě zuì piányi, yě zuì kuài.",
+       "de": "The subway is the cheapest and also the fastest."
+      }
+     ],
+     "notiz": "最喜欢 = like best; 更喜欢 = prefer."
+    },
+    {
+     "hanzi": "别的",
+     "pinyin": "biéde",
+     "meaning": "other; something else",
+     "beispiele": [
+      {
+       "zh": "还要别的吗？",
+       "pinyin": "Hái yào biéde ma?",
+       "de": "Do you want anything else?"
+      }
+     ],
+     "notiz": "= 其他的 qítā de"
+    },
+    {
+     "hanzi": "还",
+     "pinyin": "hái",
+     "meaning": "also; in addition; still",
+     "beispiele": [
+      {
+       "zh": "我还要两瓶矿泉水。",
+       "pinyin": "Wǒ hái yào liǎng píng kuàngquánshuǐ.",
+       "de": "I'd also like two bottles of mineral water."
+      }
+     ]
+    },
+    {
+     "hanzi": "就这些",
+     "pinyin": "jiù zhèxiē",
+     "meaning": "that's all; only these",
+     "beispiele": [
+      {
+       "zh": "还要别的吗？——不要了，就这些。",
+       "pinyin": "Hái yào biéde ma? — Bú yào le, jiù zhèxiē.",
+       "de": "Anything else? – No, that's all."
+      }
+     ]
+    },
+    {
+     "hanzi": "超市",
+     "pinyin": "chāoshì",
+     "meaning": "supermarket",
+     "beispiele": [
+      {
+       "zh": "我去超市买水果。",
+       "pinyin": "Wǒ qù chāoshì mǎi shuǐguǒ.",
+       "de": "I'm going to the supermarket to buy fruit."
+      }
+     ]
+    },
+    {
+     "hanzi": "商店",
+     "pinyin": "shāngdiàn",
+     "meaning": "shop; store",
+     "beispiele": [
+      {
+       "zh": "这家商店卖水果。",
+       "pinyin": "Zhè jiā shāngdiàn mài shuǐguǒ.",
+       "de": "This shop sells fruit."
+      }
+     ],
+     "notiz": "家 = measure word for shops, restaurants, companies."
+    },
+    {
+     "hanzi": "书店",
+     "pinyin": "shūdiàn",
+     "meaning": "bookshop",
+     "beispiele": [
+      {
+       "zh": "学校旁边有一家书店。",
+       "pinyin": "Xuéxiào pángbiān yǒu yì jiā shūdiàn.",
+       "de": "There is a bookshop next to the school."
+      }
+     ]
+    },
+    {
+     "hanzi": "饭馆",
+     "pinyin": "fànguǎn",
+     "meaning": "restaurant",
+     "beispiele": [
+      {
+       "zh": "这家饭馆什么菜都好吃。",
+       "pinyin": "Zhè jiā fànguǎn shénme cài dōu hǎochī.",
+       "de": "Every dish in this restaurant is delicious."
+      }
+     ]
+    },
+    {
+     "hanzi": "服务员",
+     "pinyin": "fúwùyuán",
+     "meaning": "waiter; waitress",
+     "beispiele": [
+      {
+       "zh": "服务员，我们要点菜。",
+       "pinyin": "Fúwùyuán, wǒmen yào diǎn cài.",
+       "de": "Waiter, we'd like to order."
+      }
+     ]
+    },
+    {
+     "hanzi": "什么都",
+     "pinyin": "shénme dōu",
+     "meaning": "everything (+ adj./verb)",
+     "beispiele": [
+      {
+       "zh": "咱们学校什么都好。",
+       "pinyin": "Zánmen xuéxiào shénme dōu hǎo.",
+       "de": "Everything at our school is good."
+      }
+     ],
+     "notiz": "Question word + 都 = every…: 谁都 everyone, 哪儿都 everywhere, 几点都 any time."
+    },
+    {
+     "hanzi": "水果",
+     "pinyin": "shuǐguǒ",
+     "meaning": "fruit",
+     "beispiele": [
+      {
+       "zh": "我每天吃水果。",
+       "pinyin": "Wǒ měi tiān chī shuǐguǒ.",
+       "de": "I eat fruit every day."
+      }
+     ]
+    },
+    {
+     "hanzi": "西瓜",
+     "pinyin": "xīguā",
+     "meaning": "watermelon",
+     "beispiele": [
+      {
+       "zh": "西瓜两块五一斤。",
+       "pinyin": "Xīguā liǎng kuài wǔ yì jīn.",
+       "de": "Watermelon is 2.50 per jin."
+      }
+     ]
+    },
+    {
+     "hanzi": "香蕉",
+     "pinyin": "xiāngjiāo",
+     "meaning": "banana",
+     "beispiele": [
+      {
+       "zh": "我要一斤香蕉。",
+       "pinyin": "Wǒ yào yì jīn xiāngjiāo.",
+       "de": "I'd like one jin of bananas."
+      }
+     ]
+    },
+    {
+     "hanzi": "梨",
+     "pinyin": "lí",
+     "meaning": "pear",
+     "beispiele": [
+      {
+       "zh": "这个梨很甜。",
+       "pinyin": "Zhège lí hěn tián.",
+       "de": "This pear is very sweet."
+      }
+     ]
+    },
+    {
+     "hanzi": "橙子",
+     "pinyin": "chéngzi",
+     "meaning": "orange (fruit)",
+     "beispiele": [
+      {
+       "zh": "橙子怎么卖？",
+       "pinyin": "Chéngzi zěnme mài?",
+       "de": "How much are the oranges?"
+      }
+     ]
+    },
+    {
+     "hanzi": "草莓",
+     "pinyin": "cǎoméi",
+     "meaning": "strawberry",
+     "beispiele": [
+      {
+       "zh": "我最喜欢吃草莓。",
+       "pinyin": "Wǒ zuì xǐhuan chī cǎoméi.",
+       "de": "Strawberries are my favourite."
+      }
+     ]
+    },
+    {
+     "hanzi": "葡萄",
+     "pinyin": "pútao",
+     "meaning": "grape",
+     "beispiele": [
+      {
+       "zh": "这些葡萄很甜。",
+       "pinyin": "Zhèxiē pútao hěn tián.",
+       "de": "These grapes are very sweet."
+      }
+     ]
+    },
+    {
+     "hanzi": "菠萝",
+     "pinyin": "bōluó",
+     "meaning": "pineapple",
+     "beispiele": [
+      {
+       "zh": "菠萝多少钱一个？",
+       "pinyin": "Bōluó duōshao qián yí ge?",
+       "de": "How much is one pineapple?"
+      }
+     ]
+    },
+    {
+     "hanzi": "火龙果",
+     "pinyin": "huǒlóngguǒ",
+     "meaning": "dragon fruit",
+     "beispiele": [
+      {
+       "zh": "火龙果五欧元一个。",
+       "pinyin": "Huǒlóngguǒ wǔ ōuyuán yí ge.",
+       "de": "Dragon fruit is five euros each."
+      }
+     ]
+    },
+    {
+     "hanzi": "瓶",
+     "pinyin": "píng",
+     "meaning": "bottle (measure word)",
+     "beispiele": [
+      {
+       "zh": "我要两瓶矿泉水。",
+       "pinyin": "Wǒ yào liǎng píng kuàngquánshuǐ.",
+       "de": "I'd like two bottles of mineral water."
+      }
+     ],
+     "notiz": "瓶子 píngzi = bottle (noun)."
+    },
+    {
+     "hanzi": "矿泉水",
+     "pinyin": "kuàngquánshuǐ",
+     "meaning": "mineral water",
+     "beispiele": [
+      {
+       "zh": "一瓶矿泉水多少钱？",
+       "pinyin": "Yì píng kuàngquánshuǐ duōshao qián?",
+       "de": "How much is a bottle of mineral water?"
+      }
+     ]
+    },
+    {
+     "hanzi": "可乐",
+     "pinyin": "kělè",
+     "meaning": "cola",
+     "beispiele": [
+      {
+       "zh": "我要一瓶可乐。",
+       "pinyin": "Wǒ yào yì píng kělè.",
+       "de": "I'd like a bottle of coke."
+      }
+     ],
+     "notiz": "一听可乐 = a can of coke."
+    },
+    {
+     "hanzi": "果汁",
+     "pinyin": "guǒzhī",
+     "meaning": "fruit juice",
+     "beispiele": [
+      {
+       "zh": "我要一杯果汁。",
+       "pinyin": "Wǒ yào yì bēi guǒzhī.",
+       "de": "I'd like a glass of juice."
+      }
+     ],
+     "notiz": "橙汁 chéngzhī = orange juice; 苹果汁 = apple juice."
+    },
+    {
+     "hanzi": "橙汁",
+     "pinyin": "chéngzhī",
+     "meaning": "orange juice",
+     "beispiele": [
+      {
+       "zh": "早上我喝一杯橙汁。",
+       "pinyin": "Zǎoshang wǒ hē yì bēi chéngzhī.",
+       "de": "In the morning I drink a glass of orange juice."
+      }
+     ]
+    },
+    {
+     "hanzi": "奶茶",
+     "pinyin": "nǎichá",
+     "meaning": "milk tea",
+     "beispiele": [
+      {
+       "zh": "这家店的奶茶很好喝。",
+       "pinyin": "Zhè jiā diàn de nǎichá hěn hǎohē.",
+       "de": "The milk tea at this shop is delicious."
+      }
+     ]
+    },
+    {
+     "hanzi": "杯",
+     "pinyin": "bēi",
+     "meaning": "cup; glass (measure word)",
+     "beispiele": [
+      {
+       "zh": "一杯咖啡",
+       "pinyin": "yì bēi kāfēi",
+       "de": "a cup of coffee"
+      }
+     ],
+     "notiz": "杯子 bēizi = cup (noun)."
+    },
+    {
+     "hanzi": "盒",
+     "pinyin": "hé",
+     "meaning": "box (measure word)",
+     "beispiele": [
+      {
+       "zh": "一盒牛奶",
+       "pinyin": "yì hé niúnǎi",
+       "de": "a carton of milk"
+      }
+     ],
+     "notiz": "盒子 hézi = box (noun)."
+    },
+    {
+     "hanzi": "袋",
+     "pinyin": "dài",
+     "meaning": "bag (measure word)",
+     "beispiele": [
+      {
+       "zh": "一袋面包",
+       "pinyin": "yí dài miànbāo",
+       "de": "a bag of bread"
+      }
+     ],
+     "notiz": "袋子 dàizi = bag (noun)."
+    },
+    {
+     "hanzi": "面包",
+     "pinyin": "miànbāo",
+     "meaning": "bread",
+     "beispiele": [
+      {
+       "zh": "面包多少钱一个？",
+       "pinyin": "Miànbāo duōshao qián yí ge?",
+       "de": "How much is one loaf of bread?"
+      }
+     ]
+    },
+    {
+     "hanzi": "巧克力",
+     "pinyin": "qiǎokèlì",
+     "meaning": "chocolate",
+     "beispiele": [
+      {
+       "zh": "一块巧克力0.9欧。",
+       "pinyin": "Yí kuài qiǎokèlì líng diǎn jiǔ ōu.",
+       "de": "A bar of chocolate is 0.90 euros."
+      }
+     ]
+    },
+    {
+     "hanzi": "饼干",
+     "pinyin": "bǐnggān",
+     "meaning": "biscuit; cookie",
+     "beispiele": [
+      {
+       "zh": "我买了一袋饼干。",
+       "pinyin": "Wǒ mǎi le yí dài bǐnggān.",
+       "de": "I bought a bag of cookies."
+      }
+     ]
+    },
+    {
+     "hanzi": "方便",
+     "pinyin": "fāngbiàn",
+     "meaning": "convenient",
+     "beispiele": [
+      {
+       "zh": "坐地铁很方便。",
+       "pinyin": "Zuò dìtiě hěn fāngbiàn.",
+       "de": "Taking the subway is very convenient."
+      }
+     ]
+    },
+    {
+     "hanzi": "方便面",
+     "pinyin": "fāngbiànmiàn",
+     "meaning": "instant noodles",
+     "beispiele": [
+      {
+       "zh": "我不太喜欢吃方便面。",
+       "pinyin": "Wǒ bú tài xǐhuan chī fāngbiànmiàn.",
+       "de": "I don't really like instant noodles."
+      }
+     ]
+    },
+    {
+     "hanzi": "冰激凌",
+     "pinyin": "bīngjīlíng",
+     "meaning": "ice cream",
+     "beispiele": [
+      {
+       "zh": "晚上我跟同学们一起出去吃冰激凌。",
+       "pinyin": "Wǎnshang wǒ gēn tóngxuémen yìqǐ chūqu chī bīngjīlíng.",
+       "de": "In the evening I go out for ice cream with my classmates."
+      }
+     ]
+    },
+    {
+     "hanzi": "升",
+     "pinyin": "shēng",
+     "meaning": "litre",
+     "beispiele": [
+      {
+       "zh": "1.5升 = 一升半 / 一点五升",
+       "pinyin": "yì shēng bàn / yì diǎn wǔ shēng",
+       "de": "1.5 litres"
+      }
+     ],
+     "notiz": "毫升 háoshēng = millilitre; 1升 = 1000毫升."
+    },
+    {
+     "hanzi": "点",
+     "pinyin": "diǎn",
+     "meaning": "(decimal) point",
+     "beispiele": [
+      {
+       "zh": "一点五升",
+       "pinyin": "yì diǎn wǔ shēng",
+       "de": "1.5 litres"
+      }
+     ]
+    },
+    {
+     "hanzi": "公斤",
+     "pinyin": "gōngjīn",
+     "meaning": "kilogram",
+     "beispiele": [
+      {
+       "zh": "我买了两公斤苹果。",
+       "pinyin": "Wǒ mǎi le liǎng gōngjīn píngguǒ.",
+       "de": "I bought two kilos of apples."
+      }
+     ],
+     "notiz": "克 kè = gram."
+    },
+    {
+     "hanzi": "甜",
+     "pinyin": "tián",
+     "meaning": "sweet",
+     "beispiele": [
+      {
+       "zh": "这个西瓜很甜。",
+       "pinyin": "Zhège xīguā hěn tián.",
+       "de": "This watermelon is very sweet."
+      }
+     ]
+    },
+    {
+     "hanzi": "咸",
+     "pinyin": "xián",
+     "meaning": "salty",
+     "beispiele": [
+      {
+       "zh": "这个菜有点儿咸。",
+       "pinyin": "Zhège cài yǒudiǎnr xián.",
+       "de": "This dish is a bit salty."
+      }
+     ]
+    },
+    {
+     "hanzi": "黄瓜",
+     "pinyin": "huánggua",
+     "meaning": "cucumber",
+     "beispiele": [
+      {
+       "zh": "我想买两根黄瓜。",
+       "pinyin": "Wǒ xiǎng mǎi liǎng gēn huánggua.",
+       "de": "I want to buy two cucumbers."
+      }
+     ]
+    },
+    {
+     "hanzi": "火锅",
+     "pinyin": "huǒguō",
+     "meaning": "hot pot",
+     "beispiele": [
+      {
+       "zh": "我最喜欢吃火锅，要微辣的。",
+       "pinyin": "Wǒ zuì xǐhuan chī huǒguō, yào wēilà de.",
+       "de": "I love hot pot – mildly spicy, please."
+      }
+     ]
+    },
+    {
+     "hanzi": "小笼包",
+     "pinyin": "xiǎolóngbāo",
+     "meaning": "xiaolongbao (soup dumplings)",
+     "beispiele": [
+      {
+       "zh": "上海的小笼包很有名。",
+       "pinyin": "Shànghǎi de xiǎolóngbāo hěn yǒumíng.",
+       "de": "Shanghai's soup dumplings are famous."
+      }
+     ]
+    },
+    {
+     "hanzi": "煎饼",
+     "pinyin": "jiānbing",
+     "meaning": "jianbing (Chinese savoury crêpe)",
+     "beispiele": [
+      {
+       "zh": "早上我吃了一个煎饼。",
+       "pinyin": "Zǎoshang wǒ chī le yí ge jiānbing.",
+       "de": "I had a jianbing this morning."
+      }
+     ]
+    },
+    {
+     "hanzi": "药",
+     "pinyin": "yào",
+     "meaning": "medicine; pill",
+     "beispiele": [
+      {
+       "zh": "这个药一天两次。",
+       "pinyin": "Zhège yào yì tiān liǎng cì.",
+       "de": "Take this medicine twice a day."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Chinesisch",
+   "name": "Preply · 6 Everyday problems & asking for help",
+   "cards": [
+    {
+     "hanzi": "修",
+     "pinyin": "xiū",
+     "meaning": "to repair; to fix",
+     "beispiele": [
+      {
+       "zh": "我的洗衣机不能用了，你能来帮我修一下吗？",
+       "pinyin": "Wǒ de xǐyījī bù néng yòng le, nǐ néng lái bāng wǒ xiū yíxià ma?",
+       "de": "My washing machine doesn't work anymore, could you come and fix it?"
+      }
+     ]
+    },
+    {
+     "hanzi": "洗衣机",
+     "pinyin": "xǐyījī",
+     "meaning": "washing machine",
+     "beispiele": [
+      {
+       "zh": "我的洗衣机坏了。",
+       "pinyin": "Wǒ de xǐyījī huài le.",
+       "de": "My washing machine is broken."
+      }
+     ],
+     "notiz": "洗 xǐ = to wash."
+    },
+    {
+     "hanzi": "用",
+     "pinyin": "yòng",
+     "meaning": "to use",
+     "beispiele": [
+      {
+       "zh": "不能用了",
+       "pinyin": "bù néng yòng le",
+       "de": "it doesn't work anymore; can't be used"
+      }
+     ]
+    },
+    {
+     "hanzi": "坏",
+     "pinyin": "huài",
+     "meaning": "broken; bad",
+     "beispiele": [
+      {
+       "zh": "我的电脑坏了。",
+       "pinyin": "Wǒ de diànnǎo huài le.",
+       "de": "My computer is broken."
+      }
+     ]
+    },
+    {
+     "hanzi": "问题",
+     "pinyin": "wèntí",
+     "meaning": "problem; question",
+     "beispiele": [
+      {
+       "zh": "麻烦您帮我看一下是什么问题。",
+       "pinyin": "Máfan nín bāng wǒ kàn yíxià shì shénme wèntí.",
+       "de": "Could you please take a look at what the problem is?"
+      }
+     ]
+    },
+    {
+     "hanzi": "动词 + 一下",
+     "pinyin": "… yíxià",
+     "meaning": "(do sth.) briefly; have a quick …",
+     "beispiele": [
+      {
+       "zh": "请帮我看一下。",
+       "pinyin": "Qǐng bāng wǒ kàn yíxià.",
+       "de": "Please have a quick look for me."
+      }
+     ],
+     "notiz": "Softens requests: 看一下, 查一下, 等一下, 修一下."
+    },
+    {
+     "hanzi": "麻烦",
+     "pinyin": "máfan",
+     "meaning": "to trouble; to bother; troublesome",
+     "beispiele": [
+      {
+       "zh": "麻烦你了！",
+       "pinyin": "Máfan nǐ le!",
+       "de": "Sorry for the trouble! / Thanks for your help!"
+      }
+     ]
+    },
+    {
+     "hanzi": "一会儿",
+     "pinyin": "yíhuìr",
+     "meaning": "a moment; in a while",
+     "beispiele": [
+      {
+       "zh": "一会儿找人去帮您看看。",
+       "pinyin": "Yíhuìr zhǎo rén qù bāng nín kànkan.",
+       "de": "In a moment I'll send someone over to take a look for you."
+      }
+     ]
+    },
+    {
+     "hanzi": "请",
+     "pinyin": "qǐng",
+     "meaning": "please; to ask (sb. to do sth.)",
+     "beispiele": [
+      {
+       "zh": "他请人看怎么修。",
+       "pinyin": "Tā qǐng rén kàn zěnme xiū.",
+       "de": "He asks someone to look at how to fix it."
+      }
+     ]
+    },
+    {
+     "hanzi": "帮忙",
+     "pinyin": "bāngmáng",
+     "meaning": "to help; to do a favour",
+     "beispiele": [
+      {
+       "zh": "他是怎么找人帮忙的？",
+       "pinyin": "Tā shì zěnme zhǎo rén bāngmáng de?",
+       "de": "How did he find someone to help?"
+      }
+     ],
+     "notiz": "帮助 bāngzhù = help (also noun)."
+    },
+    {
+     "hanzi": "帮助",
+     "pinyin": "bāngzhù",
+     "meaning": "to help; help",
+     "beispiele": [
+      {
+       "zh": "怎么请人帮助你？",
+       "pinyin": "Zěnme qǐng rén bāngzhù nǐ?",
+       "de": "How do you ask someone for help?"
+      }
+     ]
+    },
+    {
+     "hanzi": "打电话",
+     "pinyin": "dǎ diànhuà",
+     "meaning": "to make a phone call",
+     "beispiele": [
+      {
+       "zh": "我会给工作人员打电话。",
+       "pinyin": "Wǒ huì gěi gōngzuò rényuán dǎ diànhuà.",
+       "de": "I'll call the staff."
+      }
+     ],
+     "notiz": "给 + someone + 打电话 = to call someone."
+    },
+    {
+     "hanzi": "办公室",
+     "pinyin": "bàngōngshì",
+     "meaning": "office",
+     "beispiele": [
+      {
+       "zh": "我不在办公室工作。",
+       "pinyin": "Wǒ bú zài bàngōngshì gōngzuò.",
+       "de": "I don't work in an office."
+      }
+     ]
+    },
+    {
+     "hanzi": "间",
+     "pinyin": "jiān",
+     "meaning": "measure word for rooms",
+     "beispiele": [
+      {
+       "zh": "学院有一间新办公室。",
+       "pinyin": "Xuéyuàn yǒu yì jiān xīn bàngōngshì.",
+       "de": "The institute has a new office."
+      }
+     ]
+    },
+    {
+     "hanzi": "课表",
+     "pinyin": "kèbiǎo",
+     "meaning": "class schedule",
+     "beispiele": [
+      {
+       "zh": "我想看一下口语课表。",
+       "pinyin": "Wǒ xiǎng kàn yíxià kǒuyǔ kèbiǎo.",
+       "de": "I'd like to have a look at the speaking class schedule."
+      }
+     ]
+    },
+    {
+     "hanzi": "口语课",
+     "pinyin": "kǒuyǔ kè",
+     "meaning": "speaking class; oral lesson",
+     "beispiele": [
+      {
+       "zh": "下午一点先上口语课。",
+       "pinyin": "Xiàwǔ yī diǎn xiān shàng kǒuyǔ kè.",
+       "de": "At 1 pm there is speaking class first."
+      }
+     ]
+    },
+    {
+     "hanzi": "没电",
+     "pinyin": "méi diàn",
+     "meaning": "out of battery; no power",
+     "beispiele": [
+      {
+       "zh": "我的手机没电了。",
+       "pinyin": "Wǒ de shǒujī méi diàn le.",
+       "de": "My phone's battery is dead."
+      }
+     ]
+    },
+    {
+     "hanzi": "停电",
+     "pinyin": "tíngdiàn",
+     "meaning": "power cut",
+     "beispiele": [
+      {
+       "zh": "昨天晚上停电了。",
+       "pinyin": "Zuótiān wǎnshang tíngdiàn le.",
+       "de": "There was a power cut last night."
+      }
+     ]
+    },
+    {
+     "hanzi": "充电宝",
+     "pinyin": "chōngdiànbǎo",
+     "meaning": "power bank",
+     "beispiele": [
+      {
+       "zh": "对不起，你能借我一个充电宝吗？",
+       "pinyin": "Duìbuqǐ, nǐ néng jiè wǒ yí ge chōngdiànbǎo ma?",
+       "de": "Sorry, could you lend me a power bank?"
+      }
+     ]
+    },
+    {
+     "hanzi": "充电器",
+     "pinyin": "chōngdiànqì",
+     "meaning": "charger",
+     "beispiele": [
+      {
+       "zh": "我忘了带充电器。",
+       "pinyin": "Wǒ wàng le dài chōngdiànqì.",
+       "de": "I forgot to bring my charger."
+      }
+     ]
+    },
+    {
+     "hanzi": "借",
+     "pinyin": "jiè",
+     "meaning": "to borrow; to lend",
+     "beispiele": [
+      {
+       "zh": "我能借一下你的笔吗？",
+       "pinyin": "Wǒ néng jiè yíxià nǐ de bǐ ma?",
+       "de": "Can I borrow your pen?"
+      }
+     ]
+    },
+    {
+     "hanzi": "丢",
+     "pinyin": "diū",
+     "meaning": "to lose",
+     "beispiele": [
+      {
+       "zh": "我的手机丢了。",
+       "pinyin": "Wǒ de shǒujī diū le.",
+       "de": "I lost my phone."
+      }
+     ]
+    },
+    {
+     "hanzi": "作业",
+     "pinyin": "zuòyè",
+     "meaning": "homework",
+     "beispiele": [
+      {
+       "zh": "我不知道怎么做作业。",
+       "pinyin": "Wǒ bù zhīdào zěnme zuò zuòyè.",
+       "de": "I don't know how to do the homework."
+      }
+     ]
+    },
+    {
+     "hanzi": "准备",
+     "pinyin": "zhǔnbèi",
+     "meaning": "to prepare; to plan to",
+     "beispiele": [
+      {
+       "zh": "晚上十点我准备睡觉。",
+       "pinyin": "Wǎnshang shí diǎn wǒ zhǔnbèi shuìjiào.",
+       "de": "At 10 pm I get ready for bed."
+      }
+     ]
+    },
+    {
+     "hanzi": "打开",
+     "pinyin": "dǎkāi",
+     "meaning": "to open; to turn on",
+     "beispiele": [
+      {
+       "zh": "请打开电脑。",
+       "pinyin": "Qǐng dǎkāi diànnǎo.",
+       "de": "Please turn on the computer."
+      }
+     ]
+    },
+    {
+     "hanzi": "关灯",
+     "pinyin": "guān dēng",
+     "meaning": "to turn off the light",
+     "beispiele": [
+      {
+       "zh": "我想睡觉了，请关一下灯，好吗？",
+       "pinyin": "Wǒ xiǎng shuìjiào le, qǐng guān yíxià dēng, hǎo ma?",
+       "de": "I want to sleep, could you turn off the light, please?"
+      }
+     ]
+    },
+    {
+     "hanzi": "睡觉",
+     "pinyin": "shuìjiào",
+     "meaning": "to sleep; to go to bed",
+     "beispiele": [
+      {
+       "zh": "这么晚了，你还不睡觉吗？",
+       "pinyin": "Zhème wǎn le, nǐ hái bú shuìjiào ma?",
+       "de": "It's so late, aren't you going to bed yet?"
+      }
+     ]
+    },
+    {
+     "hanzi": "晚",
+     "pinyin": "wǎn",
+     "meaning": "late",
+     "beispiele": [
+      {
+       "zh": "对不起，我来晚了。",
+       "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+       "de": "Sorry, I'm late."
+      }
+     ]
+    },
+    {
+     "hanzi": "吵",
+     "pinyin": "chǎo",
+     "meaning": "noisy",
+     "beispiele": [
+      {
+       "zh": "你太吵了！",
+       "pinyin": "Nǐ tài chǎo le!",
+       "de": "You're too noisy!"
+      }
+     ]
+    },
+    {
+     "hanzi": "声音",
+     "pinyin": "shēngyīn",
+     "meaning": "sound; voice",
+     "beispiele": [
+      {
+       "zh": "他电脑的声音很吵。",
+       "pinyin": "Tā diànnǎo de shēngyīn hěn chǎo.",
+       "de": "The sound from his computer is very loud."
+      }
+     ]
+    },
+    {
+     "hanzi": "另",
+     "pinyin": "lìng",
+     "meaning": "another; the other",
+     "beispiele": [
+      {
+       "zh": "一个人在床上，另一个人在用电脑工作。",
+       "pinyin": "Yí ge rén zài chuáng shang, lìng yí ge rén zài yòng diànnǎo gōngzuò.",
+       "de": "One person is in bed, the other is working on the computer."
+      }
+     ]
+    },
+    {
+     "hanzi": "床",
+     "pinyin": "chuáng",
+     "meaning": "bed",
+     "beispiele": [
+      {
+       "zh": "我的床很舒服。",
+       "pinyin": "Wǒ de chuáng hěn shūfu.",
+       "de": "My bed is very comfortable."
+      }
+     ]
+    },
+    {
+     "hanzi": "拒绝",
+     "pinyin": "jùjué",
+     "meaning": "to refuse; to decline",
+     "beispiele": [
+      {
+       "zh": "怎么拒绝别人？",
+       "pinyin": "Zěnme jùjué biérén?",
+       "de": "How do you turn someone down?"
+      }
+     ]
+    },
+    {
+     "hanzi": "老板",
+     "pinyin": "lǎobǎn",
+     "meaning": "boss; shop owner",
+     "beispiele": [
+      {
+       "zh": "老板，西瓜怎么卖？",
+       "pinyin": "Lǎobǎn, xīguā zěnme mài?",
+       "de": "Boss, how much is the watermelon?"
+      }
+     ]
+    },
+    {
+     "hanzi": "员工",
+     "pinyin": "yuángōng",
+     "meaning": "employee; staff",
+     "beispiele": [
+      {
+       "zh": "老板对员工很好。",
+       "pinyin": "Lǎobǎn duì yuángōng hěn hǎo.",
+       "de": "The boss treats the employees well."
+      }
+     ]
+    },
+    {
+     "hanzi": "计划",
+     "pinyin": "jìhuà",
+     "meaning": "plan",
+     "beispiele": [
+      {
+       "zh": "这个计划书你可以再想想。",
+       "pinyin": "Zhège jìhuàshū nǐ kěyǐ zài xiǎngxiang.",
+       "de": "You could think this proposal over again."
+      }
+     ],
+     "notiz": "计划书 = written proposal / plan."
+    },
+    {
+     "hanzi": "打算",
+     "pinyin": "dǎsuan",
+     "meaning": "to plan; plan",
+     "beispiele": [
+      {
+       "zh": "你周末打算做什么？",
+       "pinyin": "Nǐ zhōumò dǎsuan zuò shénme?",
+       "de": "What are you planning to do this weekend?"
+      }
+     ]
+    },
+    {
+     "hanzi": "清楚",
+     "pinyin": "qīngchu",
+     "meaning": "clear",
+     "beispiele": [
+      {
+       "zh": "这个计划书你写得不清楚。",
+       "pinyin": "Zhège jìhuàshū nǐ xiě de bù qīngchu.",
+       "de": "You didn't write this proposal clearly."
+      }
+     ]
+    },
+    {
+     "hanzi": "明白",
+     "pinyin": "míngbai",
+     "meaning": "clear; to understand",
+     "beispiele": [
+      {
+       "zh": "我没看懂你的计划书，可以写得明白一点儿吗？",
+       "pinyin": "Wǒ méi kàndǒng nǐ de jìhuàshū, kěyǐ xiě de míngbai yìdiǎnr ma?",
+       "de": "I didn't understand your proposal, could you write it a bit more clearly?"
+      }
+     ]
+    },
+    {
+     "hanzi": "直接",
+     "pinyin": "zhíjiē",
+     "meaning": "direct; directly",
+     "beispiele": [
+      {
+       "zh": "这儿的人说话很直接。",
+       "pinyin": "Zhèr de rén shuōhuà hěn zhíjiē.",
+       "de": "People here speak very directly."
+      }
+     ],
+     "notiz": "Opposite: 委婉 wěiwǎn (tactful, indirect)."
+    },
+    {
+     "hanzi": "委婉",
+     "pinyin": "wěiwǎn",
+     "meaning": "tactful; indirect",
+     "beispiele": [
+      {
+       "zh": "拒绝别人的时候要委婉一点儿。",
+       "pinyin": "Jùjué biérén de shíhou yào wěiwǎn yìdiǎnr.",
+       "de": "When turning someone down, be a bit tactful."
+      }
+     ]
+    },
+    {
+     "hanzi": "再",
+     "pinyin": "zài",
+     "meaning": "again; further; then",
+     "beispiele": [
+      {
+       "zh": "这个计划你可以再想想。",
+       "pinyin": "Zhège jìhuà nǐ kěyǐ zài xiǎngxiang.",
+       "de": "You could think this plan over again."
+      }
+     ]
+    },
+    {
+     "hanzi": "考虑",
+     "pinyin": "kǎolǜ",
+     "meaning": "to consider; to think over",
+     "beispiele": [
+      {
+       "zh": "我考虑一下。",
+       "pinyin": "Wǒ kǎolǜ yíxià.",
+       "de": "I'll think about it."
+      }
+     ]
+    },
+    {
+     "hanzi": "商量",
+     "pinyin": "shāngliang",
+     "meaning": "to discuss",
+     "beispiele": [
+      {
+       "zh": "我们商量一下吧。",
+       "pinyin": "Wǒmen shāngliang yíxià ba.",
+       "de": "Let's talk it over."
+      }
+     ]
+    },
+    {
+     "hanzi": "互相",
+     "pinyin": "hùxiāng",
+     "meaning": "mutually; each other",
+     "beispiele": [
+      {
+       "zh": "朋友应该互相理解。",
+       "pinyin": "Péngyou yīnggāi hùxiāng lǐjiě.",
+       "de": "Friends should understand each other."
+      }
+     ]
+    },
+    {
+     "hanzi": "等",
+     "pinyin": "děng",
+     "meaning": "to wait",
+     "beispiele": [
+      {
+       "zh": "您等一下。",
+       "pinyin": "Nín děng yíxià.",
+       "de": "Please wait a moment."
+      }
+     ]
+    },
+    {
+     "hanzi": "吸烟",
+     "pinyin": "xīyān",
+     "meaning": "to smoke",
+     "beispiele": [
+      {
+       "zh": "吸烟对身体不好。",
+       "pinyin": "Xīyān duì shēntǐ bù hǎo.",
+       "de": "Smoking is bad for your health."
+      }
+     ],
+     "notiz": "对 + 身体 + 好 / 不好 = good / bad for your health."
+    },
+    {
+     "hanzi": "生病",
+     "pinyin": "shēngbìng",
+     "meaning": "to get sick; to be ill",
+     "beispiele": [
+      {
+       "zh": "他生病了，今天不能来上课。",
+       "pinyin": "Tā shēngbìng le, jīntiān bù néng lái shàngkè.",
+       "de": "He is sick and can't come to class today."
+      }
+     ]
+    },
+    {
+     "hanzi": "病人",
+     "pinyin": "bìngrén",
+     "meaning": "patient",
+     "beispiele": [
+      {
+       "zh": "医院里有很多病人。",
+       "pinyin": "Yīyuàn li yǒu hěn duō bìngrén.",
+       "de": "There are many patients in the hospital."
+      }
+     ]
+    },
+    {
+     "hanzi": "运动",
+     "pinyin": "yùndòng",
+     "meaning": "to exercise; sport",
+     "beispiele": [
+      {
+       "zh": "医生说我应该多运动。",
+       "pinyin": "Yīshēng shuō wǒ yīnggāi duō yùndòng.",
+       "de": "The doctor says I should exercise more."
+      }
+     ],
+     "notiz": "多 + verb = do more …"
+    },
+    {
+     "hanzi": "推荐",
+     "pinyin": "tuījiàn",
+     "meaning": "to recommend",
+     "beispiele": [
+      {
+       "zh": "如果老师能给我们推荐一些有名的地方就太好了。",
+       "pinyin": "Rúguǒ lǎoshī néng gěi wǒmen tuījiàn yìxiē yǒumíng de dìfang jiù tài hǎo le.",
+       "de": "It would be great if the teacher could recommend some famous places to us."
+      }
+     ]
+    },
+    {
+     "hanzi": "希望",
+     "pinyin": "xīwàng",
+     "meaning": "to hope",
+     "beispiele": [
+      {
+       "zh": "希望您能考虑我们的建议。",
+       "pinyin": "Xīwàng nín néng kǎolǜ wǒmen de jiànyì.",
+       "de": "We hope you will consider our suggestion."
+      }
+     ]
+    },
+    {
+     "hanzi": "建议",
+     "pinyin": "jiànyì",
+     "meaning": "suggestion; to suggest",
+     "beispiele": [
+      {
+       "zh": "我想提一个建议。",
+       "pinyin": "Wǒ xiǎng tí yí ge jiànyì.",
+       "de": "I'd like to make a suggestion."
+      }
+     ],
+     "notiz": "提建议 = to make a suggestion."
+    },
+    {
+     "hanzi": "班长",
+     "pinyin": "bānzhǎng",
+     "meaning": "class monitor; class representative",
+     "beispiele": [
+      {
+       "zh": "班长给老师写了一封信。",
+       "pinyin": "Bānzhǎng gěi lǎoshī xiě le yì fēng xìn.",
+       "de": "The class monitor wrote a letter to the teacher."
+      }
+     ]
+    },
+    {
+     "hanzi": "满意",
+     "pinyin": "mǎnyì",
+     "meaning": "satisfied",
+     "beispiele": [
+      {
+       "zh": "你对新宿舍满意吗？",
+       "pinyin": "Nǐ duì xīn sùshè mǎnyì ma?",
+       "de": "Are you happy with the new dorm?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Chinesisch",
+   "name": "Preply · 7 Daily routine, time & phrases",
+   "cards": [
+    {
+     "hanzi": "刚",
+     "pinyin": "gāng",
+     "meaning": "just (a moment ago)",
+     "beispiele": [
+      {
+       "zh": "同学们刚来中国，哪儿都不认识。",
+       "pinyin": "Tóngxuémen gāng lái Zhōngguó, nǎr dōu bú rènshi.",
+       "de": "The students have just arrived in China and don't know their way around anywhere."
+      }
+     ],
+     "notiz": "刚刚 gānggāng = just now."
+    },
+    {
+     "hanzi": "哪儿都",
+     "pinyin": "nǎr dōu",
+     "meaning": "everywhere; anywhere",
+     "beispiele": [
+      {
+       "zh": "哪儿都好玩儿。",
+       "pinyin": "Nǎr dōu hǎowánr.",
+       "de": "Everywhere is fun."
+      }
+     ],
+     "notiz": "With negation: 哪儿都不认识 = doesn't know anywhere."
+    },
+    {
+     "hanzi": "谁都",
+     "pinyin": "shéi dōu",
+     "meaning": "everyone; anyone",
+     "beispiele": [
+      {
+       "zh": "这个地方谁都可以去。",
+       "pinyin": "Zhège dìfang shéi dōu kěyǐ qù.",
+       "de": "Anyone can go to this place."
+      }
+     ]
+    },
+    {
+     "hanzi": "一些",
+     "pinyin": "yìxiē",
+     "meaning": "some; a few",
+     "beispiele": [
+      {
+       "zh": "我想买一些水果。",
+       "pinyin": "Wǒ xiǎng mǎi yìxiē shuǐguǒ.",
+       "de": "I want to buy some fruit."
+      }
+     ]
+    },
+    {
+     "hanzi": "事情",
+     "pinyin": "shìqing",
+     "meaning": "matter; thing (to do)",
+     "beispiele": [
+      {
+       "zh": "下课以后大家没有事情可以做。",
+       "pinyin": "Xiàkè yǐhòu dàjiā méiyǒu shìqing kěyǐ zuò.",
+       "de": "After class nobody has anything to do."
+      }
+     ]
+    },
+    {
+     "hanzi": "有事儿",
+     "pinyin": "yǒu shìr",
+     "meaning": "to be busy; something came up",
+     "beispiele": [
+      {
+       "zh": "对不起，我今天有事儿，不能去了。",
+       "pinyin": "Duìbuqǐ, wǒ jīntiān yǒu shìr, bù néng qù le.",
+       "de": "Sorry, something came up today and I can't go."
+      }
+     ]
+    },
+    {
+     "hanzi": "没事",
+     "pinyin": "méi shì",
+     "meaning": "no worries; it's nothing; you're welcome",
+     "beispiele": [
+      {
+       "zh": "谢谢你！——没事。",
+       "pinyin": "Xièxie nǐ! — Méi shì.",
+       "de": "Thank you! – No worries."
+      }
+     ]
+    },
+    {
+     "hanzi": "好玩儿",
+     "pinyin": "hǎowánr",
+     "meaning": "fun; interesting",
+     "beispiele": [
+      {
+       "zh": "也不知道有什么好玩儿的地方。",
+       "pinyin": "Yě bù zhīdào yǒu shénme hǎowánr de dìfang.",
+       "de": "And we don't know what fun places there are."
+      }
+     ]
+    },
+    {
+     "hanzi": "有意思",
+     "pinyin": "yǒu yìsi",
+     "meaning": "interesting",
+     "beispiele": [
+      {
+       "zh": "这本书很有意思。",
+       "pinyin": "Zhè běn shū hěn yǒu yìsi.",
+       "de": "This book is very interesting."
+      }
+     ],
+     "notiz": "没意思 méi yìsi = boring."
+    },
+    {
+     "hanzi": "没意思",
+     "pinyin": "méi yìsi",
+     "meaning": "boring",
+     "beispiele": [
+      {
+       "zh": "下课以后没事做，觉得没意思。",
+       "pinyin": "Xiàkè yǐhòu méi shì zuò, juéde méi yìsi.",
+       "de": "After class there's nothing to do, so it feels boring."
+      }
+     ]
+    },
+    {
+     "hanzi": "就是",
+     "pinyin": "jiùshì",
+     "meaning": "it's just that …",
+     "beispiele": [
+      {
+       "zh": "咱们学校什么都好，就是早上的课太早了。",
+       "pinyin": "Zánmen xuéxiào shénme dōu hǎo, jiùshì zǎoshang de kè tài zǎo le.",
+       "de": "Everything at our school is good, it's just that the morning classes are too early."
+      }
+     ]
+    },
+    {
+     "hanzi": "起不来",
+     "pinyin": "qǐ bu lái",
+     "meaning": "can't get up (in the morning)",
+     "beispiele": [
+      {
+       "zh": "早上我起不来。",
+       "pinyin": "Zǎoshang wǒ qǐ bu lái.",
+       "de": "I can't get up in the morning."
+      }
+     ]
+    },
+    {
+     "hanzi": "不但……而且……",
+     "pinyin": "búdàn … érqiě …",
+     "meaning": "not only … but also …",
+     "beispiele": [
+      {
+       "zh": "瑞士不但景色很美，而且人很热情。",
+       "pinyin": "Ruìshì búdàn jǐngsè hěn měi, érqiě rén hěn rèqíng.",
+       "de": "Switzerland not only has beautiful scenery, the people are also very welcoming."
+      }
+     ]
+    },
+    {
+     "hanzi": "在……呢",
+     "pinyin": "zài … ne",
+     "meaning": "to be doing (action in progress)",
+     "beispiele": [
+      {
+       "zh": "我现在在上课呢。",
+       "pinyin": "Wǒ xiànzài zài shàngkè ne.",
+       "de": "I'm in class right now."
+      }
+     ],
+     "notiz": "Possible: 我在上课呢 / 我在上课 / 我上课呢."
+    },
+    {
+     "hanzi": "可能",
+     "pinyin": "kěnéng",
+     "meaning": "maybe; possibly",
+     "beispiele": [
+      {
+       "zh": "他可能不来了。",
+       "pinyin": "Tā kěnéng bù lái le.",
+       "de": "He might not come."
+      }
+     ]
+    },
+    {
+     "hanzi": "要",
+     "pinyin": "yào",
+     "meaning": "to be going to; will",
+     "beispiele": [
+      {
+       "zh": "我要出门了。",
+       "pinyin": "Wǒ yào chūmén le.",
+       "de": "I'm about to go out."
+      }
+     ]
+    },
+    {
+     "hanzi": "里",
+     "pinyin": "lǐ",
+     "meaning": "in; inside",
+     "beispiele": [
+      {
+       "zh": "房间里有很多人。",
+       "pinyin": "Fángjiān li yǒu hěn duō rén.",
+       "de": "There are many people in the room."
+      }
+     ]
+    },
+    {
+     "hanzi": "起床",
+     "pinyin": "qǐchuáng",
+     "meaning": "to get up",
+     "beispiele": [
+      {
+       "zh": "我每天早上六点起床。",
+       "pinyin": "Wǒ měi tiān zǎoshang liù diǎn qǐchuáng.",
+       "de": "I get up at six every morning."
+      }
+     ]
+    },
+    {
+     "hanzi": "上班",
+     "pinyin": "shàngbān",
+     "meaning": "to go to work; to be at work",
+     "beispiele": [
+      {
+       "zh": "我早上八点上班。",
+       "pinyin": "Wǒ zǎoshang bā diǎn shàngbān.",
+       "de": "I start work at 8 am."
+      }
+     ]
+    },
+    {
+     "hanzi": "下班",
+     "pinyin": "xiàbān",
+     "meaning": "to finish work",
+     "beispiele": [
+      {
+       "zh": "晚上六点零五分下班。",
+       "pinyin": "Wǎnshang liù diǎn líng wǔ fēn xiàbān.",
+       "de": "I finish work at 6:05 pm."
+      }
+     ]
+    },
+    {
+     "hanzi": "休息",
+     "pinyin": "xiūxi",
+     "meaning": "to rest",
+     "beispiele": [
+      {
+       "zh": "下班以后我回家休息一下。",
+       "pinyin": "Xiàbān yǐhòu wǒ huí jiā xiūxi yíxià.",
+       "de": "After work I go home and rest a bit."
+      }
+     ]
+    },
+    {
+     "hanzi": "健身房",
+     "pinyin": "jiànshēnfáng",
+     "meaning": "gym",
+     "beispiele": [
+      {
+       "zh": "我每周去三次健身房。",
+       "pinyin": "Wǒ měi zhōu qù sān cì jiànshēnfáng.",
+       "de": "I go to the gym three times a week."
+      }
+     ]
+    },
+    {
+     "hanzi": "剪头发",
+     "pinyin": "jiǎn tóufa",
+     "meaning": "to get a haircut",
+     "beispiele": [
+      {
+       "zh": "我明天去剪头发。",
+       "pinyin": "Wǒ míngtiān qù jiǎn tóufa.",
+       "de": "I'm getting a haircut tomorrow."
+      }
+     ]
+    },
+    {
+     "hanzi": "经常",
+     "pinyin": "jīngcháng",
+     "meaning": "often",
+     "beispiele": [
+      {
+       "zh": "你经常去中国吗？",
+       "pinyin": "Nǐ jīngcháng qù Zhōngguó ma?",
+       "de": "Do you often go to China?"
+      }
+     ],
+     "notiz": "Also 常常 chángcháng."
+    },
+    {
+     "hanzi": "有时候",
+     "pinyin": "yǒu shíhou",
+     "meaning": "sometimes",
+     "beispiele": [
+      {
+       "zh": "有时候我坐地铁上班。",
+       "pinyin": "Yǒu shíhou wǒ zuò dìtiě shàngbān.",
+       "de": "Sometimes I take the subway to work."
+      }
+     ],
+     "notiz": "偶尔 ǒu'ěr = occasionally."
+    },
+    {
+     "hanzi": "偶尔",
+     "pinyin": "ǒu'ěr",
+     "meaning": "occasionally; once in a while",
+     "beispiele": [
+      {
+       "zh": "我偶尔喝咖啡。",
+       "pinyin": "Wǒ ǒu'ěr hē kāfēi.",
+       "de": "I occasionally drink coffee."
+      }
+     ]
+    },
+    {
+     "hanzi": "周",
+     "pinyin": "zhōu",
+     "meaning": "week",
+     "beispiele": [
+      {
+       "zh": "你一周工作几天？",
+       "pinyin": "Nǐ yì zhōu gōngzuò jǐ tiān?",
+       "de": "How many days a week do you work?"
+      }
+     ],
+     "notiz": "一周 = 一个星期."
+    },
+    {
+     "hanzi": "周末",
+     "pinyin": "zhōumò",
+     "meaning": "weekend",
+     "beispiele": [
+      {
+       "zh": "每个周末我都去爬山。",
+       "pinyin": "Měi ge zhōumò wǒ dōu qù páshān.",
+       "de": "I go hiking every weekend."
+      }
+     ]
+    },
+    {
+     "hanzi": "每周",
+     "pinyin": "měi zhōu",
+     "meaning": "every week",
+     "beispiele": [
+      {
+       "zh": "我每周上两次中文课。",
+       "pinyin": "Wǒ měi zhōu shàng liǎng cì Zhōngwén kè.",
+       "de": "I have Chinese class twice a week."
+      }
+     ]
+    },
+    {
+     "hanzi": "星期天",
+     "pinyin": "xīngqītiān",
+     "meaning": "Sunday",
+     "beispiele": [
+      {
+       "zh": "这个星期天你有时间吗？",
+       "pinyin": "Zhège xīngqītiān nǐ yǒu shíjiān ma?",
+       "de": "Are you free this Sunday?"
+      }
+     ],
+     "notiz": "Also 星期日 / 周日."
+    },
+    {
+     "hanzi": "上周",
+     "pinyin": "shàng zhōu",
+     "meaning": "last week",
+     "beispiele": [
+      {
+       "zh": "上周我去了上海。",
+       "pinyin": "Shàng zhōu wǒ qù le Shànghǎi.",
+       "de": "I went to Shanghai last week."
+      }
+     ],
+     "notiz": "上周 – 这周 – 下周"
+    },
+    {
+     "hanzi": "下周",
+     "pinyin": "xià zhōu",
+     "meaning": "next week",
+     "beispiele": [
+      {
+       "zh": "下周我们一起去吃饭吧。",
+       "pinyin": "Xià zhōu wǒmen yìqǐ qù chī fàn ba.",
+       "de": "Let's go out to eat together next week."
+      }
+     ]
+    },
+    {
+     "hanzi": "上个月",
+     "pinyin": "shàng ge yuè",
+     "meaning": "last month",
+     "beispiele": [
+      {
+       "zh": "上个月我很忙。",
+       "pinyin": "Shàng ge yuè wǒ hěn máng.",
+       "de": "I was very busy last month."
+      }
+     ],
+     "notiz": "上个月 – 这个月 – 下个月"
+    },
+    {
+     "hanzi": "前天",
+     "pinyin": "qiántiān",
+     "meaning": "the day before yesterday",
+     "beispiele": [
+      {
+       "zh": "前天我在家休息。",
+       "pinyin": "Qiántiān wǒ zài jiā xiūxi.",
+       "de": "The day before yesterday I rested at home."
+      }
+     ],
+     "notiz": "前天 – 昨天 – 今天 – 明天 – 后天"
+    },
+    {
+     "hanzi": "后天",
+     "pinyin": "hòutiān",
+     "meaning": "the day after tomorrow",
+     "beispiele": [
+      {
+       "zh": "后天我要去上海。",
+       "pinyin": "Hòutiān wǒ yào qù Shànghǎi.",
+       "de": "I'm going to Shanghai the day after tomorrow."
+      }
+     ]
+    },
+    {
+     "hanzi": "前年",
+     "pinyin": "qiánnián",
+     "meaning": "the year before last",
+     "beispiele": [
+      {
+       "zh": "前年我在中国待了一年。",
+       "pinyin": "Qiánnián wǒ zài Zhōngguó dāi le yì nián.",
+       "de": "The year before last I spent a year in China."
+      }
+     ],
+     "notiz": "前年 – 去年 – 今年 – 明年 – 后年"
+    },
+    {
+     "hanzi": "后年",
+     "pinyin": "hòunián",
+     "meaning": "the year after next",
+     "beispiele": [
+      {
+       "zh": "后年我想去日本。",
+       "pinyin": "Hòunián wǒ xiǎng qù Rìběn.",
+       "de": "The year after next I want to go to Japan."
+      }
+     ]
+    },
+    {
+     "hanzi": "半年",
+     "pinyin": "bàn nián",
+     "meaning": "half a year",
+     "beispiele": [
+      {
+       "zh": "我已经学习中文半年了。",
+       "pinyin": "Wǒ yǐjīng xuéxí Zhōngwén bàn nián le.",
+       "de": "I've been studying Chinese for half a year."
+      }
+     ]
+    },
+    {
+     "hanzi": "圣诞节",
+     "pinyin": "Shèngdànjié",
+     "meaning": "Christmas",
+     "beispiele": [
+      {
+       "zh": "圣诞节你回家吗？",
+       "pinyin": "Shèngdànjié nǐ huí jiā ma?",
+       "de": "Are you going home for Christmas?"
+      }
+     ]
+    },
+    {
+     "hanzi": "零",
+     "pinyin": "líng",
+     "meaning": "zero (in times, numbers)",
+     "beispiele": [
+      {
+       "zh": "六点零五分",
+       "pinyin": "liù diǎn líng wǔ fēn",
+       "de": "6:05"
+      }
+     ]
+    },
+    {
+     "hanzi": "分",
+     "pinyin": "fēn",
+     "meaning": "minute (clock time)",
+     "beispiele": [
+      {
+       "zh": "现在八点二十分。",
+       "pinyin": "Xiànzài bā diǎn èrshí fēn.",
+       "de": "It's 8:20 now."
+      }
+     ],
+     "notiz": "分钟 = minutes (duration)."
+    }
+   ]
+  }
+ ]
+}
